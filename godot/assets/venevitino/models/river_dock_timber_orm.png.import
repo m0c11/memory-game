@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dj86i4ad7x2g0"
-path="res://.godot/imported/river_dock_timber_orm.png-2c06b2707255b6e0a8080e29d4623086.ctex"
+path.s3tc="res://.godot/imported/river_dock_timber_orm.png-2c06b2707255b6e0a8080e29d4623086.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "f424c1a4128e2fb4c44b9e531eb71e3d"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/venevitino/models/river_dock_timber_orm.png"
-dest_files=["res://.godot/imported/river_dock_timber_orm.png-2c06b2707255b6e0a8080e29d4623086.ctex"]
+dest_files=["res://.godot/imported/river_dock_timber_orm.png-2c06b2707255b6e0a8080e29d4623086.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
@@ -40,4 +41,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=1
+detect_3d/compress_to=0

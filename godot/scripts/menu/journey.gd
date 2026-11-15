@@ -22,6 +22,7 @@ var novel_state: Dictionary = {}
 var volume := 0.7
 var motion := true
 var fullscreen := false
+var antialiasing := false
 var transitioning := false
 var test_mode := false
 var previous_mouse := Input.MOUSE_MODE_VISIBLE
@@ -52,6 +53,10 @@ func _ready() -> void:
 	settings.get_node("Back").pressed.connect(close_settings)
 	settings.get_node("Volume").value_changed.connect(func(value): volume = value; apply_volume())
 	settings.get_node("Motion").toggled.connect(func(value): motion = value)
+	settings.get_node("Antialiasing").toggled.connect(func(value):
+		antialiasing = value
+		get_viewport().msaa_3d = Viewport.MSAA_2X if value else Viewport.MSAA_DISABLED)
+	get_viewport().msaa_3d = Viewport.MSAA_2X if antialiasing else Viewport.MSAA_DISABLED
 	settings.get_node("Fullscreen").toggled.connect(func(value):
 		fullscreen = value
 		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN if value else DisplayServer.WINDOW_MODE_WINDOWED))
@@ -96,6 +101,7 @@ func read_progress() -> void:
 		if loudness is float or loudness is int: volume = clampf(loudness,0.0,1.0)
 		motion = cfg.get_value("settings", "motion", true) == true
 		fullscreen = cfg.get_value("settings", "fullscreen", false) == true
+		antialiasing = cfg.get_value("settings", "antialiasing", false) == true
 		run_id = maxi(0,int(cfg.get_value("journey","run_id",0)))
 		map_advance = cfg.get_value("map","advance",false) == true
 		map_started = cfg.get_value("map","started",last_chapter>=0) == true
@@ -148,6 +154,7 @@ func persist() -> bool:
 	cfg.set_value("settings", "volume", volume)
 	cfg.set_value("settings", "motion", motion)
 	cfg.set_value("settings", "fullscreen", fullscreen)
+	cfg.set_value("settings", "antialiasing", antialiasing)
 	if cfg.save(save_path + ".tmp") != OK: return false
 	var previous := ConfigFile.new()
 	if previous.load(save_path) == OK and previous.get_value("journey","version",0) == 1:
@@ -334,6 +341,7 @@ func open_settings() -> void:
 	settings.show()
 	settings.get_node("Volume").set_value_no_signal(volume)
 	settings.get_node("Motion").set_pressed_no_signal(motion)
+	settings.get_node("Antialiasing").set_pressed_no_signal(antialiasing)
 	settings.get_node("Fullscreen").set_pressed_no_signal(DisplayServer.window_get_mode() == DisplayServer.WINDOW_MODE_FULLSCREEN)
 	settings.get_node("Back").grab_focus()
 

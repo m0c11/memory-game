@@ -48,6 +48,7 @@ func run():
    var st=SurfaceTool.new();st.begin(Mesh.PRIMITIVE_TRIANGLES);st.set_material(mat)
    for part in group.materials[mat]:st.append_from(part[0],0,part[1])
    st.commit(mesh)
+  mesh=preload("res://art/performance/mesh_lods.gd").build(mesh)
   var path="res://assets/optimized/hall_batch_%d.res"%serial
   ResourceSaver.save(mesh,path)
   var node=MeshInstance3D.new();node.name="Batch%d"%serial;serial+=1

@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://vgsr36xh16wl"
-path="res://.godot/imported/door_hinged_090x210_darkwood_basecolor.png-f198b12115fbdf8a80faaaeeb68584ac.ctex"
+path.s3tc="res://.godot/imported/door_hinged_090x210_darkwood_basecolor.png-f198b12115fbdf8a80faaaeeb68584ac.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "69afadae47fe66c110e8c410c0c5866c"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/venevitino/models/door_hinged_090x210_darkwood_basecolor.png"
-dest_files=["res://.godot/imported/door_hinged_090x210_darkwood_basecolor.png-f198b12115fbdf8a80faaaeeb68584ac.ctex"]
+dest_files=["res://.godot/imported/door_hinged_090x210_darkwood_basecolor.png-f198b12115fbdf8a80faaaeeb68584ac.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
@@ -40,4 +41,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=1
+detect_3d/compress_to=0

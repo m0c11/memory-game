@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://n240g8ds3cj3"
-path="res://.godot/imported/organizer_static_hair_basecolor.png-a59fd87a884009fa053ec9527a45287b.ctex"
+path.s3tc="res://.godot/imported/organizer_static_hair_basecolor.png-a59fd87a884009fa053ec9527a45287b.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "dd5aa744ad20de3cf2890ca134ea7df9"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/venevitino/models/organizer_static_hair_basecolor.png"
-dest_files=["res://.godot/imported/organizer_static_hair_basecolor.png-a59fd87a884009fa053ec9527a45287b.ctex"]
+dest_files=["res://.godot/imported/organizer_static_hair_basecolor.png-a59fd87a884009fa053ec9527a45287b.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
@@ -40,4 +41,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=1
+detect_3d/compress_to=0

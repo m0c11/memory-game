@@ -1,0 +1,2099 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_0.res" id="1_pttej"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_1.res" id="2_gr7p3"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_2.res" id="3_gcmyr"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_3.res" id="4_nd1cq"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_4.res" id="5_afqko"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_5.res" id="6_v54u7"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_6.res" id="7_vp3wn"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_7.res" id="8_a3ap3"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_8.res" id="9_p354x"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_9.res" id="10_6qtw4"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_10.res" id="11_0tqsf"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_11.res" id="12_vgi8r"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_12.res" id="13_wldwi"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_13.res" id="14_ufecw"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_14.res" id="15_slftl"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_15.res" id="16_gdrqf"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_16.res" id="17_0i3kf"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_17.res" id="18_65eed"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_18.res" id="19_8xg27"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_19.res" id="20_13ee7"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_20.res" id="21_bcvur"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_21.res" id="22_y7e5x"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_22.res" id="23_a5sx8"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_23.res" id="24_3vatl"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_24.res" id="25_vnr31"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_25.res" id="26_j2ctp"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_26.res" id="27_jcbxw"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_27.res" id="28_wrn8p"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_28.res" id="29_pnlbg"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_29.res" id="30_k8kiw"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_30.res" id="31_bpdq6"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_31.res" id="32_p0eaq"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_32.res" id="33_ifhin"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_33.res" id="34_7qc4x"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_34.res" id="35_y5slh"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_35.res" id="36_quec5"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_36.res" id="37_45fee"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_37.res" id="38_agioo"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_38.res" id="39_8wmc2"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_39.res" id="40_1blia"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_40.res" id="41_s8vwb"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_41.res" id="42_bljdy"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_42.res" id="43_ou8o7"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_43.res" id="44_0u8uv"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_44.res" id="45_8fn37"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_45.res" id="46_rqtib"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_46.res" id="47_q56gn"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/equipment_47.res" id="48_mxbq5"]
+
+[sub_resource type="BoxShape3D" id="Shape_top"]
+size = Vector3(2.175, 0.045, 0.74)
+
+[sub_resource type="BoxShape3D" id="Shape_support"]
+size = Vector3(0.06525, 0.85, 0.76)
+
+[sub_resource type="BoxShape3D" id="Shape_back"]
+size = Vector3(2.059, 0.55, 0.032)
+
+[sub_resource type="ConvexPolygonShape3D" id="Shape_wedge"]
+points = PackedVector3Array(-0.24, 0.015, -0.16, 0.24, 0.015, -0.16, -0.24, 0.015, 0.17, 0.24, 0.015, 0.17, -0.24, 0.28, -0.06, 0.24, 0.28, -0.06, -0.24, 0.09, 0.17, 0.24, 0.09, 0.17)
+
+[sub_resource type="CylinderShape3D" id="Shape_pole"]
+height = 1.38
+radius = 0.018
+
+[node name="Equipment" type="Node3D" unique_id=1374694211]
+
+[node name="SoundDesk" type="Node3D" parent="." unique_id=545189765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.1, 0.966, 8.1)
+
+[node name="Desk" type="Node3D" parent="SoundDesk" unique_id=1747111374]
+transform = Transform3D(1.45, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="06_sound_desk" type="Node3D" parent="SoundDesk/Desk" unique_id=800792709]
+metadata/extras = {
+"asset_id": "06_sound_desk",
+"reference": "references/",
+"title_ru": "Стол звукорежиссёра",
+"units": "metres"
+}
+
+[node name="06_sound_desk__back_panel" type="MeshInstance3D" parent="SoundDesk/Desk/06_sound_desk" unique_id=408294917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, -0.337)
+
+[node name="06_sound_desk__bottom_shelf" type="MeshInstance3D" parent="SoundDesk/Desk/06_sound_desk" unique_id=1875983773]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, -0.02)
+
+[node name="06_sound_desk__cable_grommet" type="MeshInstance3D" parent="SoundDesk/Desk/06_sound_desk" unique_id=384717577]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.58, 0.772, -0.2)
+
+[node name="06_sound_desk__cable_grommet_001" type="MeshInstance3D" parent="SoundDesk/Desk/06_sound_desk" unique_id=150492743]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.58, 0.772, -0.2)
+
+[node name="06_sound_desk__desktop" type="MeshInstance3D" parent="SoundDesk/Desk/06_sound_desk" unique_id=1573332796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.745, 0)
+
+[node name="06_sound_desk__rear_raised_rail" type="MeshInstance3D" parent="SoundDesk/Desk/06_sound_desk" unique_id=891658233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.81, -0.355)
+
+[node name="06_sound_desk__rubber_foot" type="MeshInstance3D" parent="SoundDesk/Desk/06_sound_desk" unique_id=829526790]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.735, 0.012, 0.26)
+
+[node name="06_sound_desk__rubber_foot_001" type="MeshInstance3D" parent="SoundDesk/Desk/06_sound_desk" unique_id=719867230]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.735, 0.012, -0.26)
+
+[node name="06_sound_desk__rubber_foot_002" type="MeshInstance3D" parent="SoundDesk/Desk/06_sound_desk" unique_id=558389973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.735, 0.012, 0.26)
+
+[node name="06_sound_desk__rubber_foot_003" type="MeshInstance3D" parent="SoundDesk/Desk/06_sound_desk" unique_id=1401261692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.735, 0.012, -0.26)
+
+[node name="06_sound_desk__side_fastener" type="MeshInstance3D" parent="SoundDesk/Desk/06_sound_desk" unique_id=717617814]
+transform = Transform3D(1.1920929e-07, -1, -1.1920929e-07, 0, 1.1920929e-07, -1, 1, 1.1920929e-07, 0, -0.76, 0.19, 0.24)
+
+[node name="06_sound_desk__side_fastener_001" type="MeshInstance3D" parent="SoundDesk/Desk/06_sound_desk" unique_id=1938585558]
+transform = Transform3D(1.1920929e-07, -1, -1.1920929e-07, 0, 1.1920929e-07, -1, 1, 1.1920929e-07, 0, -0.76, 0.65, 0.24)
+
+[node name="06_sound_desk__side_fastener_002" type="MeshInstance3D" parent="SoundDesk/Desk/06_sound_desk" unique_id=1023917104]
+transform = Transform3D(1.1920929e-07, -1, -1.1920929e-07, 0, 1.1920929e-07, -1, 1, 1.1920929e-07, 0, -0.76, 0.79, 0.24)
+
+[node name="06_sound_desk__side_fastener_003" type="MeshInstance3D" parent="SoundDesk/Desk/06_sound_desk" unique_id=29477653]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, 0.76, 0.19, 0.24)
+
+[node name="06_sound_desk__side_fastener_004" type="MeshInstance3D" parent="SoundDesk/Desk/06_sound_desk" unique_id=361822821]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, 0.76, 0.65, 0.24)
+
+[node name="06_sound_desk__side_fastener_005" type="MeshInstance3D" parent="SoundDesk/Desk/06_sound_desk" unique_id=2096910993]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, 0.76, 0.79, 0.24)
+
+[node name="06_sound_desk__side_panel" type="MeshInstance3D" parent="SoundDesk/Desk/06_sound_desk" unique_id=1550604939]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.735, 0.425, 0)
+
+[node name="06_sound_desk__side_panel_001" type="MeshInstance3D" parent="SoundDesk/Desk/06_sound_desk" unique_id=1686260104]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.735, 0.425, 0)
+
+[node name="Mixer" type="Node3D" parent="SoundDesk" unique_id=1658964339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.39, 0.768, 0.025)
+
+[node name="07_mixing_console" type="Node3D" parent="SoundDesk/Mixer" unique_id=1478839223]
+metadata/extras = {
+"asset_id": "07_mixing_console",
+"reference": "references/",
+"title_ru": "Микшерный пульт",
+"units": "metres"
+}
+
+[node name="07_mixing_console__case_screw" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=343806913]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.46, 0.0801579, 0.21)
+
+[node name="07_mixing_console__case_screw_001" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=5312631]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.46, 0.15208772, -0.2)
+
+[node name="07_mixing_console__case_screw_002" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=827273548]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.46, 0.0801579, 0.21)
+
+[node name="07_mixing_console__case_screw_003" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1093040447]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.46, 0.15208772, -0.2)
+
+[node name="07_mixing_console__channel_button" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=919043071]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.405, 0.11338597, 0.032)
+
+[node name="07_mixing_console__channel_button_001" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=688013866]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.351, 0.11338597, 0.032)
+
+[node name="07_mixing_console__channel_button_002" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=17857669]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.297, 0.11338597, 0.032)
+
+[node name="07_mixing_console__channel_button_003" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2034457710]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.243, 0.11338597, 0.032)
+
+[node name="07_mixing_console__channel_button_004" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1882376416]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.189, 0.11338597, 0.032)
+
+[node name="07_mixing_console__channel_button_005" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=653344738]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.135, 0.11338597, 0.032)
+
+[node name="07_mixing_console__channel_button_006" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1412000173]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.081, 0.11338597, 0.032)
+
+[node name="07_mixing_console__channel_button_007" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=945012765]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.027, 0.11338597, 0.032)
+
+[node name="07_mixing_console__channel_button_008" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=468148528]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.027, 0.11338597, 0.032)
+
+[node name="07_mixing_console__channel_button_009" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=942653853]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.081, 0.11338597, 0.032)
+
+[node name="07_mixing_console__channel_button_010" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=388217616]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.135, 0.11338597, 0.032)
+
+[node name="07_mixing_console__channel_button_011" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2091972633]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.189, 0.11338597, 0.032)
+
+[node name="07_mixing_console__channel_button_012" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=464003816]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.243, 0.11338597, 0.032)
+
+[node name="07_mixing_console__channel_button_013" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1154123944]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.297, 0.11338597, 0.032)
+
+[node name="07_mixing_console__channel_button_014" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=128487008]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.351, 0.11338597, 0.032)
+
+[node name="07_mixing_console__channel_button_015" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=884521758]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.405, 0.11338597, 0.032)
+
+[node name="07_mixing_console__fader_cap" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1040796563]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.405, 0.09229825, 0.175)
+
+[node name="07_mixing_console__fader_cap_001" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1703658778]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.351, 0.09510526, 0.159)
+
+[node name="07_mixing_console__fader_cap_002" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=20077326]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.297, 0.09791228, 0.143)
+
+[node name="07_mixing_console__fader_cap_003" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=608972852]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.243, 0.100719295, 0.127)
+
+[node name="07_mixing_console__fader_cap_004" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=861668480]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.189, 0.10352632, 0.111)
+
+[node name="07_mixing_console__fader_cap_005" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=735747058]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.135, 0.09229825, 0.175)
+
+[node name="07_mixing_console__fader_cap_006" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2025924647]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.081, 0.09510526, 0.159)
+
+[node name="07_mixing_console__fader_cap_007" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=761636922]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.027, 0.09791228, 0.143)
+
+[node name="07_mixing_console__fader_cap_008" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1250427075]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.027, 0.100719295, 0.127)
+
+[node name="07_mixing_console__fader_cap_009" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1036183042]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.081, 0.10352632, 0.111)
+
+[node name="07_mixing_console__fader_cap_010" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1491027687]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.135, 0.09229825, 0.175)
+
+[node name="07_mixing_console__fader_cap_011" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1359225577]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.189, 0.09510526, 0.159)
+
+[node name="07_mixing_console__fader_cap_012" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=74246128]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.243, 0.09791228, 0.143)
+
+[node name="07_mixing_console__fader_cap_013" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=212080158]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.297, 0.100719295, 0.127)
+
+[node name="07_mixing_console__fader_cap_014" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=250136822]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.351, 0.10352632, 0.111)
+
+[node name="07_mixing_console__fader_cap_015" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=770720158]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.405, 0.09229825, 0.175)
+
+[node name="07_mixing_console__fader_slot" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1331346291]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.405, 0.0904386, 0.14)
+
+[node name="07_mixing_console__fader_slot_001" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1268275806]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.351, 0.0904386, 0.14)
+
+[node name="07_mixing_console__fader_slot_002" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1656971202]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.297, 0.0904386, 0.14)
+
+[node name="07_mixing_console__fader_slot_003" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1715575244]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.243, 0.0904386, 0.14)
+
+[node name="07_mixing_console__fader_slot_004" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1167248923]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.189, 0.0904386, 0.14)
+
+[node name="07_mixing_console__fader_slot_005" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1852013101]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.135, 0.0904386, 0.14)
+
+[node name="07_mixing_console__fader_slot_006" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1024268890]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.081, 0.0904386, 0.14)
+
+[node name="07_mixing_console__fader_slot_007" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2038777298]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.027, 0.0904386, 0.14)
+
+[node name="07_mixing_console__fader_slot_008" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=134722691]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.027, 0.0904386, 0.14)
+
+[node name="07_mixing_console__fader_slot_009" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1104426332]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.081, 0.0904386, 0.14)
+
+[node name="07_mixing_console__fader_slot_010" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2023107394]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.135, 0.0904386, 0.14)
+
+[node name="07_mixing_console__fader_slot_011" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1835537991]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.189, 0.0904386, 0.14)
+
+[node name="07_mixing_console__fader_slot_012" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=9763935]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.243, 0.0904386, 0.14)
+
+[node name="07_mixing_console__fader_slot_013" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1239332464]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.297, 0.0904386, 0.14)
+
+[node name="07_mixing_console__fader_slot_014" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1504682662]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.351, 0.0904386, 0.14)
+
+[node name="07_mixing_console__fader_slot_015" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1635834969]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.405, 0.0904386, 0.14)
+
+[node name="07_mixing_console__jack_hole" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=497400969]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, -0.34, 0.105, -0.29)
+
+[node name="07_mixing_console__jack_hole_001" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=835377532]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, -0.244, 0.105, -0.29)
+
+[node name="07_mixing_console__jack_hole_002" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2032323901]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, -0.148, 0.105, -0.29)
+
+[node name="07_mixing_console__jack_hole_003" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1308217943]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, -0.052, 0.105, -0.29)
+
+[node name="07_mixing_console__jack_hole_004" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1484180684]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0.044, 0.105, -0.29)
+
+[node name="07_mixing_console__jack_hole_005" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1039922570]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0.14, 0.105, -0.29)
+
+[node name="07_mixing_console__jack_hole_006" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1766800477]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0.236, 0.105, -0.29)
+
+[node name="07_mixing_console__jack_hole_007" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1406724161]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0.332, 0.105, -0.29)
+
+[node name="07_mixing_console__knob_cap" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=159053412]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.405, 0.16882457, -0.16758081)
+
+[node name="07_mixing_console__knob_cap_001" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1559179844]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.405, 0.15829824, -0.10758081)
+
+[node name="07_mixing_console__knob_cap_002" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1102153789]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.405, 0.14777192, -0.04758081)
+
+[node name="07_mixing_console__knob_cap_003" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1996777609]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.405, 0.13724561, 0.012419193)
+
+[node name="07_mixing_console__knob_cap_004" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1032541567]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.351, 0.16882457, -0.16758081)
+
+[node name="07_mixing_console__knob_cap_005" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=758704131]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.351, 0.15829824, -0.10758081)
+
+[node name="07_mixing_console__knob_cap_006" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=751539167]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.351, 0.14777192, -0.04758081)
+
+[node name="07_mixing_console__knob_cap_007" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1785667169]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.351, 0.13724561, 0.012419193)
+
+[node name="07_mixing_console__knob_cap_008" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2003618938]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.297, 0.16882457, -0.16758081)
+
+[node name="07_mixing_console__knob_cap_009" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=351201965]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.297, 0.15829824, -0.10758081)
+
+[node name="07_mixing_console__knob_cap_010" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=932602419]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.297, 0.14777192, -0.04758081)
+
+[node name="07_mixing_console__knob_cap_011" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=128576808]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.297, 0.13724561, 0.012419193)
+
+[node name="07_mixing_console__knob_cap_012" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1244979496]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.243, 0.16882457, -0.16758081)
+
+[node name="07_mixing_console__knob_cap_013" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1031035477]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.243, 0.15829824, -0.10758081)
+
+[node name="07_mixing_console__knob_cap_014" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1529534650]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.243, 0.14777192, -0.04758081)
+
+[node name="07_mixing_console__knob_cap_015" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1449246972]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.243, 0.13724561, 0.012419193)
+
+[node name="07_mixing_console__knob_cap_016" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=447646695]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.189, 0.16882457, -0.16758081)
+
+[node name="07_mixing_console__knob_cap_017" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1895318916]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.189, 0.15829824, -0.10758081)
+
+[node name="07_mixing_console__knob_cap_018" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2141241628]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.189, 0.14777192, -0.04758081)
+
+[node name="07_mixing_console__knob_cap_019" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1244181597]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.189, 0.13724561, 0.012419193)
+
+[node name="07_mixing_console__knob_cap_020" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1991558261]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.135, 0.16882457, -0.16758081)
+
+[node name="07_mixing_console__knob_cap_021" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=659869028]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.135, 0.15829824, -0.10758081)
+
+[node name="07_mixing_console__knob_cap_022" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1544537774]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.135, 0.14777192, -0.04758081)
+
+[node name="07_mixing_console__knob_cap_023" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1241973143]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.135, 0.13724561, 0.012419193)
+
+[node name="07_mixing_console__knob_cap_024" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1440688466]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.081, 0.16882457, -0.16758081)
+
+[node name="07_mixing_console__knob_cap_025" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1882712398]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.081, 0.15829824, -0.10758081)
+
+[node name="07_mixing_console__knob_cap_026" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=357868312]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.081, 0.14777192, -0.04758081)
+
+[node name="07_mixing_console__knob_cap_027" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1066795919]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.081, 0.13724561, 0.012419193)
+
+[node name="07_mixing_console__knob_cap_028" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2042179978]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.027, 0.16882457, -0.16758081)
+
+[node name="07_mixing_console__knob_cap_029" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1389116562]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.027, 0.15829824, -0.10758081)
+
+[node name="07_mixing_console__knob_cap_030" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=538721996]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.027, 0.14777192, -0.04758081)
+
+[node name="07_mixing_console__knob_cap_031" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=716415345]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.027, 0.13724561, 0.012419193)
+
+[node name="07_mixing_console__knob_cap_032" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1382598771]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.027, 0.16882457, -0.16758081)
+
+[node name="07_mixing_console__knob_cap_033" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=216833747]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.027, 0.15829824, -0.10758081)
+
+[node name="07_mixing_console__knob_cap_034" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=490955152]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.027, 0.14777192, -0.04758081)
+
+[node name="07_mixing_console__knob_cap_035" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=313665787]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.027, 0.13724561, 0.012419193)
+
+[node name="07_mixing_console__knob_cap_036" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1902793058]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.081, 0.16882457, -0.16758081)
+
+[node name="07_mixing_console__knob_cap_037" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=829670174]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.081, 0.15829824, -0.10758081)
+
+[node name="07_mixing_console__knob_cap_038" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=872938367]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.081, 0.14777192, -0.04758081)
+
+[node name="07_mixing_console__knob_cap_039" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1444165390]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.081, 0.13724561, 0.012419193)
+
+[node name="07_mixing_console__knob_cap_040" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=987293320]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.135, 0.16882457, -0.16758081)
+
+[node name="07_mixing_console__knob_cap_041" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1207567382]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.135, 0.15829824, -0.10758081)
+
+[node name="07_mixing_console__knob_cap_042" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=986645622]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.135, 0.14777192, -0.04758081)
+
+[node name="07_mixing_console__knob_cap_043" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2109521462]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.135, 0.13724561, 0.012419193)
+
+[node name="07_mixing_console__knob_cap_044" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=220164237]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.189, 0.16882457, -0.16758081)
+
+[node name="07_mixing_console__knob_cap_045" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=344399313]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.189, 0.15829824, -0.10758081)
+
+[node name="07_mixing_console__knob_cap_046" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1197030301]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.189, 0.14777192, -0.04758081)
+
+[node name="07_mixing_console__knob_cap_047" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1262051463]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.189, 0.13724561, 0.012419193)
+
+[node name="07_mixing_console__knob_cap_048" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=728785252]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.243, 0.16882457, -0.16758081)
+
+[node name="07_mixing_console__knob_cap_049" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1045757653]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.243, 0.15829824, -0.10758081)
+
+[node name="07_mixing_console__knob_cap_050" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1517601866]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.243, 0.14777192, -0.04758081)
+
+[node name="07_mixing_console__knob_cap_051" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=380006510]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.243, 0.13724561, 0.012419193)
+
+[node name="07_mixing_console__knob_cap_052" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1306646195]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.297, 0.16882457, -0.16758081)
+
+[node name="07_mixing_console__knob_cap_053" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=296727134]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.297, 0.15829824, -0.10758081)
+
+[node name="07_mixing_console__knob_cap_054" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1082269141]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.297, 0.14777192, -0.04758081)
+
+[node name="07_mixing_console__knob_cap_055" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=215263065]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.297, 0.13724561, 0.012419193)
+
+[node name="07_mixing_console__knob_cap_056" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1787862076]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.351, 0.16882457, -0.16758081)
+
+[node name="07_mixing_console__knob_cap_057" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2089396780]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.351, 0.15829824, -0.10758081)
+
+[node name="07_mixing_console__knob_cap_058" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1471190538]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.351, 0.14777192, -0.04758081)
+
+[node name="07_mixing_console__knob_cap_059" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1504830672]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.351, 0.13724561, 0.012419193)
+
+[node name="07_mixing_console__knob_cap_060" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=278482135]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.405, 0.16882457, -0.16758081)
+
+[node name="07_mixing_console__knob_cap_061" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1717376586]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.405, 0.15829824, -0.10758081)
+
+[node name="07_mixing_console__knob_cap_062" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1419825447]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.405, 0.14777192, -0.04758081)
+
+[node name="07_mixing_console__knob_cap_063" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1385428112]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.405, 0.13724561, 0.012419193)
+
+[node name="07_mixing_console__knob_index" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=601680164]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.405, 0.17082456, -0.166)
+
+[node name="07_mixing_console__knob_index_001" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1682458866]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.405, 0.16029824, -0.106)
+
+[node name="07_mixing_console__knob_index_002" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=989577501]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.405, 0.14977193, -0.046)
+
+[node name="07_mixing_console__knob_index_003" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2101569647]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.405, 0.13924561, 0.014)
+
+[node name="07_mixing_console__knob_index_004" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1324750030]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.351, 0.17082456, -0.166)
+
+[node name="07_mixing_console__knob_index_005" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1616839570]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.351, 0.16029824, -0.106)
+
+[node name="07_mixing_console__knob_index_006" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=243226062]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.351, 0.14977193, -0.046)
+
+[node name="07_mixing_console__knob_index_007" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=426949707]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.351, 0.13924561, 0.014)
+
+[node name="07_mixing_console__knob_index_008" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1204956041]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.297, 0.17082456, -0.166)
+
+[node name="07_mixing_console__knob_index_009" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1060410955]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.297, 0.16029824, -0.106)
+
+[node name="07_mixing_console__knob_index_010" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1637419372]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.297, 0.14977193, -0.046)
+
+[node name="07_mixing_console__knob_index_011" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=191949716]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.297, 0.13924561, 0.014)
+
+[node name="07_mixing_console__knob_index_012" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=830804103]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.243, 0.17082456, -0.166)
+
+[node name="07_mixing_console__knob_index_013" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=291350584]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.243, 0.16029824, -0.106)
+
+[node name="07_mixing_console__knob_index_014" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1026272171]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.243, 0.14977193, -0.046)
+
+[node name="07_mixing_console__knob_index_015" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=680221558]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.243, 0.13924561, 0.014)
+
+[node name="07_mixing_console__knob_index_016" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=307070092]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.189, 0.17082456, -0.166)
+
+[node name="07_mixing_console__knob_index_017" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1626429839]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.189, 0.16029824, -0.106)
+
+[node name="07_mixing_console__knob_index_018" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=416123670]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.189, 0.14977193, -0.046)
+
+[node name="07_mixing_console__knob_index_019" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=127798892]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.189, 0.13924561, 0.014)
+
+[node name="07_mixing_console__knob_index_020" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=330926842]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.135, 0.17082456, -0.166)
+
+[node name="07_mixing_console__knob_index_021" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1342236149]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.135, 0.16029824, -0.106)
+
+[node name="07_mixing_console__knob_index_022" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=851654661]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.135, 0.14977193, -0.046)
+
+[node name="07_mixing_console__knob_index_023" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1313998997]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.135, 0.13924561, 0.014)
+
+[node name="07_mixing_console__knob_index_024" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1729819216]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.081, 0.17082456, -0.166)
+
+[node name="07_mixing_console__knob_index_025" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2028820412]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.081, 0.16029824, -0.106)
+
+[node name="07_mixing_console__knob_index_026" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=113636423]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.081, 0.14977193, -0.046)
+
+[node name="07_mixing_console__knob_index_027" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1165743816]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.081, 0.13924561, 0.014)
+
+[node name="07_mixing_console__knob_index_028" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1043038247]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.027, 0.17082456, -0.166)
+
+[node name="07_mixing_console__knob_index_029" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=725502738]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.027, 0.16029824, -0.106)
+
+[node name="07_mixing_console__knob_index_030" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=223987616]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.027, 0.14977193, -0.046)
+
+[node name="07_mixing_console__knob_index_031" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1111721223]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, -0.027, 0.13924561, 0.014)
+
+[node name="07_mixing_console__knob_index_032" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=84116204]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.027, 0.17082456, -0.166)
+
+[node name="07_mixing_console__knob_index_033" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1509773538]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.027, 0.16029824, -0.106)
+
+[node name="07_mixing_console__knob_index_034" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=795861910]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.027, 0.14977193, -0.046)
+
+[node name="07_mixing_console__knob_index_035" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=224381179]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.027, 0.13924561, 0.014)
+
+[node name="07_mixing_console__knob_index_036" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1917338982]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.081, 0.17082456, -0.166)
+
+[node name="07_mixing_console__knob_index_037" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=668278548]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.081, 0.16029824, -0.106)
+
+[node name="07_mixing_console__knob_index_038" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1704689065]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.081, 0.14977193, -0.046)
+
+[node name="07_mixing_console__knob_index_039" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1142329086]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.081, 0.13924561, 0.014)
+
+[node name="07_mixing_console__knob_index_040" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=453480643]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.135, 0.17082456, -0.166)
+
+[node name="07_mixing_console__knob_index_041" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=445920362]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.135, 0.16029824, -0.106)
+
+[node name="07_mixing_console__knob_index_042" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=84811681]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.135, 0.14977193, -0.046)
+
+[node name="07_mixing_console__knob_index_043" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=555813304]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.135, 0.13924561, 0.014)
+
+[node name="07_mixing_console__knob_index_044" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1674419783]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.189, 0.17082456, -0.166)
+
+[node name="07_mixing_console__knob_index_045" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=411630867]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.189, 0.16029824, -0.106)
+
+[node name="07_mixing_console__knob_index_046" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1571849068]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.189, 0.14977193, -0.046)
+
+[node name="07_mixing_console__knob_index_047" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=693804637]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.189, 0.13924561, 0.014)
+
+[node name="07_mixing_console__knob_index_048" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1298491461]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.243, 0.17082456, -0.166)
+
+[node name="07_mixing_console__knob_index_049" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1603733575]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.243, 0.16029824, -0.106)
+
+[node name="07_mixing_console__knob_index_050" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1976976897]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.243, 0.14977193, -0.046)
+
+[node name="07_mixing_console__knob_index_051" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1463106872]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.243, 0.13924561, 0.014)
+
+[node name="07_mixing_console__knob_index_052" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1370432032]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.297, 0.17082456, -0.166)
+
+[node name="07_mixing_console__knob_index_053" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=281464800]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.297, 0.16029824, -0.106)
+
+[node name="07_mixing_console__knob_index_054" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1917194449]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.297, 0.14977193, -0.046)
+
+[node name="07_mixing_console__knob_index_055" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=675547501]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.297, 0.13924561, 0.014)
+
+[node name="07_mixing_console__knob_index_056" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1376023030]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.351, 0.17082456, -0.166)
+
+[node name="07_mixing_console__knob_index_057" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=884817792]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.351, 0.16029824, -0.106)
+
+[node name="07_mixing_console__knob_index_058" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=446300275]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.351, 0.14977193, -0.046)
+
+[node name="07_mixing_console__knob_index_059" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1512007007]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.351, 0.13924561, 0.014)
+
+[node name="07_mixing_console__knob_index_060" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=924805013]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.405, 0.17082456, -0.166)
+
+[node name="07_mixing_console__knob_index_061" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1652671746]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.405, 0.16029824, -0.106)
+
+[node name="07_mixing_console__knob_index_062" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=233457046]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.405, 0.14977193, -0.046)
+
+[node name="07_mixing_console__knob_index_063" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=427453046]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279948, 0, 0.17279948, 0.98495704, 0.405, 0.13924561, 0.014)
+
+[node name="07_mixing_console__level_led" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=605954391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.405, 0.15442105, -0.219)
+
+[node name="07_mixing_console__level_led_001" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1313496467]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.405, 0.15301755, -0.211)
+
+[node name="07_mixing_console__level_led_002" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=496133566]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.405, 0.15161404, -0.203)
+
+[node name="07_mixing_console__level_led_003" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1686076832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.405, 0.15021053, -0.195)
+
+[node name="07_mixing_console__level_led_004" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1369729452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.351, 0.15442105, -0.219)
+
+[node name="07_mixing_console__level_led_005" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1566840907]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.351, 0.15301755, -0.211)
+
+[node name="07_mixing_console__level_led_006" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=46641758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.351, 0.15161404, -0.203)
+
+[node name="07_mixing_console__level_led_007" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1058041750]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.351, 0.15021053, -0.195)
+
+[node name="07_mixing_console__level_led_008" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=782700916]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.297, 0.15442105, -0.219)
+
+[node name="07_mixing_console__level_led_009" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=115317020]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.297, 0.15301755, -0.211)
+
+[node name="07_mixing_console__level_led_010" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1920142405]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.297, 0.15161404, -0.203)
+
+[node name="07_mixing_console__level_led_011" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=345239479]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.297, 0.15021053, -0.195)
+
+[node name="07_mixing_console__level_led_012" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1108455630]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.243, 0.15442105, -0.219)
+
+[node name="07_mixing_console__level_led_013" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=674397405]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.243, 0.15301755, -0.211)
+
+[node name="07_mixing_console__level_led_014" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1129100903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.243, 0.15161404, -0.203)
+
+[node name="07_mixing_console__level_led_015" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=685022146]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.243, 0.15021053, -0.195)
+
+[node name="07_mixing_console__level_led_016" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2116270562]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.189, 0.15442105, -0.219)
+
+[node name="07_mixing_console__level_led_017" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1445146459]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.189, 0.15301755, -0.211)
+
+[node name="07_mixing_console__level_led_018" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1109283416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.189, 0.15161404, -0.203)
+
+[node name="07_mixing_console__level_led_019" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=437241903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.189, 0.15021053, -0.195)
+
+[node name="07_mixing_console__level_led_020" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1097735036]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.135, 0.15442105, -0.219)
+
+[node name="07_mixing_console__level_led_021" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=753591739]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.135, 0.15301755, -0.211)
+
+[node name="07_mixing_console__level_led_022" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1975662977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.135, 0.15161404, -0.203)
+
+[node name="07_mixing_console__level_led_023" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=551583706]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.135, 0.15021053, -0.195)
+
+[node name="07_mixing_console__level_led_024" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=769699821]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.081, 0.15442105, -0.219)
+
+[node name="07_mixing_console__level_led_025" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=481568232]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.081, 0.15301755, -0.211)
+
+[node name="07_mixing_console__level_led_026" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1194108936]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.081, 0.15161404, -0.203)
+
+[node name="07_mixing_console__level_led_027" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1520219570]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.081, 0.15021053, -0.195)
+
+[node name="07_mixing_console__level_led_028" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2037764652]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.027, 0.15442105, -0.219)
+
+[node name="07_mixing_console__level_led_029" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1910095635]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.027, 0.15301755, -0.211)
+
+[node name="07_mixing_console__level_led_030" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1058636261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.027, 0.15161404, -0.203)
+
+[node name="07_mixing_console__level_led_031" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=228961767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.027, 0.15021053, -0.195)
+
+[node name="07_mixing_console__level_led_032" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1359990484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.027, 0.15442105, -0.219)
+
+[node name="07_mixing_console__level_led_033" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1915491256]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.027, 0.15301755, -0.211)
+
+[node name="07_mixing_console__level_led_034" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=240226778]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.027, 0.15161404, -0.203)
+
+[node name="07_mixing_console__level_led_035" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1990042198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.027, 0.15021053, -0.195)
+
+[node name="07_mixing_console__level_led_036" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=818920748]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.081, 0.15442105, -0.219)
+
+[node name="07_mixing_console__level_led_037" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=42569962]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.081, 0.15301755, -0.211)
+
+[node name="07_mixing_console__level_led_038" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1593695741]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.081, 0.15161404, -0.203)
+
+[node name="07_mixing_console__level_led_039" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1649817607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.081, 0.15021053, -0.195)
+
+[node name="07_mixing_console__level_led_040" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=804666857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.135, 0.15442105, -0.219)
+
+[node name="07_mixing_console__level_led_041" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2050827976]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.135, 0.15301755, -0.211)
+
+[node name="07_mixing_console__level_led_042" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=652362607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.135, 0.15161404, -0.203)
+
+[node name="07_mixing_console__level_led_043" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=457300315]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.135, 0.15021053, -0.195)
+
+[node name="07_mixing_console__level_led_044" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=728826324]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.189, 0.15442105, -0.219)
+
+[node name="07_mixing_console__level_led_045" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=333041971]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.189, 0.15301755, -0.211)
+
+[node name="07_mixing_console__level_led_046" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1328847131]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.189, 0.15161404, -0.203)
+
+[node name="07_mixing_console__level_led_047" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1863093934]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.189, 0.15021053, -0.195)
+
+[node name="07_mixing_console__level_led_048" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1970804398]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.243, 0.15442105, -0.219)
+
+[node name="07_mixing_console__level_led_049" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=206421090]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.243, 0.15301755, -0.211)
+
+[node name="07_mixing_console__level_led_050" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=229611665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.243, 0.15161404, -0.203)
+
+[node name="07_mixing_console__level_led_051" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2041778733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.243, 0.15021053, -0.195)
+
+[node name="07_mixing_console__level_led_052" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1309621573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.297, 0.15442105, -0.219)
+
+[node name="07_mixing_console__level_led_053" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2140008706]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.297, 0.15301755, -0.211)
+
+[node name="07_mixing_console__level_led_054" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=12783983]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.297, 0.15161404, -0.203)
+
+[node name="07_mixing_console__level_led_055" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1155212512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.297, 0.15021053, -0.195)
+
+[node name="07_mixing_console__level_led_056" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=56875367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.351, 0.15442105, -0.219)
+
+[node name="07_mixing_console__level_led_057" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1484721750]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.351, 0.15301755, -0.211)
+
+[node name="07_mixing_console__level_led_058" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1589215109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.351, 0.15161404, -0.203)
+
+[node name="07_mixing_console__level_led_059" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1751190474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.351, 0.15021053, -0.195)
+
+[node name="07_mixing_console__level_led_060" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=967071914]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.405, 0.15442105, -0.219)
+
+[node name="07_mixing_console__level_led_061" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=344587096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.405, 0.15301755, -0.211)
+
+[node name="07_mixing_console__level_led_062" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2089310959]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.405, 0.15161404, -0.203)
+
+[node name="07_mixing_console__level_led_063" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=119304956]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.405, 0.15021053, -0.195)
+
+[node name="07_mixing_console__printed_control_face" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=928434744]
+
+[node name="07_mixing_console__rear_jack" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=772547812]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, -0.34, 0.105, -0.286)
+
+[node name="07_mixing_console__rear_jack_001" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=902987551]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, -0.244, 0.105, -0.286)
+
+[node name="07_mixing_console__rear_jack_002" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=580542440]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, -0.148, 0.105, -0.286)
+
+[node name="07_mixing_console__rear_jack_003" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=303030314]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, -0.052, 0.105, -0.286)
+
+[node name="07_mixing_console__rear_jack_004" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1564194752]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0.044, 0.105, -0.286)
+
+[node name="07_mixing_console__rear_jack_005" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1859954143]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0.14, 0.105, -0.286)
+
+[node name="07_mixing_console__rear_jack_006" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1565605209]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0.236, 0.105, -0.286)
+
+[node name="07_mixing_console__rear_jack_007" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1581762307]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0.332, 0.105, -0.286)
+
+[node name="07_mixing_console__rotary_pot" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=71007570]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.405, 0.15582456, -0.17)
+
+[node name="07_mixing_console__rotary_pot_001" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=324134873]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.405, 0.14529824, -0.11)
+
+[node name="07_mixing_console__rotary_pot_002" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1339940742]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.405, 0.13477193, -0.05)
+
+[node name="07_mixing_console__rotary_pot_003" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1743813959]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.405, 0.124245614, 0.01)
+
+[node name="07_mixing_console__rotary_pot_004" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1191985407]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.351, 0.15582456, -0.17)
+
+[node name="07_mixing_console__rotary_pot_005" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1300625131]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.351, 0.14529824, -0.11)
+
+[node name="07_mixing_console__rotary_pot_006" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=832057374]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.351, 0.13477193, -0.05)
+
+[node name="07_mixing_console__rotary_pot_007" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=934945229]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.351, 0.124245614, 0.01)
+
+[node name="07_mixing_console__rotary_pot_008" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=161503257]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.297, 0.15582456, -0.17)
+
+[node name="07_mixing_console__rotary_pot_009" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=403853159]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.297, 0.14529824, -0.11)
+
+[node name="07_mixing_console__rotary_pot_010" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1933921237]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.297, 0.13477193, -0.05)
+
+[node name="07_mixing_console__rotary_pot_011" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=405896717]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.297, 0.124245614, 0.01)
+
+[node name="07_mixing_console__rotary_pot_012" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=218568895]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.243, 0.15582456, -0.17)
+
+[node name="07_mixing_console__rotary_pot_013" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=112265408]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.243, 0.14529824, -0.11)
+
+[node name="07_mixing_console__rotary_pot_014" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1458507839]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.243, 0.13477193, -0.05)
+
+[node name="07_mixing_console__rotary_pot_015" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2045642565]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.243, 0.124245614, 0.01)
+
+[node name="07_mixing_console__rotary_pot_016" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=967637297]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.189, 0.15582456, -0.17)
+
+[node name="07_mixing_console__rotary_pot_017" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1268792524]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.189, 0.14529824, -0.11)
+
+[node name="07_mixing_console__rotary_pot_018" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=449061117]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.189, 0.13477193, -0.05)
+
+[node name="07_mixing_console__rotary_pot_019" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=365289]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.189, 0.124245614, 0.01)
+
+[node name="07_mixing_console__rotary_pot_020" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=797216819]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.135, 0.15582456, -0.17)
+
+[node name="07_mixing_console__rotary_pot_021" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1521289294]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.135, 0.14529824, -0.11)
+
+[node name="07_mixing_console__rotary_pot_022" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=328168797]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.135, 0.13477193, -0.05)
+
+[node name="07_mixing_console__rotary_pot_023" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=230166919]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.135, 0.124245614, 0.01)
+
+[node name="07_mixing_console__rotary_pot_024" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1858162431]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.081, 0.15582456, -0.17)
+
+[node name="07_mixing_console__rotary_pot_025" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1218070985]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.081, 0.14529824, -0.11)
+
+[node name="07_mixing_console__rotary_pot_026" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1498734337]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.081, 0.13477193, -0.05)
+
+[node name="07_mixing_console__rotary_pot_027" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=965409974]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.081, 0.124245614, 0.01)
+
+[node name="07_mixing_console__rotary_pot_028" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=766307335]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.027, 0.15582456, -0.17)
+
+[node name="07_mixing_console__rotary_pot_029" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1986722433]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.027, 0.14529824, -0.11)
+
+[node name="07_mixing_console__rotary_pot_030" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=631424646]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.027, 0.13477193, -0.05)
+
+[node name="07_mixing_console__rotary_pot_031" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=925569329]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, -0.027, 0.124245614, 0.01)
+
+[node name="07_mixing_console__rotary_pot_032" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=357765235]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.027, 0.15582456, -0.17)
+
+[node name="07_mixing_console__rotary_pot_033" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=971009066]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.027, 0.14529824, -0.11)
+
+[node name="07_mixing_console__rotary_pot_034" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1838657772]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.027, 0.13477193, -0.05)
+
+[node name="07_mixing_console__rotary_pot_035" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=655837343]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.027, 0.124245614, 0.01)
+
+[node name="07_mixing_console__rotary_pot_036" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=959873934]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.081, 0.15582456, -0.17)
+
+[node name="07_mixing_console__rotary_pot_037" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1605357036]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.081, 0.14529824, -0.11)
+
+[node name="07_mixing_console__rotary_pot_038" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=566747866]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.081, 0.13477193, -0.05)
+
+[node name="07_mixing_console__rotary_pot_039" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=980959508]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.081, 0.124245614, 0.01)
+
+[node name="07_mixing_console__rotary_pot_040" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=757762575]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.135, 0.15582456, -0.17)
+
+[node name="07_mixing_console__rotary_pot_041" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1482064167]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.135, 0.14529824, -0.11)
+
+[node name="07_mixing_console__rotary_pot_042" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1700206460]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.135, 0.13477193, -0.05)
+
+[node name="07_mixing_console__rotary_pot_043" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=569080301]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.135, 0.124245614, 0.01)
+
+[node name="07_mixing_console__rotary_pot_044" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=946916768]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.189, 0.15582456, -0.17)
+
+[node name="07_mixing_console__rotary_pot_045" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=486512502]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.189, 0.14529824, -0.11)
+
+[node name="07_mixing_console__rotary_pot_046" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1802955457]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.189, 0.13477193, -0.05)
+
+[node name="07_mixing_console__rotary_pot_047" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1370336714]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.189, 0.124245614, 0.01)
+
+[node name="07_mixing_console__rotary_pot_048" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=469506733]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.243, 0.15582456, -0.17)
+
+[node name="07_mixing_console__rotary_pot_049" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1720090150]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.243, 0.14529824, -0.11)
+
+[node name="07_mixing_console__rotary_pot_050" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1516986413]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.243, 0.13477193, -0.05)
+
+[node name="07_mixing_console__rotary_pot_051" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=190908986]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.243, 0.124245614, 0.01)
+
+[node name="07_mixing_console__rotary_pot_052" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1163103698]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.297, 0.15582456, -0.17)
+
+[node name="07_mixing_console__rotary_pot_053" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=970798221]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.297, 0.14529824, -0.11)
+
+[node name="07_mixing_console__rotary_pot_054" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1701365446]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.297, 0.13477193, -0.05)
+
+[node name="07_mixing_console__rotary_pot_055" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=627923045]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.297, 0.124245614, 0.01)
+
+[node name="07_mixing_console__rotary_pot_056" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=350036078]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.351, 0.15582456, -0.17)
+
+[node name="07_mixing_console__rotary_pot_057" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=974152007]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.351, 0.14529824, -0.11)
+
+[node name="07_mixing_console__rotary_pot_058" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=2003403508]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.351, 0.13477193, -0.05)
+
+[node name="07_mixing_console__rotary_pot_059" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1492816147]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.351, 0.124245614, 0.01)
+
+[node name="07_mixing_console__rotary_pot_060" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=824031658]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.405, 0.15582456, -0.17)
+
+[node name="07_mixing_console__rotary_pot_061" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=128555053]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.405, 0.14529824, -0.11)
+
+[node name="07_mixing_console__rotary_pot_062" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1912166901]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.405, 0.13477193, -0.05)
+
+[node name="07_mixing_console__rotary_pot_063" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=865351539]
+transform = Transform3D(1, 0, 0, 0, 0.98495704, -0.17279942, 0, 0.17279942, 0.98495704, 0.405, 0.124245614, 0.01)
+
+[node name="07_mixing_console__side_grip" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1993281845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46, 0.085, 0)
+
+[node name="07_mixing_console__side_grip_001" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=1396034540]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.46, 0.085, 0)
+
+[node name="07_mixing_console__sloping_case" type="MeshInstance3D" parent="SoundDesk/Mixer/07_mixing_console" unique_id=350283174]
+
+[node name="Laptop" type="Node3D" parent="SoundDesk" unique_id=1671538845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.53, 0.768, -0.07)
+
+[node name="08_audio_laptop" type="Node3D" parent="SoundDesk/Laptop" unique_id=520019153]
+metadata/extras = {
+"asset_id": "08_audio_laptop",
+"reference": "references/",
+"title_ru": "Ноутбук со звуковыми дорожками",
+"units": "metres"
+}
+
+[node name="08_audio_laptop__base" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1088256825]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.012, 0)
+
+[node name="08_audio_laptop__hinge" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=322710854]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, -0.13, 0.025, -0.112)
+
+[node name="08_audio_laptop__hinge_001" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=756834626]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, 0.13, 0.025, -0.112)
+
+[node name="08_audio_laptop__key" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1318684014]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.147, 0.029, 0.018)
+
+[node name="08_audio_laptop__key_001" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=526704212]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1244, 0.029, 0.018)
+
+[node name="08_audio_laptop__key_002" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1545313253]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1018, 0.029, 0.018)
+
+[node name="08_audio_laptop__key_003" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1960711467]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0792, 0.029, 0.018)
+
+[node name="08_audio_laptop__key_004" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1130070264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0566, 0.029, 0.018)
+
+[node name="08_audio_laptop__key_005" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=446959965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.034, 0.029, 0.018)
+
+[node name="08_audio_laptop__key_006" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=2093492954]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0114, 0.029, 0.018)
+
+[node name="08_audio_laptop__key_007" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=655966082]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0112, 0.029, 0.018)
+
+[node name="08_audio_laptop__key_008" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1161936986]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0338, 0.029, 0.018)
+
+[node name="08_audio_laptop__key_009" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1272975358]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0564, 0.029, 0.018)
+
+[node name="08_audio_laptop__key_010" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=2115480110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.079, 0.029, 0.018)
+
+[node name="08_audio_laptop__key_011" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=844546919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1016, 0.029, 0.018)
+
+[node name="08_audio_laptop__key_012" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1491146914]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1242, 0.029, 0.018)
+
+[node name="08_audio_laptop__key_013" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=930390274]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1468, 0.029, 0.018)
+
+[node name="08_audio_laptop__key_014" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=93677105]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.147, 0.029, -0.005)
+
+[node name="08_audio_laptop__key_015" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=311422231]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1244, 0.029, -0.005)
+
+[node name="08_audio_laptop__key_016" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1122747787]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1018, 0.029, -0.005)
+
+[node name="08_audio_laptop__key_017" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1773839545]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0792, 0.029, -0.005)
+
+[node name="08_audio_laptop__key_018" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=444527885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0566, 0.029, -0.005)
+
+[node name="08_audio_laptop__key_019" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1502287701]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.034, 0.029, -0.005)
+
+[node name="08_audio_laptop__key_020" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=971460493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0114, 0.029, -0.005)
+
+[node name="08_audio_laptop__key_021" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1527517278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0112, 0.029, -0.005)
+
+[node name="08_audio_laptop__key_022" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=268122009]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0338, 0.029, -0.005)
+
+[node name="08_audio_laptop__key_023" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=281387776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0564, 0.029, -0.005)
+
+[node name="08_audio_laptop__key_024" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=664175978]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.079, 0.029, -0.005)
+
+[node name="08_audio_laptop__key_025" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1786197039]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1016, 0.029, -0.005)
+
+[node name="08_audio_laptop__key_026" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1067572958]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1242, 0.029, -0.005)
+
+[node name="08_audio_laptop__key_027" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1735029173]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1468, 0.029, -0.005)
+
+[node name="08_audio_laptop__key_028" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=155768163]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.147, 0.029, -0.028)
+
+[node name="08_audio_laptop__key_029" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1489331261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1244, 0.029, -0.028)
+
+[node name="08_audio_laptop__key_030" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=455669337]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1018, 0.029, -0.028)
+
+[node name="08_audio_laptop__key_031" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=904617362]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0792, 0.029, -0.028)
+
+[node name="08_audio_laptop__key_032" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=115622942]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0566, 0.029, -0.028)
+
+[node name="08_audio_laptop__key_033" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=274626193]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.034, 0.029, -0.028)
+
+[node name="08_audio_laptop__key_034" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1330469665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0114, 0.029, -0.028)
+
+[node name="08_audio_laptop__key_035" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=431449491]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0112, 0.029, -0.028)
+
+[node name="08_audio_laptop__key_036" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=70116300]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0338, 0.029, -0.028)
+
+[node name="08_audio_laptop__key_037" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=389297092]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0564, 0.029, -0.028)
+
+[node name="08_audio_laptop__key_038" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=852511863]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.079, 0.029, -0.028)
+
+[node name="08_audio_laptop__key_039" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1783775904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1016, 0.029, -0.028)
+
+[node name="08_audio_laptop__key_040" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=120846273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1242, 0.029, -0.028)
+
+[node name="08_audio_laptop__key_041" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1191106993]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1468, 0.029, -0.028)
+
+[node name="08_audio_laptop__key_042" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=2024973205]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.147, 0.029, -0.051)
+
+[node name="08_audio_laptop__key_043" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=677643195]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1244, 0.029, -0.051)
+
+[node name="08_audio_laptop__key_044" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1401525805]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1018, 0.029, -0.051)
+
+[node name="08_audio_laptop__key_045" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1525914049]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0792, 0.029, -0.051)
+
+[node name="08_audio_laptop__key_046" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=2042593737]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0566, 0.029, -0.051)
+
+[node name="08_audio_laptop__key_047" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=94346354]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.034, 0.029, -0.051)
+
+[node name="08_audio_laptop__key_048" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=599586969]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0114, 0.029, -0.051)
+
+[node name="08_audio_laptop__key_049" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=412209291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0112, 0.029, -0.051)
+
+[node name="08_audio_laptop__key_050" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=231669324]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0338, 0.029, -0.051)
+
+[node name="08_audio_laptop__key_051" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=921142282]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0564, 0.029, -0.051)
+
+[node name="08_audio_laptop__key_052" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=247168840]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.079, 0.029, -0.051)
+
+[node name="08_audio_laptop__key_053" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=160073481]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1016, 0.029, -0.051)
+
+[node name="08_audio_laptop__key_054" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1911038853]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1242, 0.029, -0.051)
+
+[node name="08_audio_laptop__key_055" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=578850287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1468, 0.029, -0.051)
+
+[node name="08_audio_laptop__key_056" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1988009497]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.147, 0.029, -0.074)
+
+[node name="08_audio_laptop__key_057" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=879013137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1244, 0.029, -0.074)
+
+[node name="08_audio_laptop__key_058" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=661321255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1018, 0.029, -0.074)
+
+[node name="08_audio_laptop__key_059" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1072747163]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0792, 0.029, -0.074)
+
+[node name="08_audio_laptop__key_060" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=671319164]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0566, 0.029, -0.074)
+
+[node name="08_audio_laptop__key_061" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=2073505503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.034, 0.029, -0.074)
+
+[node name="08_audio_laptop__key_062" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=55555433]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0114, 0.029, -0.074)
+
+[node name="08_audio_laptop__key_063" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=815783063]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0112, 0.029, -0.074)
+
+[node name="08_audio_laptop__key_064" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=2002014086]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0338, 0.029, -0.074)
+
+[node name="08_audio_laptop__key_065" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=870527351]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0564, 0.029, -0.074)
+
+[node name="08_audio_laptop__key_066" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=541908084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.079, 0.029, -0.074)
+
+[node name="08_audio_laptop__key_067" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1647926633]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1016, 0.029, -0.074)
+
+[node name="08_audio_laptop__key_068" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1433117628]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1242, 0.029, -0.074)
+
+[node name="08_audio_laptop__key_069" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=2082614763]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1468, 0.029, -0.074)
+
+[node name="08_audio_laptop__keyboard_recess" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=412262350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, -0.032)
+
+[node name="08_audio_laptop__lid" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1092986728]
+transform = Transform3D(1, 0, 0, 0, 0.97437006, 0.22495103, 0, -0.22495103, 0.97437006, 0, 0.12828323, -0.1368448)
+
+[node name="08_audio_laptop__rubber_pad" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=496724001]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.14, -0.001, 0.08)
+
+[node name="08_audio_laptop__rubber_pad_001" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=715275621]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.14, -0.001, -0.07)
+
+[node name="08_audio_laptop__rubber_pad_002" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=2053618034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14, -0.001, 0.08)
+
+[node name="08_audio_laptop__rubber_pad_003" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=428292283]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14, -0.001, -0.07)
+
+[node name="08_audio_laptop__screen" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=81436613]
+transform = Transform3D(1, 0, 0, 0, 0.97437006, 0.22495103, 0, -0.22495103, 0.97437006, 0, 0.025, -0.113)
+
+[node name="08_audio_laptop__spacebar" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=256095767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.029, 0.035)
+
+[node name="08_audio_laptop__trackpad" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1236857777]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0.081)
+
+[node name="08_audio_laptop__webcam" type="MeshInstance3D" parent="SoundDesk/Laptop/08_audio_laptop" unique_id=1747644]
+transform = Transform3D(1, 0, 0, 0, 0.22495085, -0.9743701, 0, 0.9743701, 0.22495085, 0, 0.2255711, -0.15109503)
+
+[node name="Programme" type="Node3D" parent="SoundDesk" unique_id=684949096]
+transform = Transform3D(0.99280864, 0, -0.119712204, 0, 1, 0, 0.119712204, 0, 0.99280864, 0.83, 0.769, 0.12)
+
+[node name="17_performance_programme" type="Node3D" parent="SoundDesk/Programme" unique_id=1712283244]
+metadata/extras = {
+"asset_id": "17_performance_programme",
+"reference": "references/",
+"title_ru": "Программа выступления",
+"units": "metres"
+}
+
+[node name="17_performance_programme__folded_lower_pages" type="MeshInstance3D" parent="SoundDesk/Programme/17_performance_programme" unique_id=2019894800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
+
+[node name="17_performance_programme__printed_top_sheet" type="MeshInstance3D" parent="SoundDesk/Programme/17_performance_programme" unique_id=689440362]
+
+[node name="Collision" type="StaticBody3D" parent="SoundDesk" unique_id=1854005191]
+
+[node name="Desktop" type="CollisionShape3D" parent="SoundDesk/Collision" unique_id=394316381]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.745, 0)
+shape = SubResource("Shape_top")
+
+[node name="LeftSupport" type="CollisionShape3D" parent="SoundDesk/Collision" unique_id=637259814]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.06575, 0.425, 0)
+shape = SubResource("Shape_support")
+
+[node name="RightSupport" type="CollisionShape3D" parent="SoundDesk/Collision" unique_id=643561996]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.06575, 0.425, 0)
+shape = SubResource("Shape_support")
+
+[node name="BackPanel" type="CollisionShape3D" parent="SoundDesk/Collision" unique_id=1053969827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, -0.337)
+shape = SubResource("Shape_back")
+
+[node name="Batch0" type="MeshInstance3D" parent="SoundDesk" unique_id=1465763503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1, -0.966, -8.1)
+mesh = ExtResource("1_pttej")
+
+[node name="Batch1" type="MeshInstance3D" parent="SoundDesk" unique_id=671614839]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1, -0.966, -8.1)
+mesh = ExtResource("2_gr7p3")
+
+[node name="Batch2" type="MeshInstance3D" parent="SoundDesk" unique_id=1625944788]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1, -0.966, -8.1)
+mesh = ExtResource("3_gcmyr")
+
+[node name="Batch3" type="MeshInstance3D" parent="SoundDesk" unique_id=2022358631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1, -0.966, -8.1)
+mesh = ExtResource("4_nd1cq")
+
+[node name="Batch4" type="MeshInstance3D" parent="SoundDesk" unique_id=280731401]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1, -0.966, -8.1)
+mesh = ExtResource("5_afqko")
+
+[node name="Batch5" type="MeshInstance3D" parent="SoundDesk" unique_id=1229110432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1, -0.966, -8.1)
+mesh = ExtResource("6_v54u7")
+
+[node name="Batch6" type="MeshInstance3D" parent="SoundDesk" unique_id=852227056]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1, -0.966, -8.1)
+mesh = ExtResource("7_vp3wn")
+
+[node name="Batch7" type="MeshInstance3D" parent="SoundDesk" unique_id=1115258041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1, -0.966, -8.1)
+mesh = ExtResource("8_a3ap3")
+
+[node name="Batch8" type="MeshInstance3D" parent="SoundDesk" unique_id=1387796832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1, -0.966, -8.1)
+mesh = ExtResource("9_p354x")
+
+[node name="Batch9" type="MeshInstance3D" parent="SoundDesk" unique_id=1958390707]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1, -0.966, -8.1)
+mesh = ExtResource("10_6qtw4")
+
+[node name="StageMonitorLeft" type="Node3D" parent="." unique_id=1869348148]
+transform = Transform3D(-1, 0, -3.2584137e-07, 0, 1, 0, 3.2584137e-07, 0, -1, -2.7, 0.734, -2.94)
+
+[node name="Model" type="Node3D" parent="StageMonitorLeft" unique_id=1586153820]
+
+[node name="10_stage_wedge_monitor" type="Node3D" parent="StageMonitorLeft/Model" unique_id=778627215]
+metadata/extras = {
+"asset_id": "10_stage_wedge_monitor",
+"reference": "references/",
+"title_ru": "Напольный сценический монитор",
+"units": "metres"
+}
+
+[node name="10_stage_wedge_monitor__foot" type="MeshInstance3D" parent="StageMonitorLeft/Model/10_stage_wedge_monitor" unique_id=711166156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17, 0.001, 0.13)
+
+[node name="10_stage_wedge_monitor__foot_001" type="MeshInstance3D" parent="StageMonitorLeft/Model/10_stage_wedge_monitor" unique_id=1357245582]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17, 0.001, -0.1)
+
+[node name="10_stage_wedge_monitor__foot_002" type="MeshInstance3D" parent="StageMonitorLeft/Model/10_stage_wedge_monitor" unique_id=960104112]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17, 0.001, 0.13)
+
+[node name="10_stage_wedge_monitor__foot_003" type="MeshInstance3D" parent="StageMonitorLeft/Model/10_stage_wedge_monitor" unique_id=931561299]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17, 0.001, -0.1)
+
+[node name="10_stage_wedge_monitor__grille_screw" type="MeshInstance3D" parent="StageMonitorLeft/Model/10_stage_wedge_monitor" unique_id=1823835559]
+transform = Transform3D(1, 0, 0, 0, 0.76229405, -0.64723086, 0, 0.64723086, 0.76229405, -0.21, 0.0964717, 0.16)
+
+[node name="10_stage_wedge_monitor__grille_screw_001" type="MeshInstance3D" parent="StageMonitorLeft/Model/10_stage_wedge_monitor" unique_id=1568815705]
+transform = Transform3D(1, 0, 0, 0, 0.76229405, -0.64723086, 0, 0.64723086, 0.76229405, -0.21, 0.27222642, -0.047)
+
+[node name="10_stage_wedge_monitor__grille_screw_002" type="MeshInstance3D" parent="StageMonitorLeft/Model/10_stage_wedge_monitor" unique_id=100372690]
+transform = Transform3D(1, 0, 0, 0, 0.76229405, -0.64723086, 0, 0.64723086, 0.76229405, 0.21, 0.0964717, 0.16)
+
+[node name="10_stage_wedge_monitor__grille_screw_003" type="MeshInstance3D" parent="StageMonitorLeft/Model/10_stage_wedge_monitor" unique_id=262557745]
+transform = Transform3D(1, 0, 0, 0, 0.76229405, -0.64723086, 0, 0.64723086, 0.76229405, 0.21, 0.27222642, -0.047)
+
+[node name="10_stage_wedge_monitor__handle_bar" type="MeshInstance3D" parent="StageMonitorLeft/Model/10_stage_wedge_monitor" unique_id=408308185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25, 0.118, -0.025)
+
+[node name="10_stage_wedge_monitor__handle_bar_001" type="MeshInstance3D" parent="StageMonitorLeft/Model/10_stage_wedge_monitor" unique_id=104363437]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0.118, -0.025)
+
+[node name="10_stage_wedge_monitor__input_socket" type="MeshInstance3D" parent="StageMonitorLeft/Model/10_stage_wedge_monitor" unique_id=1540140099]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0, 0.1, -0.166)
+
+[node name="10_stage_wedge_monitor__perforated_grille" type="MeshInstance3D" parent="StageMonitorLeft/Model/10_stage_wedge_monitor" unique_id=1993295503]
+
+[node name="10_stage_wedge_monitor__recessed_handle" type="MeshInstance3D" parent="StageMonitorLeft/Model/10_stage_wedge_monitor" unique_id=227906089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.246, 0.115, -0.025)
+
+[node name="10_stage_wedge_monitor__recessed_handle_001" type="MeshInstance3D" parent="StageMonitorLeft/Model/10_stage_wedge_monitor" unique_id=1334771394]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.246, 0.115, -0.025)
+
+[node name="10_stage_wedge_monitor__wedge_cabinet" type="MeshInstance3D" parent="StageMonitorLeft/Model/10_stage_wedge_monitor" unique_id=1038484049]
+
+[node name="Collision" type="StaticBody3D" parent="StageMonitorLeft" unique_id=1296546441]
+
+[node name="Shape" type="CollisionShape3D" parent="StageMonitorLeft/Collision" unique_id=1521653970]
+shape = SubResource("Shape_wedge")
+
+[node name="Batch10" type="MeshInstance3D" parent="StageMonitorLeft" unique_id=665581507]
+transform = Transform3D(-1, 0, 3.2584137e-07, 0, 1, 0, -3.2584137e-07, 0, -1, -2.699999, -0.734, -2.940001)
+mesh = ExtResource("11_0tqsf")
+
+[node name="Batch11" type="MeshInstance3D" parent="StageMonitorLeft" unique_id=1240382583]
+transform = Transform3D(-1, 0, 3.2584137e-07, 0, 1, 0, -3.2584137e-07, 0, -1, -2.699999, -0.734, -2.940001)
+mesh = ExtResource("12_vgi8r")
+
+[node name="Batch12" type="MeshInstance3D" parent="StageMonitorLeft" unique_id=459047934]
+transform = Transform3D(-1, 0, 3.2584137e-07, 0, 1, 0, -3.2584137e-07, 0, -1, -2.699999, -0.734, -2.940001)
+mesh = ExtResource("13_wldwi")
+
+[node name="Batch13" type="MeshInstance3D" parent="StageMonitorLeft" unique_id=692891353]
+transform = Transform3D(-1, 0, 3.2584137e-07, 0, 1, 0, -3.2584137e-07, 0, -1, -2.699999, -0.734, -2.940001)
+mesh = ExtResource("14_ufecw")
+
+[node name="StageMonitorRight" type="Node3D" parent="." unique_id=1367690157]
+transform = Transform3D(-1, 0, -3.2584137e-07, 0, 1, 0, 3.2584137e-07, 0, -1, 2.7, 0.734, -2.94)
+
+[node name="Model" type="Node3D" parent="StageMonitorRight" unique_id=360675316]
+
+[node name="10_stage_wedge_monitor" type="Node3D" parent="StageMonitorRight/Model" unique_id=121703]
+metadata/extras = {
+"asset_id": "10_stage_wedge_monitor",
+"reference": "references/",
+"title_ru": "Напольный сценический монитор",
+"units": "metres"
+}
+
+[node name="10_stage_wedge_monitor__foot" type="MeshInstance3D" parent="StageMonitorRight/Model/10_stage_wedge_monitor" unique_id=505045234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17, 0.001, 0.13)
+
+[node name="10_stage_wedge_monitor__foot_001" type="MeshInstance3D" parent="StageMonitorRight/Model/10_stage_wedge_monitor" unique_id=1433207082]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17, 0.001, -0.1)
+
+[node name="10_stage_wedge_monitor__foot_002" type="MeshInstance3D" parent="StageMonitorRight/Model/10_stage_wedge_monitor" unique_id=1389704057]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17, 0.001, 0.13)
+
+[node name="10_stage_wedge_monitor__foot_003" type="MeshInstance3D" parent="StageMonitorRight/Model/10_stage_wedge_monitor" unique_id=847525193]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17, 0.001, -0.1)
+
+[node name="10_stage_wedge_monitor__grille_screw" type="MeshInstance3D" parent="StageMonitorRight/Model/10_stage_wedge_monitor" unique_id=1436928354]
+transform = Transform3D(1, 0, 0, 0, 0.76229405, -0.64723086, 0, 0.64723086, 0.76229405, -0.21, 0.0964717, 0.16)
+
+[node name="10_stage_wedge_monitor__grille_screw_001" type="MeshInstance3D" parent="StageMonitorRight/Model/10_stage_wedge_monitor" unique_id=1583070259]
+transform = Transform3D(1, 0, 0, 0, 0.76229405, -0.64723086, 0, 0.64723086, 0.76229405, -0.21, 0.27222642, -0.047)
+
+[node name="10_stage_wedge_monitor__grille_screw_002" type="MeshInstance3D" parent="StageMonitorRight/Model/10_stage_wedge_monitor" unique_id=1475204774]
+transform = Transform3D(1, 0, 0, 0, 0.76229405, -0.64723086, 0, 0.64723086, 0.76229405, 0.21, 0.0964717, 0.16)
+
+[node name="10_stage_wedge_monitor__grille_screw_003" type="MeshInstance3D" parent="StageMonitorRight/Model/10_stage_wedge_monitor" unique_id=244154672]
+transform = Transform3D(1, 0, 0, 0, 0.76229405, -0.64723086, 0, 0.64723086, 0.76229405, 0.21, 0.27222642, -0.047)
+
+[node name="10_stage_wedge_monitor__handle_bar" type="MeshInstance3D" parent="StageMonitorRight/Model/10_stage_wedge_monitor" unique_id=1582225813]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25, 0.118, -0.025)
+
+[node name="10_stage_wedge_monitor__handle_bar_001" type="MeshInstance3D" parent="StageMonitorRight/Model/10_stage_wedge_monitor" unique_id=519349207]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0.118, -0.025)
+
+[node name="10_stage_wedge_monitor__input_socket" type="MeshInstance3D" parent="StageMonitorRight/Model/10_stage_wedge_monitor" unique_id=418344414]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0, 0.1, -0.166)
+
+[node name="10_stage_wedge_monitor__perforated_grille" type="MeshInstance3D" parent="StageMonitorRight/Model/10_stage_wedge_monitor" unique_id=20415016]
+
+[node name="10_stage_wedge_monitor__recessed_handle" type="MeshInstance3D" parent="StageMonitorRight/Model/10_stage_wedge_monitor" unique_id=1385945682]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.246, 0.115, -0.025)
+
+[node name="10_stage_wedge_monitor__recessed_handle_001" type="MeshInstance3D" parent="StageMonitorRight/Model/10_stage_wedge_monitor" unique_id=27081489]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.246, 0.115, -0.025)
+
+[node name="10_stage_wedge_monitor__wedge_cabinet" type="MeshInstance3D" parent="StageMonitorRight/Model/10_stage_wedge_monitor" unique_id=1867894677]
+
+[node name="Collision" type="StaticBody3D" parent="StageMonitorRight" unique_id=1598112583]
+
+[node name="Shape" type="CollisionShape3D" parent="StageMonitorRight/Collision" unique_id=1363730792]
+shape = SubResource("Shape_wedge")
+
+[node name="Batch14" type="MeshInstance3D" parent="StageMonitorRight" unique_id=1982808915]
+transform = Transform3D(-1, 0, 3.2584137e-07, 0, 1, 0, -3.2584137e-07, 0, -1, 2.700001, -0.734, -2.939999)
+mesh = ExtResource("15_slftl")
+
+[node name="Batch15" type="MeshInstance3D" parent="StageMonitorRight" unique_id=1706133619]
+transform = Transform3D(-1, 0, 3.2584137e-07, 0, 1, 0, -3.2584137e-07, 0, -1, 2.700001, -0.734, -2.939999)
+mesh = ExtResource("16_gdrqf")
+
+[node name="Batch16" type="MeshInstance3D" parent="StageMonitorRight" unique_id=233948818]
+transform = Transform3D(-1, 0, 3.2584137e-07, 0, 1, 0, -3.2584137e-07, 0, -1, 2.700001, -0.734, -2.939999)
+mesh = ExtResource("17_0i3kf")
+
+[node name="Batch17" type="MeshInstance3D" parent="StageMonitorRight" unique_id=2001847174]
+transform = Transform3D(-1, 0, 3.2584137e-07, 0, 1, 0, -3.2584137e-07, 0, -1, 2.700001, -0.734, -2.939999)
+mesh = ExtResource("18_65eed")
+
+[node name="Microphone" type="Node3D" parent="." unique_id=995979131]
+transform = Transform3D(0.9393727, 0, -0.3428978, 0, 1, 0, 0.3428978, 0, 0.9393727, 1.7, 0.734, -2.85)
+
+[node name="Model" type="Node3D" parent="Microphone" unique_id=1109534427]
+
+[node name="05_microphone_stand" type="Node3D" parent="Microphone/Model" unique_id=1194586372]
+metadata/extras = {
+"asset_id": "05_microphone_stand",
+"reference": "references/",
+"title_ru": "Микрофон на стойке",
+"units": "metres"
+}
+
+[node name="05_microphone_stand__adjustment_collar" type="MeshInstance3D" parent="Microphone/Model/05_microphone_stand" unique_id=1550341788]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 1.01, 0)
+
+[node name="05_microphone_stand__leg" type="MeshInstance3D" parent="Microphone/Model/05_microphone_stand" unique_id=222696579]
+transform = Transform3D(-0.99999976, -8.643642e-08, -6.198315e-08, 8.643642e-08, -0.3208071, -0.94714445, 6.198315e-08, -0.94714445, 0.32080728, 0, 0.0775, -0.155)
+
+[node name="05_microphone_stand__leg_001" type="MeshInstance3D" parent="Microphone/Model/05_microphone_stand" unique_id=1061015502]
+transform = Transform3D(0.49999982, -0.8202514, 0.27782696, 1.1920929e-07, -0.32080686, -0.9471447, 0.8660255, 0.4735722, -0.16040325, -0.13423394, 0.0775, 0.0775)
+
+[node name="05_microphone_stand__leg_002" type="MeshInstance3D" parent="Microphone/Model/05_microphone_stand" unique_id=2070452056]
+transform = Transform3D(0.49999982, 0.8202514, -0.27782696, -1.1920929e-07, -0.32080686, -0.9471447, -0.8660255, 0.4735722, -0.16040325, 0.13423394, 0.0775, 0.0775)
+
+[node name="05_microphone_stand__lower_shaft" type="MeshInstance3D" parent="Microphone/Model/05_microphone_stand" unique_id=98112676]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0.57, 0)
+
+[node name="05_microphone_stand__mic_body" type="MeshInstance3D" parent="Microphone/Model/05_microphone_stand" unique_id=1732603064]
+transform = Transform3D(1, 0, 0, 0, 0.39872605, -0.9170701, 0, 0.9170701, 0.39872605, 0, 1.6518981, 0.1733656)
+
+[node name="05_microphone_stand__mic_grille_ring" type="MeshInstance3D" parent="Microphone/Model/05_microphone_stand" unique_id=1900981550]
+transform = Transform3D(1, 0, 0, 0, 0.39872605, -0.9170701, 0, 0.9170701, 0.39872605, 0, 1.6877835, 0.2559019)
+
+[node name="05_microphone_stand__mic_short_cable" type="MeshInstance3D" parent="Microphone/Model/05_microphone_stand" unique_id=1092058275]
+
+[node name="05_microphone_stand__microphone_grille" type="MeshInstance3D" parent="Microphone/Model/05_microphone_stand" unique_id=1546376246]
+transform = Transform3D(1, 0, 0, 0, 0.39872605, -0.9170701, 0, 0.9170701, 0.39872605, 0, 1.7017388, 0.28799936)
+
+[node name="05_microphone_stand__rubber_foot" type="MeshInstance3D" parent="Microphone/Model/05_microphone_stand" unique_id=258856702]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, -0.31)
+
+[node name="05_microphone_stand__rubber_foot_001" type="MeshInstance3D" parent="Microphone/Model/05_microphone_stand" unique_id=2092374354]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.26846787, 0.025, 0.155)
+
+[node name="05_microphone_stand__rubber_foot_002" type="MeshInstance3D" parent="Microphone/Model/05_microphone_stand" unique_id=1774993804]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26846787, 0.025, 0.155)
+
+[node name="05_microphone_stand__short_angled_neck" type="MeshInstance3D" parent="Microphone/Model/05_microphone_stand" unique_id=772517503]
+transform = Transform3D(1, 0, 0, 0, 0.8221922, -0.56921, 0, 0.56921, 0.8221922, 0, 1.5550001, 0.045)
+
+[node name="05_microphone_stand__tilt_knuckle" type="MeshInstance3D" parent="Microphone/Model/05_microphone_stand" unique_id=1964845919]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, 0, 1.49, 0)
+
+[node name="05_microphone_stand__tripod_hub" type="MeshInstance3D" parent="Microphone/Model/05_microphone_stand" unique_id=1817235495]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0.13, 0)
+
+[node name="05_microphone_stand__upper_shaft" type="MeshInstance3D" parent="Microphone/Model/05_microphone_stand" unique_id=1444803404]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 1.26, 0)
+
+[node name="Collision" type="StaticBody3D" parent="Microphone" unique_id=2146480]
+
+[node name="Pole" type="CollisionShape3D" parent="Microphone/Collision" unique_id=1051655801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.73, 0)
+shape = SubResource("Shape_pole")
+
+[node name="Batch18" type="MeshInstance3D" parent="Microphone" unique_id=1871096320]
+transform = Transform3D(0.9393727, 0, 0.3428978, 0, 1, 0, -0.3428978, 0, 0.9393727, -0.61967504, -0.734, 3.2601385)
+mesh = ExtResource("19_8xg27")
+
+[node name="Batch19" type="MeshInstance3D" parent="Microphone" unique_id=121605698]
+transform = Transform3D(0.9393727, 0, 0.3428978, 0, 1, 0, -0.3428978, 0, 0.9393727, -0.61967504, -0.734, 3.2601385)
+mesh = ExtResource("20_13ee7")
+
+[node name="Batch20" type="MeshInstance3D" parent="Microphone" unique_id=1829684889]
+transform = Transform3D(0.9393727, 0, 0.3428978, 0, 1, 0, -0.3428978, 0, 0.9393727, -0.61967504, -0.734, 3.2601385)
+mesh = ExtResource("21_bcvur")
+
+[node name="Batch21" type="MeshInstance3D" parent="Microphone" unique_id=1699809876]
+transform = Transform3D(0.9393727, 0, 0.3428978, 0, 1, 0, -0.3428978, 0, 0.9393727, -0.61967504, -0.734, 3.2601385)
+mesh = ExtResource("22_y7e5x")
+
+[node name="Batch22" type="MeshInstance3D" parent="Microphone" unique_id=223134225]
+transform = Transform3D(0.9393727, 0, 0.3428978, 0, 1, 0, -0.3428978, 0, 0.9393727, -0.61967504, -0.734, 3.2601385)
+mesh = ExtResource("23_a5sx8")
+
+[node name="MicrophoneCable" type="Node3D" parent="." unique_id=1309166764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.75, 0.734, -2.95)
+
+[node name="13_audio_cable_coil" type="Node3D" parent="MicrophoneCable" unique_id=135627045]
+metadata/extras = {
+"asset_id": "13_audio_cable_coil",
+"reference": "references/",
+"title_ru": "Аудиокабель с разъёмами XLR",
+"units": "metres"
+}
+
+[node name="13_audio_cable_coil__cable_tie" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=1689713777]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15, 0.014, 0)
+
+[node name="13_audio_cable_coil__five_coils" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=425546328]
+
+[node name="13_audio_cable_coil__lead_a" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=1173475967]
+
+[node name="13_audio_cable_coil__lead_b" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=502631917]
+
+[node name="13_audio_cable_coil__pin" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=686105663]
+transform = Transform3D(0.7071068, -0.70710677, -1.7881393e-07, -1.7881393e-07, 0, -1.0000001, 0.70710677, 0.7071069, -1.1920929e-07, 0.13262385, 0.013999999, 0.25237614)
+
+[node name="13_audio_cable_coil__pin_001" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=1968614563]
+transform = Transform3D(0.7071068, -0.70710677, -1.7881393e-07, -1.7881393e-07, 0, -1.0000001, 0.70710677, 0.7071069, -1.1920929e-07, 0.13507333, 0.02, 0.25482562)
+
+[node name="13_audio_cable_coil__pin_002" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=242254210]
+transform = Transform3D(0.7071068, -0.70710677, -1.7881393e-07, -1.7881393e-07, 0, -1.0000001, 0.70710677, 0.7071069, -1.1920929e-07, 0.13017437, 0.02, 0.24992666)
+
+[node name="13_audio_cable_coil__pin_socket" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=2059667491]
+transform = Transform3D(0.9683552, 0.2495761, -2.9802322e-08, -2.9802322e-08, 0, -1, -0.2495761, 0.9683552, 0, 0.31672162, 0.013999999, 0.21487978)
+
+[node name="13_audio_cable_coil__pin_socket_001" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=461012387]
+transform = Transform3D(0.9683552, 0.2495761, -2.9802322e-08, -2.9802322e-08, 0, -1, -0.2495761, 0.9683552, 0, 0.3200761, 0.02, 0.21401523)
+
+[node name="13_audio_cable_coil__pin_socket_002" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=815407362]
+transform = Transform3D(0.9683552, 0.2495761, -2.9802322e-08, -2.9802322e-08, 0, -1, -0.2495761, 0.9683552, 0, 0.31336713, 0.02, 0.21574433)
+
+[node name="13_audio_cable_coil__socket_face" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=2129013552]
+transform = Transform3D(0.7071068, -0.70710677, -1.7881393e-07, -1.7881393e-07, 0, -1.0000001, 0.70710677, 0.7071069, -1.1920929e-07, 0.13403806, 0.018, 0.25096193)
+
+[node name="13_audio_cable_coil__socket_face_001" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=306907286]
+transform = Transform3D(0.9683552, 0.2495761, -2.9802322e-08, -2.9802322e-08, 0, -1, -0.2495761, 0.9683552, 0, 0.31622246, 0.018, 0.21294308)
+
+[node name="13_audio_cable_coil__strain_relief_ridge" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=709632330]
+transform = Transform3D(0.7071068, -0.70710677, -1.7881393e-07, -1.7881393e-07, 0, -1.0000001, 0.70710677, 0.7071069, -1.1920929e-07, 0.18707107, 0.018, 0.19792894)
+
+[node name="13_audio_cable_coil__strain_relief_ridge_001" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=1361867171]
+transform = Transform3D(0.7071068, -0.70710677, -1.7881393e-07, -1.7881393e-07, 0, -1.0000001, 0.70710677, 0.7071069, -1.1920929e-07, 0.18282844, 0.018, 0.20217156)
+
+[node name="13_audio_cable_coil__strain_relief_ridge_002" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=1847186573]
+transform = Transform3D(0.7071068, -0.70710677, -1.7881393e-07, -1.7881393e-07, 0, -1.0000001, 0.70710677, 0.7071069, -1.1920929e-07, 0.1785858, 0.018, 0.20641421)
+
+[node name="13_audio_cable_coil__strain_relief_ridge_003" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=1321774067]
+transform = Transform3D(0.7071068, -0.70710677, -1.7881393e-07, -1.7881393e-07, 0, -1.0000001, 0.70710677, 0.7071069, -1.1920929e-07, 0.17434315, 0.018, 0.21065685)
+
+[node name="13_audio_cable_coil__strain_relief_ridge_004" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=212879117]
+transform = Transform3D(0.9683552, 0.2495761, -2.9802322e-08, -2.9802322e-08, 0, -1, -0.2495761, 0.9683552, 0, 0.29750425, 0.018, 0.14031646)
+
+[node name="13_audio_cable_coil__strain_relief_ridge_005" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=2125503477]
+transform = Transform3D(0.9683552, 0.2495761, -2.9802322e-08, -2.9802322e-08, 0, -1, -0.2495761, 0.9683552, 0, 0.2990017, 0.018, 0.14612658)
+
+[node name="13_audio_cable_coil__strain_relief_ridge_006" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=1133125140]
+transform = Transform3D(0.9683552, 0.2495761, -2.9802322e-08, -2.9802322e-08, 0, -1, -0.2495761, 0.9683552, 0, 0.30049917, 0.018, 0.15193671)
+
+[node name="13_audio_cable_coil__strain_relief_ridge_007" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=558640990]
+transform = Transform3D(0.9683552, 0.2495761, -2.9802322e-08, -2.9802322e-08, 0, -1, -0.2495761, 0.9683552, 0, 0.30199662, 0.018, 0.15774685)
+
+[node name="13_audio_cable_coil__XLR_shell" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=1385990597]
+transform = Transform3D(0.7071068, -0.70710677, -1.7881393e-07, -1.7881393e-07, 0, -1.0000001, 0.70710677, 0.7071069, -1.1920929e-07, 0.18, 0.018, 0.205)
+
+[node name="13_audio_cable_coil__XLR_shell_001" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=714189131]
+transform = Transform3D(0.7071068, -0.70710677, -1.7881393e-07, -1.7881393e-07, 0, -1.0000001, 0.70710677, 0.7071069, -1.1920929e-07, 0.15595837, 0.018, 0.22904164)
+
+[node name="13_audio_cable_coil__XLR_shell_002" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=1002553909]
+transform = Transform3D(0.7071068, -0.70710677, -1.7881393e-07, -1.7881393e-07, 0, -1.0000001, 0.70710677, 0.7071069, -1.1920929e-07, 0.1382807, 0.018, 0.2467193)
+
+[node name="13_audio_cable_coil__XLR_shell_003" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=58668647]
+transform = Transform3D(0.9683552, 0.2495761, -2.9802322e-08, -2.9802322e-08, 0, -1, -0.2495761, 0.9683552, 0, 0.3, 0.018, 0.15)
+
+[node name="13_audio_cable_coil__XLR_shell_004" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=160961602]
+transform = Transform3D(0.9683552, 0.2495761, -2.9802322e-08, -2.9802322e-08, 0, -1, -0.2495761, 0.9683552, 0, 0.3084856, 0.018, 0.18292408)
+
+[node name="13_audio_cable_coil__XLR_shell_005" type="MeshInstance3D" parent="MicrophoneCable/13_audio_cable_coil" unique_id=1289475688]
+transform = Transform3D(0.9683552, 0.2495761, -2.9802322e-08, -2.9802322e-08, 0, -1, -0.2495761, 0.9683552, 0, 0.314725, 0.018, 0.20713297)
+
+[node name="Batch23" type="MeshInstance3D" parent="MicrophoneCable" unique_id=512662010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.75, -0.734, 2.95)
+mesh = ExtResource("24_3vatl")
+
+[node name="Batch24" type="MeshInstance3D" parent="MicrophoneCable" unique_id=49261199]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.75, -0.734, 2.95)
+mesh = ExtResource("25_vnr31")
+
+[node name="Batch25" type="MeshInstance3D" parent="MicrophoneCable" unique_id=1135348686]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.75, -0.734, 2.95)
+mesh = ExtResource("26_j2ctp")
+
+[node name="Batch26" type="MeshInstance3D" parent="MicrophoneCable" unique_id=1980123034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.75, -0.734, 2.95)
+mesh = ExtResource("27_jcbxw")
+
+[node name="Batch27" type="MeshInstance3D" parent="MicrophoneCable" unique_id=487310965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.75, -0.734, 2.95)
+mesh = ExtResource("28_wrn8p")
+
+[node name="Batch28" type="MeshInstance3D" parent="MicrophoneCable" unique_id=1440897500]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.75, -0.734, 2.95)
+mesh = ExtResource("29_pnlbg")
+
+[node name="Batch29" type="MeshInstance3D" parent="MicrophoneCable" unique_id=289304044]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.75, -0.734, 2.95)
+mesh = ExtResource("30_k8kiw")
+
+[node name="Batch30" type="MeshInstance3D" parent="MicrophoneCable" unique_id=397458658]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.75, -0.734, 2.95)
+mesh = ExtResource("31_bpdq6")
+
+[node name="Batch31" type="MeshInstance3D" parent="MicrophoneCable" unique_id=1714273526]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.75, -0.734, 2.95)
+mesh = ExtResource("32_p0eaq")
+
+[node name="WallDisplayLeft" type="Node3D" parent="." unique_id=1063349434]
+transform = Transform3D(5.0226635e-07, 0, 1.6, 0, 1.6, 0, -1.6, 0, 5.0226635e-07, -7.8, 3.2, -0.65)
+
+[node name="Model" type="Node3D" parent="WallDisplayLeft" unique_id=1308182213]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 0)
+
+[node name="09_wall_display" type="Node3D" parent="WallDisplayLeft/Model" unique_id=1696159485]
+metadata/extras = {
+"asset_id": "09_wall_display",
+"reference": "references/",
+"title_ru": "Настенный экран",
+"units": "metres"
+}
+
+[node name="09_wall_display__articulated_arm" type="MeshInstance3D" parent="WallDisplayLeft/Model/09_wall_display" unique_id=1662473736]
+transform = Transform3D(-0.6321268, 0.7748649, 0, 8.940697e-08, 5.9604645e-08, -1, -0.774865, -0.6321268, -1.1920929e-07, 0.004999999, 0.32, -0.1225)
+
+[node name="09_wall_display__display_body" type="MeshInstance3D" parent="WallDisplayLeft/Model/09_wall_display" unique_id=977497209]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.32, 0)
+
+[node name="09_wall_display__tiny_power_led" type="MeshInstance3D" parent="WallDisplayLeft/Model/09_wall_display" unique_id=1716050288]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 0.038, 0.031)
+
+[node name="09_wall_display__unlit_glass" type="MeshInstance3D" parent="WallDisplayLeft/Model/09_wall_display" unique_id=315546999]
+
+[node name="09_wall_display__vesa_rail" type="MeshInstance3D" parent="WallDisplayLeft/Model/09_wall_display" unique_id=1490070017]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16, 0.32, -0.039)
+
+[node name="09_wall_display__vesa_rail_001" type="MeshInstance3D" parent="WallDisplayLeft/Model/09_wall_display" unique_id=1686802638]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16, 0.32, -0.039)
+
+[node name="09_wall_display__wall_plate" type="MeshInstance3D" parent="WallDisplayLeft/Model/09_wall_display" unique_id=1623998456]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.32, -0.22)
+
+[node name="Batch32" type="MeshInstance3D" parent="WallDisplayLeft" unique_id=887377363]
+transform = Transform3D(1.9619779e-07, 0, -0.625, 0, 0.625, 0, 0.625, 0, 1.9619779e-07, -0.40624848, -2, 4.875)
+mesh = ExtResource("33_ifhin")
+
+[node name="Batch33" type="MeshInstance3D" parent="WallDisplayLeft" unique_id=1414255467]
+transform = Transform3D(1.9619779e-07, 0, -0.625, 0, 0.625, 0, 0.625, 0, 1.9619779e-07, -0.40624848, -2, 4.875)
+mesh = ExtResource("34_7qc4x")
+
+[node name="Batch34" type="MeshInstance3D" parent="WallDisplayLeft" unique_id=216041946]
+transform = Transform3D(1.9619779e-07, 0, -0.625, 0, 0.625, 0, 0.625, 0, 1.9619779e-07, -0.40624848, -2, 4.875)
+mesh = ExtResource("35_y5slh")
+
+[node name="Batch35" type="MeshInstance3D" parent="WallDisplayLeft" unique_id=1429696]
+transform = Transform3D(1.9619779e-07, 0, -0.625, 0, 0.625, 0, 0.625, 0, 1.9619779e-07, -0.40624848, -2, 4.875)
+mesh = ExtResource("36_quec5")
+
+[node name="WallDisplayRight" type="Node3D" parent="." unique_id=1758561146]
+transform = Transform3D(5.0226635e-07, 0, -1.6, 0, 1.6, 0, 1.6, 0, 5.0226635e-07, 7.8, 3.2, -0.65)
+
+[node name="Model" type="Node3D" parent="WallDisplayRight" unique_id=536577805]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 0)
+
+[node name="09_wall_display" type="Node3D" parent="WallDisplayRight/Model" unique_id=1456756677]
+metadata/extras = {
+"asset_id": "09_wall_display",
+"reference": "references/",
+"title_ru": "Настенный экран",
+"units": "metres"
+}
+
+[node name="09_wall_display__articulated_arm" type="MeshInstance3D" parent="WallDisplayRight/Model/09_wall_display" unique_id=2098492379]
+transform = Transform3D(-0.6321268, 0.7748649, 0, 8.940697e-08, 5.9604645e-08, -1, -0.774865, -0.6321268, -1.1920929e-07, 0.004999999, 0.32, -0.1225)
+
+[node name="09_wall_display__display_body" type="MeshInstance3D" parent="WallDisplayRight/Model/09_wall_display" unique_id=858961841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.32, 0)
+
+[node name="09_wall_display__tiny_power_led" type="MeshInstance3D" parent="WallDisplayRight/Model/09_wall_display" unique_id=806001031]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 0.038, 0.031)
+
+[node name="09_wall_display__unlit_glass" type="MeshInstance3D" parent="WallDisplayRight/Model/09_wall_display" unique_id=1467019422]
+
+[node name="09_wall_display__vesa_rail" type="MeshInstance3D" parent="WallDisplayRight/Model/09_wall_display" unique_id=1433368810]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16, 0.32, -0.039)
+
+[node name="09_wall_display__vesa_rail_001" type="MeshInstance3D" parent="WallDisplayRight/Model/09_wall_display" unique_id=1814612390]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16, 0.32, -0.039)
+
+[node name="09_wall_display__wall_plate" type="MeshInstance3D" parent="WallDisplayRight/Model/09_wall_display" unique_id=2059194302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.32, -0.22)
+
+[node name="Batch36" type="MeshInstance3D" parent="WallDisplayRight" unique_id=1010501440]
+transform = Transform3D(1.9619779e-07, 0, 0.625, 0, 0.625, 0, -0.625, 0, 1.9619779e-07, 0.40624848, -2, 4.875)
+mesh = ExtResource("37_45fee")
+
+[node name="Batch37" type="MeshInstance3D" parent="WallDisplayRight" unique_id=508508110]
+transform = Transform3D(1.9619779e-07, 0, 0.625, 0, 0.625, 0, -0.625, 0, 1.9619779e-07, 0.40624848, -2, 4.875)
+mesh = ExtResource("38_agioo")
+
+[node name="Batch38" type="MeshInstance3D" parent="WallDisplayRight" unique_id=1436250924]
+transform = Transform3D(1.9619779e-07, 0, 0.625, 0, 0.625, 0, -0.625, 0, 1.9619779e-07, 0.40624848, -2, 4.875)
+mesh = ExtResource("39_8wmc2")
+
+[node name="Batch39" type="MeshInstance3D" parent="WallDisplayRight" unique_id=356275512]
+transform = Transform3D(1.9619779e-07, 0, 0.625, 0, 0.625, 0, -0.625, 0, 1.9619779e-07, 0.40624848, -2, 4.875)
+mesh = ExtResource("40_1blia")
+
+[node name="ColumnSpeakerLeft" type="Node3D" parent="." unique_id=380202520]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -6.5, 3.25, -2.45)
+
+[node name="11_column_speaker" type="Node3D" parent="ColumnSpeakerLeft" unique_id=1644405284]
+metadata/extras = {
+"asset_id": "11_column_speaker",
+"reference": "references/",
+"title_ru": "Высокая настенная колонка",
+"units": "metres"
+}
+
+[node name="11_column_speaker__cabinet" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=1858862816]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.56, 0)
+
+[node name="11_column_speaker__grille" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=1516919126]
+
+[node name="11_column_speaker__grille_001" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=99200096]
+
+[node name="11_column_speaker__grille_002" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=2034581427]
+
+[node name="11_column_speaker__grille_bolt" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=427134820]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.098, 0.052, 0.107)
+
+[node name="11_column_speaker__grille_bolt_001" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=1845898549]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.098, 0.358, 0.107)
+
+[node name="11_column_speaker__grille_bolt_002" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=1581260742]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.098, 0.052, 0.107)
+
+[node name="11_column_speaker__grille_bolt_003" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=2143084414]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.098, 0.358, 0.107)
+
+[node name="11_column_speaker__grille_bolt_004" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=1447716109]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.098, 0.407, 0.107)
+
+[node name="11_column_speaker__grille_bolt_005" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=347967691]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.098, 0.713, 0.107)
+
+[node name="11_column_speaker__grille_bolt_006" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=1220400556]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.098, 0.407, 0.107)
+
+[node name="11_column_speaker__grille_bolt_007" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=1187429569]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.098, 0.713, 0.107)
+
+[node name="11_column_speaker__grille_bolt_008" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=774080175]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.098, 0.762, 0.107)
+
+[node name="11_column_speaker__grille_bolt_009" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=1206155230]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.098, 1.068, 0.107)
+
+[node name="11_column_speaker__grille_bolt_010" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=91507477]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.098, 0.762, 0.107)
+
+[node name="11_column_speaker__grille_bolt_011" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=1014999145]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.098, 1.068, 0.107)
+
+[node name="11_column_speaker__grille_frame" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=1376563849]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.205, 0.099)
+
+[node name="11_column_speaker__grille_frame_001" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=1401065099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.56, 0.099)
+
+[node name="11_column_speaker__grille_frame_002" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=1249850302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.915, 0.099)
+
+[node name="11_column_speaker__hanging_eye" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=1133260228]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 1.135, 0)
+
+[node name="11_column_speaker__wall_bracket" type="MeshInstance3D" parent="ColumnSpeakerLeft/11_column_speaker" unique_id=1604427478]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.57, -0.155)
+
+[node name="Batch40" type="MeshInstance3D" parent="ColumnSpeakerLeft" unique_id=483108021]
+transform = Transform3D(0.6666667, 0, 0, 0, 0.6666667, 0, 0, 0, 0.6666667, 4.3333335, -2.1666667, 1.6333334)
+mesh = ExtResource("41_s8vwb")
+
+[node name="Batch41" type="MeshInstance3D" parent="ColumnSpeakerLeft" unique_id=1362495953]
+transform = Transform3D(0.6666667, 0, 0, 0, 0.6666667, 0, 0, 0, 0.6666667, 4.3333335, -2.1666667, 1.6333334)
+mesh = ExtResource("42_bljdy")
+
+[node name="Batch42" type="MeshInstance3D" parent="ColumnSpeakerLeft" unique_id=1869685372]
+transform = Transform3D(0.6666667, 0, 0, 0, 0.6666667, 0, 0, 0, 0.6666667, 4.3333335, -2.1666667, 1.6333334)
+mesh = ExtResource("43_ou8o7")
+
+[node name="Batch43" type="MeshInstance3D" parent="ColumnSpeakerLeft" unique_id=1292362004]
+transform = Transform3D(0.6666667, 0, 0, 0, 0.6666667, 0, 0, 0, 0.6666667, 4.3333335, -2.1666667, 1.6333334)
+mesh = ExtResource("44_0u8uv")
+
+[node name="ColumnSpeakerRight" type="Node3D" parent="." unique_id=1667553787]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 6.5, 3.25, -2.45)
+
+[node name="11_column_speaker" type="Node3D" parent="ColumnSpeakerRight" unique_id=1281440484]
+metadata/extras = {
+"asset_id": "11_column_speaker",
+"reference": "references/",
+"title_ru": "Высокая настенная колонка",
+"units": "metres"
+}
+
+[node name="11_column_speaker__cabinet" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=1704333533]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.56, 0)
+
+[node name="11_column_speaker__grille" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=1774357340]
+
+[node name="11_column_speaker__grille_001" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=1065065131]
+
+[node name="11_column_speaker__grille_002" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=1737024204]
+
+[node name="11_column_speaker__grille_bolt" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=1576660039]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.098, 0.052, 0.107)
+
+[node name="11_column_speaker__grille_bolt_001" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=721724396]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.098, 0.358, 0.107)
+
+[node name="11_column_speaker__grille_bolt_002" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=2116860012]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.098, 0.052, 0.107)
+
+[node name="11_column_speaker__grille_bolt_003" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=1199987996]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.098, 0.358, 0.107)
+
+[node name="11_column_speaker__grille_bolt_004" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=2064698889]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.098, 0.407, 0.107)
+
+[node name="11_column_speaker__grille_bolt_005" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=1568225648]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.098, 0.713, 0.107)
+
+[node name="11_column_speaker__grille_bolt_006" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=157113617]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.098, 0.407, 0.107)
+
+[node name="11_column_speaker__grille_bolt_007" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=771737401]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.098, 0.713, 0.107)
+
+[node name="11_column_speaker__grille_bolt_008" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=1623754]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.098, 0.762, 0.107)
+
+[node name="11_column_speaker__grille_bolt_009" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=1957016524]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.098, 1.068, 0.107)
+
+[node name="11_column_speaker__grille_bolt_010" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=357128275]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.098, 0.762, 0.107)
+
+[node name="11_column_speaker__grille_bolt_011" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=1702188176]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.098, 1.068, 0.107)
+
+[node name="11_column_speaker__grille_frame" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=619909962]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.205, 0.099)
+
+[node name="11_column_speaker__grille_frame_001" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=991518932]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.56, 0.099)
+
+[node name="11_column_speaker__grille_frame_002" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=221023265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.915, 0.099)
+
+[node name="11_column_speaker__hanging_eye" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=913139620]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 1.135, 0)
+
+[node name="11_column_speaker__wall_bracket" type="MeshInstance3D" parent="ColumnSpeakerRight/11_column_speaker" unique_id=1483263281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.57, -0.155)
+
+[node name="Batch44" type="MeshInstance3D" parent="ColumnSpeakerRight" unique_id=853758182]
+transform = Transform3D(0.6666667, 0, 0, 0, 0.6666667, 0, 0, 0, 0.6666667, -4.3333335, -2.1666667, 1.6333334)
+mesh = ExtResource("45_8fn37")
+
+[node name="Batch45" type="MeshInstance3D" parent="ColumnSpeakerRight" unique_id=246025292]
+transform = Transform3D(0.6666667, 0, 0, 0, 0.6666667, 0, 0, 0, 0.6666667, -4.3333335, -2.1666667, 1.6333334)
+mesh = ExtResource("46_rqtib")
+
+[node name="Batch46" type="MeshInstance3D" parent="ColumnSpeakerRight" unique_id=1692711562]
+transform = Transform3D(0.6666667, 0, 0, 0, 0.6666667, 0, 0, 0, 0.6666667, -4.3333335, -2.1666667, 1.6333334)
+mesh = ExtResource("47_q56gn")
+
+[node name="Batch47" type="MeshInstance3D" parent="ColumnSpeakerRight" unique_id=888885030]
+transform = Transform3D(0.6666667, 0, 0, 0, 0.6666667, 0, 0, 0, 0.6666667, -4.3333335, -2.1666667, 1.6333334)
+mesh = ExtResource("48_mxbq5")

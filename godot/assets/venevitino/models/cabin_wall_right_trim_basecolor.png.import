@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://co031spdrqgdt"
-path="res://.godot/imported/cabin_wall_right_trim_basecolor.png-2467a5a10e01121f22bf2efa57c9832c.ctex"
+path.s3tc="res://.godot/imported/cabin_wall_right_trim_basecolor.png-2467a5a10e01121f22bf2efa57c9832c.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "e6336a92791a5c4f9282d96e9ad3776d"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/venevitino/models/cabin_wall_right_trim_basecolor.png"
-dest_files=["res://.godot/imported/cabin_wall_right_trim_basecolor.png-2467a5a10e01121f22bf2efa57c9832c.ctex"]
+dest_files=["res://.godot/imported/cabin_wall_right_trim_basecolor.png-2467a5a10e01121f22bf2efa57c9832c.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
@@ -40,4 +41,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=1
+detect_3d/compress_to=0

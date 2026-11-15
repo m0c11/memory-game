@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cdynq12qqsgcx"
-path="res://.godot/imported/door_hinged_090x210_metal_orm.png-3b259703633743d77b7c98937ca8d22d.ctex"
+path.s3tc="res://.godot/imported/door_hinged_090x210_metal_orm.png-3b259703633743d77b7c98937ca8d22d.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "9843475b0b670850536753d2ac6cfb96"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/venevitino/models/door_hinged_090x210_metal_orm.png"
-dest_files=["res://.godot/imported/door_hinged_090x210_metal_orm.png-3b259703633743d77b7c98937ca8d22d.ctex"]
+dest_files=["res://.godot/imported/door_hinged_090x210_metal_orm.png-3b259703633743d77b7c98937ca8d22d.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
@@ -40,4 +41,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=1
+detect_3d/compress_to=0

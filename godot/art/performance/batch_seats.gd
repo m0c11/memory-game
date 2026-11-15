@@ -20,6 +20,7 @@ func run():
   var st=SurfaceTool.new();st.begin(Mesh.PRIMITIVE_TRIANGLES);st.set_material(mat)
   for part in groups[mat]:st.append_from(part[0],part[1],part[2])
   st.commit(combined)
+ combined=preload("res://art/performance/mesh_lods.gd").build(combined)
  ResourceSaver.save(combined,"res://assets/optimized/auditorium_chair.res")
  var seating=load("res://scenes/architecture/seating.tscn").instantiate()
  var chairs=[]

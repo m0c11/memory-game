@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://fcb6gjg3uwko"
-path="res://.godot/imported/bed_blue_linen_orm.png-42f4f5e61df6e4b93385ea79176c7ddb.ctex"
+path.s3tc="res://.godot/imported/bed_blue_linen_orm.png-42f4f5e61df6e4b93385ea79176c7ddb.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "b7aeb967c1908da91f135f3c707af274"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/venevitino/models/bed_blue_linen_orm.png"
-dest_files=["res://.godot/imported/bed_blue_linen_orm.png-42f4f5e61df6e4b93385ea79176c7ddb.ctex"]
+dest_files=["res://.godot/imported/bed_blue_linen_orm.png-42f4f5e61df6e4b93385ea79176c7ddb.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
@@ -40,4 +41,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=1
+detect_3d/compress_to=0

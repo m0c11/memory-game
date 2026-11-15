@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b8hcitcwv2gdq"
-path="res://.godot/imported/books_notebook_yellow_basecolor.png-c6302d92318bc6b71f8931ee9e748f78.ctex"
+path.s3tc="res://.godot/imported/books_notebook_yellow_basecolor.png-c6302d92318bc6b71f8931ee9e748f78.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "8cfb2c809781e55dbd1a67e2b7bc71f3"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/venevitino/models/books_notebook_yellow_basecolor.png"
-dest_files=["res://.godot/imported/books_notebook_yellow_basecolor.png-c6302d92318bc6b71f8931ee9e748f78.ctex"]
+dest_files=["res://.godot/imported/books_notebook_yellow_basecolor.png-c6302d92318bc6b71f8931ee9e748f78.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
@@ -40,4 +41,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=1
+detect_3d/compress_to=0

@@ -1,4 +1,4 @@
-[gd_scene load_steps=34 format=3]
+[gd_scene load_steps=39 format=3]
 
 [ext_resource type="PackedScene" path="res://scenes/architecture/hall_shell_batched.tscn" id="1_shell"]
 [ext_resource type="PackedScene" path="res://scenes/architecture/stage.tscn" id="2_stage"]
@@ -20,14 +20,20 @@
 [ext_resource type="PackedScene" path="res://assets/models/13_audio_cable_coil.glb" id="18_cable"]
 [ext_resource type="PackedScene" path="res://assets/models/17_performance_programme.glb" id="20_programme"]
 [ext_resource type="Environment" path="res://materials/hall_environment.tres" id="21_environment"]
-[ext_resource type="LightmapGIData" path="res://assets/lighting/auditorium_optimized.lmbake" id="22_lightmap"]
+[ext_resource type="LightmapGIData" path="res://assets/lighting/auditorium_details.lmbake" id="22_lightmap"]
 [ext_resource type="PackedScene" path="res://scenes/effects/stage_dust.tscn" id="23_dust"]
-[ext_resource type="PackedScene" path="res://scenes/rooms/backstage_left.tscn" id="24_left_room"]
-[ext_resource type="PackedScene" path="res://scenes/rooms/backstage_right.tscn" id="25_right_room"]
+[ext_resource type="PackedScene" path="res://assets/optimized/interiors/backstage_left.tscn" id="24_left_room"]
+[ext_resource type="PackedScene" path="res://assets/optimized/interiors/backstage_right.tscn" id="25_right_room"]
 [ext_resource type="PackedScene" path="res://scenes/interactions/room_portal.tscn" id="26_portal"]
 
 [ext_resource type="PackedScene" path="res://scenes/studvesna/story.tscn" id="story"]
 [ext_resource type="PackedScene" path="res://scenes/studvesna/dasha.tscn" id="heroine"]
+[ext_resource type="Script" path="res://scripts/interior_visibility.gd" id="visibility"]
+
+[ext_resource type="PackedScene" path="res://assets/optimized/interiors/equipment.tscn" id="detail_equipment"]
+[ext_resource type="PackedScene" path="res://assets/optimized/interiors/memories.tscn" id="detail_memories"]
+[ext_resource type="PackedScene" path="res://assets/optimized/interiors/stage_props.tscn" id="detail_stage_props"]
+[ext_resource type="PackedScene" path="res://assets/optimized/interiors/fixtures.tscn" id="detail_fixtures"]
 
 [sub_resource type="StyleBoxFlat" id="Style_header"]
 content_margin_left = 20.0
@@ -64,6 +70,13 @@ size = Vector3(1.15, 1.9, 1.9)
 
 [node name="Auditorium" type="Node3D"]
 
+[node name="InteriorVisibility" type="Node" parent="."]
+script = ExtResource("visibility")
+player_path = NodePath("../Player")
+left_room_path = NodePath("../Backstage/Left")
+right_room_path = NodePath("../Backstage/Right")
+hall_visual_paths = Array[NodePath]([NodePath("../Architecture"), NodePath("../Equipment"), NodePath("../Memories"), NodePath("../Atmosphere"), NodePath("../Lighting/Fixtures"), NodePath("../Lighting/StageWarmLeft"), NodePath("../Lighting/StageWarmRight"), NodePath("../Lighting/StageSoftFill"), NodePath("../Lighting/AudienceFillLeft"), NodePath("../Lighting/AudienceFillRight"), NodePath("../Lighting/FrontFillLeft"), NodePath("../Lighting/FrontFillRight"), NodePath("../Lighting/RearFill")])
+
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = ExtResource("21_environment")
 
@@ -95,94 +108,11 @@ enable_shadows = false
 
 [node name="Seating" parent="Architecture" instance=ExtResource("3_seating")]
 
-[node name="Equipment" type="Node3D" parent="."]
+[node name="Equipment" parent="." instance=ExtResource("detail_equipment")]
 
-[node name="SoundDesk" parent="Equipment" instance=ExtResource("5_desk")]
-position = Vector3(-4.1, 0.966, 8.1)
+[node name="BackstageProps" parent="." instance=ExtResource("detail_stage_props")]
 
-[node name="StageMonitorLeft" parent="Equipment" instance=ExtResource("6_monitor")]
-position = Vector3(-2.7, 0.734, -2.94)
-rotation = Vector3(0, 3.141593, 0)
-
-[node name="StageMonitorRight" parent="Equipment" instance=ExtResource("6_monitor")]
-position = Vector3(2.7, 0.734, -2.94)
-rotation = Vector3(0, 3.141593, 0)
-
-[node name="Microphone" parent="Equipment" instance=ExtResource("7_microphone")]
-position = Vector3(1.7, 0.734, -2.85)
-rotation = Vector3(0, -0.35, 0)
-
-[node name="MicrophoneCable" parent="Equipment" instance=ExtResource("18_cable")]
-position = Vector3(4.75, 0.734, -2.95)
-
-[node name="WallDisplayLeft" parent="Equipment" instance=ExtResource("8_display")]
-position = Vector3(-7.8, 3.2, -0.65)
-rotation = Vector3(0, 1.570796, 0)
-scale = Vector3(1.6, 1.6, 1.6)
-
-[node name="WallDisplayRight" parent="Equipment" instance=ExtResource("8_display")]
-position = Vector3(7.8, 3.2, -0.65)
-rotation = Vector3(0, -1.570796, 0)
-scale = Vector3(1.6, 1.6, 1.6)
-
-[node name="ColumnSpeakerLeft" parent="Equipment" instance=ExtResource("14_speaker")]
-position = Vector3(-6.5, 3.25, -2.45)
-scale = Vector3(1.5, 1.5, 1.5)
-
-[node name="ColumnSpeakerRight" parent="Equipment" instance=ExtResource("14_speaker")]
-position = Vector3(6.5, 3.25, -2.45)
-scale = Vector3(1.5, 1.5, 1.5)
-
-[node name="BackstageProps" type="Node3D" parent="."]
-
-[node name="FoldedChairs" type="StaticBody3D" parent="BackstageProps"]
-position = Vector3(3.2, 0.734, -5.65)
-
-[node name="Chair01" parent="BackstageProps/FoldedChairs" instance=ExtResource("9_folded")]
-position = Vector3(-0.55, 0, 0)
-rotation = Vector3(0, -0.22, 0)
-
-[node name="Chair02" parent="BackstageProps/FoldedChairs" instance=ExtResource("9_folded")]
-
-[node name="Chair03" parent="BackstageProps/FoldedChairs" instance=ExtResource("9_folded")]
-position = Vector3(0.55, 0, 0)
-rotation = Vector3(0, 0.22, 0)
-
-[node name="Collision" type="CollisionShape3D" parent="BackstageProps/FoldedChairs"]
-position = Vector3(0, 0.475, 0)
-shape = SubResource("Shape_folded_chairs")
-
-[node name="MusicStand" type="StaticBody3D" parent="BackstageProps"]
-position = Vector3(2.1, 0.734, -5.55)
-
-[node name="Model" parent="BackstageProps/MusicStand" instance=ExtResource("10_stand")]
-
-[node name="Collision" type="CollisionShape3D" parent="BackstageProps/MusicStand"]
-position = Vector3(0, 0.675, 0)
-shape = SubResource("Shape_music_stand")
-
-[node name="Memories" type="Node3D" parent="."]
-
-[node name="SportsBag" type="StaticBody3D" parent="Memories"]
-position = Vector3(-6.9, 0, -0.8)
-rotation = Vector3(0, 0.3, 0)
-
-[node name="Model" parent="Memories/SportsBag" instance=ExtResource("11_bag")]
-
-[node name="Collision" type="CollisionShape3D" parent="Memories/SportsBag"]
-position = Vector3(0, 0.215, 0)
-shape = SubResource("Shape_bag")
-
-[node name="Kneepads" parent="Memories" instance=ExtResource("12_pads")]
-position = Vector3(-6.1, 0, -0.7)
-rotation = Vector3(0, -0.4, 0)
-
-[node name="WaterBottle" parent="Memories" instance=ExtResource("13_water")]
-position = Vector3(-6.45, 0, -0.9)
-
-[node name="ProgrammeOnStage" parent="Memories" instance=ExtResource("20_programme")]
-position = Vector3(-4.25, 0.734, -3.1)
-rotation = Vector3(0, 0.4, 0)
+[node name="Memories" parent="." instance=ExtResource("detail_memories")]
 
 [node name="Lighting" type="Node3D" parent="."]
 
@@ -275,49 +205,7 @@ light_bake_mode = 2
 shadow_enabled = false
 omni_range = 9.0
 
-[node name="Fixtures" type="Node3D" parent="Lighting"]
-
-[node name="StageSpotLeft" parent="Lighting/Fixtures" instance=ExtResource("15_spot_fixture")]
-position = Vector3(-3.2, 5.1, -2.4)
-rotation = Vector3(0.4, 3.141593, 0)
-
-[node name="StageSpotRight" parent="Lighting/Fixtures" instance=ExtResource("15_spot_fixture")]
-position = Vector3(3.2, 5.1, -2.4)
-rotation = Vector3(0.4, 3.141593, 0)
-
-[node name="SoffitLeft" parent="Lighting/Fixtures" instance=ExtResource("17_soffit")]
-position = Vector3(-5.3, 5.65, -1.7)
-
-[node name="SoffitCenter" parent="Lighting/Fixtures" instance=ExtResource("17_soffit")]
-position = Vector3(0, 5.65, -1.7)
-scale = Vector3(2, 1, 1)
-
-[node name="SoffitRight" parent="Lighting/Fixtures" instance=ExtResource("17_soffit")]
-position = Vector3(5.3, 5.65, -1.7)
-
-[node name="CeilingStripLeft01" parent="Lighting/Fixtures" instance=ExtResource("16_strip")]
-position = Vector3(-4, 5.95, 1)
-scale = Vector3(4, 1, 1)
-
-[node name="CeilingStripRight01" parent="Lighting/Fixtures" instance=ExtResource("16_strip")]
-position = Vector3(4, 5.95, 1)
-scale = Vector3(4, 1, 1)
-
-[node name="CeilingStripLeft02" parent="Lighting/Fixtures" instance=ExtResource("16_strip")]
-position = Vector3(-4, 5.95, 4.6)
-scale = Vector3(4, 1, 1)
-
-[node name="CeilingStripRight02" parent="Lighting/Fixtures" instance=ExtResource("16_strip")]
-position = Vector3(4, 5.95, 4.6)
-scale = Vector3(4, 1, 1)
-
-[node name="CeilingStripLeft03" parent="Lighting/Fixtures" instance=ExtResource("16_strip")]
-position = Vector3(-4, 5.95, 8.2)
-scale = Vector3(4, 1, 1)
-
-[node name="CeilingStripRight03" parent="Lighting/Fixtures" instance=ExtResource("16_strip")]
-position = Vector3(4, 5.95, 8.2)
-scale = Vector3(4, 1, 1)
+[node name="Fixtures" parent="Lighting" instance=ExtResource("detail_fixtures")]
 
 [node name="Atmosphere" type="Node3D" parent="."]
 

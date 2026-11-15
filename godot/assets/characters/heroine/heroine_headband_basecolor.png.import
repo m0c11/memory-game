@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dg0gibnoco3q6"
-path="res://.godot/imported/heroine_headband_basecolor.png-33e8db0852be8886ddfb6e95912ec470.ctex"
+path.s3tc="res://.godot/imported/heroine_headband_basecolor.png-33e8db0852be8886ddfb6e95912ec470.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "058261a511503c4deae39af3ab44cc8c"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/characters/heroine/heroine_headband_basecolor.png"
-dest_files=["res://.godot/imported/heroine_headband_basecolor.png-33e8db0852be8886ddfb6e95912ec470.ctex"]
+dest_files=["res://.godot/imported/heroine_headband_basecolor.png-33e8db0852be8886ddfb6e95912ec470.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
@@ -40,4 +41,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=1
+detect_3d/compress_to=0

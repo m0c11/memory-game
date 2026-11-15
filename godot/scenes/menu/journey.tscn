@@ -1,6 +1,7 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene load_steps=5 format=3]
 [ext_resource type="Script" path="res://scripts/menu/journey.gd" id="script"]
 [ext_resource type="Theme" path="res://resources/menu/theme.tres" id="theme"]
+[ext_resource type="PackedScene" path="res://scenes/menu/fps_overlay.tscn" id="fps"]
 
 [ext_resource type="AudioStream" path="res://assets/polet/audio/last_evening.wav" id="music"]
 
@@ -8,6 +9,8 @@
 layer = 100
 process_mode = 3
 script = ExtResource("script")
+
+[node name="FpsOverlay" parent="." instance=ExtResource("fps")]
 
 [node name="UI" type="Control" parent="."]
 anchors_preset = 15
@@ -180,11 +183,19 @@ offset_bottom = 385.0
 text = "Анимация снега в меню"
 button_pressed = true
 
+[node name="Antialiasing" type="CheckButton" parent="UI/Modal/Page/SettingsPanel"]
+offset_left = 40.0
+offset_top = 395.0
+offset_right = 600.0
+offset_bottom = 440.0
+text = "Сглаживание 3D (снижает FPS)"
+tooltip_text = "Выключено — быстрее на встроенной графике. Включено — более гладкие края, MSAA 2×."
+
 [node name="Help" type="Label" parent="UI/Modal/Page/SettingsPanel"]
 offset_left = 40.0
-offset_top = 410.0
+offset_top = 450.0
 offset_right = 600.0
-offset_bottom = 470.0
+offset_bottom = 495.0
 text = "Мышь или Tab / стрелки + Enter.\nEsc — вернуться."
 theme_override_font_sizes/font_size = 18
 autowrap_mode = 3

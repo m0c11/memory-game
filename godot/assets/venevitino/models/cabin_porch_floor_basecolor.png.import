@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cxl3dwpnyplv5"
-path="res://.godot/imported/cabin_porch_floor_basecolor.png-46b80555982f3a72803824d31bb49c1c.ctex"
+path.s3tc="res://.godot/imported/cabin_porch_floor_basecolor.png-46b80555982f3a72803824d31bb49c1c.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "4bd1c8924557b0de3a9fe38645bb3d47"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/venevitino/models/cabin_porch_floor_basecolor.png"
-dest_files=["res://.godot/imported/cabin_porch_floor_basecolor.png-46b80555982f3a72803824d31bb49c1c.ctex"]
+dest_files=["res://.godot/imported/cabin_porch_floor_basecolor.png-46b80555982f3a72803824d31bb49c1c.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
@@ -40,4 +41,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=1
+detect_3d/compress_to=0

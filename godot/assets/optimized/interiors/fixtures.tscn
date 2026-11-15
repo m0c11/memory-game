@@ -1,0 +1,774 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_0.res" id="1_88dej"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_1.res" id="2_nat6s"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_2.res" id="3_ofkeu"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_3.res" id="4_p4lhk"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_4.res" id="5_7f6tw"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_5.res" id="6_otox0"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_6.res" id="7_cdobf"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_7.res" id="8_sn3he"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_8.res" id="9_6idvr"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_9.res" id="10_bvjv8"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_10.res" id="11_du5pq"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_11.res" id="12_iv72v"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_12.res" id="13_p5ykw"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_13.res" id="14_ihr6a"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_14.res" id="15_obkna"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_15.res" id="16_ixnh6"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_16.res" id="17_chp65"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_17.res" id="18_lvxlx"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_18.res" id="19_nw23b"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_19.res" id="20_spv40"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_20.res" id="21_h1vww"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_21.res" id="22_dwu34"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_22.res" id="23_ccxvl"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_23.res" id="24_5y2on"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_24.res" id="25_ywfnf"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_25.res" id="26_cld1k"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_26.res" id="27_e8nio"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_27.res" id="28_jmaon"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_28.res" id="29_ka0h0"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_29.res" id="30_dfgfy"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_30.res" id="31_lsoye"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_31.res" id="32_myem7"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_32.res" id="33_53vmo"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_33.res" id="34_0j2le"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_34.res" id="35_63rw7"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_35.res" id="36_0u8tq"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_36.res" id="37_egbqy"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_37.res" id="38_bbnpc"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_38.res" id="39_0jkol"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_39.res" id="40_j7011"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_40.res" id="41_3a6kr"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_41.res" id="42_5wytg"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_42.res" id="43_1avv1"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_43.res" id="44_23oh5"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/fixtures_44.res" id="45_doxtx"]
+
+[node name="Fixtures" type="Node3D" unique_id=1103855760]
+
+[node name="StageSpotLeft" type="Node3D" parent="." unique_id=1631538498]
+transform = Transform3D(-1, -1.2688861e-07, -3.0011978e-07, 0, 0.921061, -0.38941833, 3.2584137e-07, -0.38941833, -0.921061, -3.2, 5.1, -2.4)
+
+[node name="12_stage_spotlight" type="Node3D" parent="StageSpotLeft" unique_id=1512414235]
+metadata/extras = {
+"asset_id": "12_stage_spotlight",
+"reference": "references/",
+"title_ru": "Сценический прожектор",
+"units": "metres"
+}
+
+[node name="12_stage_spotlight__amber_fresnel_lens" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=1672621506]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0, 0.22, 0.16)
+
+[node name="12_stage_spotlight__cooling_rib" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=367911178]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.126, 0.22, -0.04)
+
+[node name="12_stage_spotlight__cooling_rib_001" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=1221558594]
+transform = Transform3D(0.7071068, -0.7071067, 0, 0.7071067, 0.7071068, 0, 0, 0, 1, 0.08909545, 0.30909544, -0.04)
+
+[node name="12_stage_spotlight__cooling_rib_002" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=529941689]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0.346, -0.04)
+
+[node name="12_stage_spotlight__cooling_rib_003" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=2003108461]
+transform = Transform3D(-0.7071067, -0.70710677, 0, 0.70710677, -0.7071067, 0, 0, 0, 1, -0.08909545, 0.30909544, -0.04)
+
+[node name="12_stage_spotlight__cooling_rib_004" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=1732400107]
+transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, -0.126, 0.22, -0.04)
+
+[node name="12_stage_spotlight__cooling_rib_005" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=497750638]
+transform = Transform3D(-0.70710695, 0.7071067, 0, -0.7071067, -0.70710695, 0, 0, 0, 1, -0.08909545, 0.13090454, -0.04)
+
+[node name="12_stage_spotlight__cooling_rib_006" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=1516341564]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0.094, -0.04)
+
+[node name="12_stage_spotlight__cooling_rib_007" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=1149511740]
+transform = Transform3D(0.7071067, 0.7071068, 0, -0.7071068, 0.7071067, 0, 0, 0, 1, 0.08909545, 0.13090454, -0.04)
+
+[node name="12_stage_spotlight__fresnel_ring" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=1273370592]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0.22, 0.165)
+
+[node name="12_stage_spotlight__fresnel_ring_001" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=436449881]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0.22, 0.165)
+
+[node name="12_stage_spotlight__fresnel_ring_002" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=1248642850]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0.22, 0.165)
+
+[node name="12_stage_spotlight__fresnel_ring_003" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=1284595664]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0.22, 0.165)
+
+[node name="12_stage_spotlight__front_bezel" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=294073529]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0, 0.22, 0.137)
+
+[node name="12_stage_spotlight__housing" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=285886488]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0, 0.22, 0)
+
+[node name="12_stage_spotlight__housing_ring" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=1950465666]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0, 0.22, 0.105)
+
+[node name="12_stage_spotlight__housing_ring_001" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=1145190553]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0, 0.22, -0.08)
+
+[node name="12_stage_spotlight__housing_ring_002" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=20275375]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0, 0.22, -0.11)
+
+[node name="12_stage_spotlight__mounting_clamp" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=1740703882]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -0.015)
+
+[node name="12_stage_spotlight__power_cord" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=16995652]
+
+[node name="12_stage_spotlight__rear_cover" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=438049690]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0, 0.22, -0.138)
+
+[node name="12_stage_spotlight__tilt_knob" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=1012140640]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, -0.179025, 0.22, 0)
+
+[node name="12_stage_spotlight__tilt_knob_001" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=1398079749]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, 0.179025, 0.22, 0)
+
+[node name="12_stage_spotlight__yoke_side" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=799206081]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.165, 0.32, -0.015)
+
+[node name="12_stage_spotlight__yoke_side_001" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=178408484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.165, 0.32, -0.015)
+
+[node name="12_stage_spotlight__yoke_top" type="MeshInstance3D" parent="StageSpotLeft/12_stage_spotlight" unique_id=1846498786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, -0.015)
+
+[node name="Batch0" type="MeshInstance3D" parent="StageSpotLeft" unique_id=1786528896]
+transform = Transform3D(-1, 0, 3.2584137e-07, -1.2688861e-07, 0.921061, -0.38941833, -3.0011978e-07, -0.38941833, -0.921061, -3.1999993, -5.6320157, -0.22451401)
+mesh = ExtResource("1_88dej")
+
+[node name="Batch1" type="MeshInstance3D" parent="StageSpotLeft" unique_id=1423725151]
+transform = Transform3D(-1, 0, 3.2584137e-07, -1.2688861e-07, 0.921061, -0.38941833, -3.0011978e-07, -0.38941833, -0.921061, -3.1999993, -5.6320157, -0.22451401)
+mesh = ExtResource("2_nat6s")
+
+[node name="Batch2" type="MeshInstance3D" parent="StageSpotLeft" unique_id=1679128440]
+transform = Transform3D(-1, 0, 3.2584137e-07, -1.2688861e-07, 0.921061, -0.38941833, -3.0011978e-07, -0.38941833, -0.921061, -3.1999993, -5.6320157, -0.22451401)
+mesh = ExtResource("3_ofkeu")
+
+[node name="Batch3" type="MeshInstance3D" parent="StageSpotLeft" unique_id=190461724]
+transform = Transform3D(-1, 0, 3.2584137e-07, -1.2688861e-07, 0.921061, -0.38941833, -3.0011978e-07, -0.38941833, -0.921061, -3.1999993, -5.6320157, -0.22451401)
+mesh = ExtResource("4_p4lhk")
+
+[node name="Batch4" type="MeshInstance3D" parent="StageSpotLeft" unique_id=1280607304]
+transform = Transform3D(-1, 0, 3.2584137e-07, -1.2688861e-07, 0.921061, -0.38941833, -3.0011978e-07, -0.38941833, -0.921061, -3.1999993, -5.6320157, -0.22451401)
+mesh = ExtResource("5_7f6tw")
+
+[node name="Batch5" type="MeshInstance3D" parent="StageSpotLeft" unique_id=1480935348]
+transform = Transform3D(-1, 0, 3.2584137e-07, -1.2688861e-07, 0.921061, -0.38941833, -3.0011978e-07, -0.38941833, -0.921061, -3.1999993, -5.6320157, -0.22451401)
+mesh = ExtResource("6_otox0")
+
+[node name="Batch6" type="MeshInstance3D" parent="StageSpotLeft" unique_id=435673687]
+transform = Transform3D(-1, 0, 3.2584137e-07, -1.2688861e-07, 0.921061, -0.38941833, -3.0011978e-07, -0.38941833, -0.921061, -3.1999993, -5.6320157, -0.22451401)
+mesh = ExtResource("7_cdobf")
+
+[node name="StageSpotRight" type="Node3D" parent="." unique_id=55994365]
+transform = Transform3D(-1, -1.2688861e-07, -3.0011978e-07, 0, 0.921061, -0.38941833, 3.2584137e-07, -0.38941833, -0.921061, 3.2, 5.1, -2.4)
+
+[node name="12_stage_spotlight" type="Node3D" parent="StageSpotRight" unique_id=2044027192]
+metadata/extras = {
+"asset_id": "12_stage_spotlight",
+"reference": "references/",
+"title_ru": "Сценический прожектор",
+"units": "metres"
+}
+
+[node name="12_stage_spotlight__amber_fresnel_lens" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=1348457952]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0, 0.22, 0.16)
+
+[node name="12_stage_spotlight__cooling_rib" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=1357947719]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.126, 0.22, -0.04)
+
+[node name="12_stage_spotlight__cooling_rib_001" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=161490181]
+transform = Transform3D(0.7071068, -0.7071067, 0, 0.7071067, 0.7071068, 0, 0, 0, 1, 0.08909545, 0.30909544, -0.04)
+
+[node name="12_stage_spotlight__cooling_rib_002" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=1094950655]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0.346, -0.04)
+
+[node name="12_stage_spotlight__cooling_rib_003" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=1990460500]
+transform = Transform3D(-0.7071067, -0.70710677, 0, 0.70710677, -0.7071067, 0, 0, 0, 1, -0.08909545, 0.30909544, -0.04)
+
+[node name="12_stage_spotlight__cooling_rib_004" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=1126355609]
+transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, -0.126, 0.22, -0.04)
+
+[node name="12_stage_spotlight__cooling_rib_005" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=149477857]
+transform = Transform3D(-0.70710695, 0.7071067, 0, -0.7071067, -0.70710695, 0, 0, 0, 1, -0.08909545, 0.13090454, -0.04)
+
+[node name="12_stage_spotlight__cooling_rib_006" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=47301502]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0.094, -0.04)
+
+[node name="12_stage_spotlight__cooling_rib_007" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=281693306]
+transform = Transform3D(0.7071067, 0.7071068, 0, -0.7071068, 0.7071067, 0, 0, 0, 1, 0.08909545, 0.13090454, -0.04)
+
+[node name="12_stage_spotlight__fresnel_ring" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=1386228234]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0.22, 0.165)
+
+[node name="12_stage_spotlight__fresnel_ring_001" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=814631211]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0.22, 0.165)
+
+[node name="12_stage_spotlight__fresnel_ring_002" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=291757931]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0.22, 0.165)
+
+[node name="12_stage_spotlight__fresnel_ring_003" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=1441509316]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0.22, 0.165)
+
+[node name="12_stage_spotlight__front_bezel" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=1237205774]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0, 0.22, 0.137)
+
+[node name="12_stage_spotlight__housing" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=515666669]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0, 0.22, 0)
+
+[node name="12_stage_spotlight__housing_ring" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=1551316768]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0, 0.22, 0.105)
+
+[node name="12_stage_spotlight__housing_ring_001" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=1108341236]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0, 0.22, -0.08)
+
+[node name="12_stage_spotlight__housing_ring_002" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=1833845227]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0, 0.22, -0.11)
+
+[node name="12_stage_spotlight__mounting_clamp" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=1623983760]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -0.015)
+
+[node name="12_stage_spotlight__power_cord" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=2103488872]
+
+[node name="12_stage_spotlight__rear_cover" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=858057196]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0, 0.22, -0.138)
+
+[node name="12_stage_spotlight__tilt_knob" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=804905146]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, -0.179025, 0.22, 0)
+
+[node name="12_stage_spotlight__tilt_knob_001" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=969744852]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, 0.179025, 0.22, 0)
+
+[node name="12_stage_spotlight__yoke_side" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=1475877988]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.165, 0.32, -0.015)
+
+[node name="12_stage_spotlight__yoke_side_001" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=1177396060]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.165, 0.32, -0.015)
+
+[node name="12_stage_spotlight__yoke_top" type="MeshInstance3D" parent="StageSpotRight/12_stage_spotlight" unique_id=1216368462]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, -0.015)
+
+[node name="Batch7" type="MeshInstance3D" parent="StageSpotRight" unique_id=848034401]
+transform = Transform3D(-1, 0, 3.2584137e-07, -1.2688861e-07, 0.921061, -0.38941833, -3.0011978e-07, -0.38941833, -0.921061, 3.2000008, -5.6320148, -0.2245121)
+mesh = ExtResource("8_sn3he")
+
+[node name="Batch8" type="MeshInstance3D" parent="StageSpotRight" unique_id=45993430]
+transform = Transform3D(-1, 0, 3.2584137e-07, -1.2688861e-07, 0.921061, -0.38941833, -3.0011978e-07, -0.38941833, -0.921061, 3.2000008, -5.6320148, -0.2245121)
+mesh = ExtResource("9_6idvr")
+
+[node name="Batch9" type="MeshInstance3D" parent="StageSpotRight" unique_id=1926688815]
+transform = Transform3D(-1, 0, 3.2584137e-07, -1.2688861e-07, 0.921061, -0.38941833, -3.0011978e-07, -0.38941833, -0.921061, 3.2000008, -5.6320148, -0.2245121)
+mesh = ExtResource("10_bvjv8")
+
+[node name="Batch10" type="MeshInstance3D" parent="StageSpotRight" unique_id=872660769]
+transform = Transform3D(-1, 0, 3.2584137e-07, -1.2688861e-07, 0.921061, -0.38941833, -3.0011978e-07, -0.38941833, -0.921061, 3.2000008, -5.6320148, -0.2245121)
+mesh = ExtResource("11_du5pq")
+
+[node name="Batch11" type="MeshInstance3D" parent="StageSpotRight" unique_id=1247995622]
+transform = Transform3D(-1, 0, 3.2584137e-07, -1.2688861e-07, 0.921061, -0.38941833, -3.0011978e-07, -0.38941833, -0.921061, 3.2000008, -5.6320148, -0.2245121)
+mesh = ExtResource("12_iv72v")
+
+[node name="Batch12" type="MeshInstance3D" parent="StageSpotRight" unique_id=1975138364]
+transform = Transform3D(-1, 0, 3.2584137e-07, -1.2688861e-07, 0.921061, -0.38941833, -3.0011978e-07, -0.38941833, -0.921061, 3.2000008, -5.6320148, -0.2245121)
+mesh = ExtResource("13_p5ykw")
+
+[node name="Batch13" type="MeshInstance3D" parent="StageSpotRight" unique_id=1525231025]
+transform = Transform3D(-1, 0, 3.2584137e-07, -1.2688861e-07, 0.921061, -0.38941833, -3.0011978e-07, -0.38941833, -0.921061, 3.2000008, -5.6320148, -0.2245121)
+mesh = ExtResource("14_ihr6a")
+
+[node name="SoffitLeft" type="Node3D" parent="." unique_id=1786911504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.3, 5.65, -1.7)
+
+[node name="33_ceiling_soffit" type="Node3D" parent="SoffitLeft" unique_id=475135801]
+metadata/extras = {
+"asset_id": "33_ceiling_soffit",
+"reference": "references/",
+"title_ru": "Потолочная балка с точечным светом",
+"units": "metres"
+}
+
+[node name="33_ceiling_soffit__cream_soffit" type="MeshInstance3D" parent="SoffitLeft/33_ceiling_soffit" unique_id=1712577520]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
+
+[node name="33_ceiling_soffit__downlight_diffuser" type="MeshInstance3D" parent="SoffitLeft/33_ceiling_soffit" unique_id=43603821]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -1.4, -0.016, 0)
+
+[node name="33_ceiling_soffit__downlight_diffuser_001" type="MeshInstance3D" parent="SoffitLeft/33_ceiling_soffit" unique_id=1587350912]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.7, -0.016, 0)
+
+[node name="33_ceiling_soffit__downlight_diffuser_002" type="MeshInstance3D" parent="SoffitLeft/33_ceiling_soffit" unique_id=1774727909]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, -0.016, 0)
+
+[node name="33_ceiling_soffit__downlight_diffuser_003" type="MeshInstance3D" parent="SoffitLeft/33_ceiling_soffit" unique_id=493762643]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.7, -0.016, 0)
+
+[node name="33_ceiling_soffit__downlight_diffuser_004" type="MeshInstance3D" parent="SoffitLeft/33_ceiling_soffit" unique_id=241754769]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 1.4, -0.016, 0)
+
+[node name="33_ceiling_soffit__downlight_recess" type="MeshInstance3D" parent="SoffitLeft/33_ceiling_soffit" unique_id=375702478]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -1.4, -0.003, 0)
+
+[node name="33_ceiling_soffit__downlight_recess_001" type="MeshInstance3D" parent="SoffitLeft/33_ceiling_soffit" unique_id=2094922058]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.7, -0.003, 0)
+
+[node name="33_ceiling_soffit__downlight_recess_002" type="MeshInstance3D" parent="SoffitLeft/33_ceiling_soffit" unique_id=1556444657]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, -0.003, 0)
+
+[node name="33_ceiling_soffit__downlight_recess_003" type="MeshInstance3D" parent="SoffitLeft/33_ceiling_soffit" unique_id=1273783713]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.7, -0.003, 0)
+
+[node name="33_ceiling_soffit__downlight_recess_004" type="MeshInstance3D" parent="SoffitLeft/33_ceiling_soffit" unique_id=635285798]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 1.4, -0.003, 0)
+
+[node name="33_ceiling_soffit__downlight_trim" type="MeshInstance3D" parent="SoffitLeft/33_ceiling_soffit" unique_id=1695480003]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -1.4, -0.01, 0)
+
+[node name="33_ceiling_soffit__downlight_trim_001" type="MeshInstance3D" parent="SoffitLeft/33_ceiling_soffit" unique_id=925060595]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.7, -0.01, 0)
+
+[node name="33_ceiling_soffit__downlight_trim_002" type="MeshInstance3D" parent="SoffitLeft/33_ceiling_soffit" unique_id=1415827164]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, -0.01, 0)
+
+[node name="33_ceiling_soffit__downlight_trim_003" type="MeshInstance3D" parent="SoffitLeft/33_ceiling_soffit" unique_id=1561030917]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.7, -0.01, 0)
+
+[node name="33_ceiling_soffit__downlight_trim_004" type="MeshInstance3D" parent="SoffitLeft/33_ceiling_soffit" unique_id=880506860]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 1.4, -0.01, 0)
+
+[node name="Batch14" type="MeshInstance3D" parent="SoffitLeft" unique_id=512178472]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.3, -5.65, 1.7)
+mesh = ExtResource("15_obkna")
+
+[node name="Batch15" type="MeshInstance3D" parent="SoffitLeft" unique_id=2008014447]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.3, -5.65, 1.7)
+mesh = ExtResource("16_ixnh6")
+
+[node name="Batch16" type="MeshInstance3D" parent="SoffitLeft" unique_id=1160675574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.3, -5.65, 1.7)
+mesh = ExtResource("17_chp65")
+
+[node name="SoffitCenter" type="Node3D" parent="." unique_id=1276971787]
+transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.65, -1.7)
+
+[node name="33_ceiling_soffit" type="Node3D" parent="SoffitCenter" unique_id=132682603]
+metadata/extras = {
+"asset_id": "33_ceiling_soffit",
+"reference": "references/",
+"title_ru": "Потолочная балка с точечным светом",
+"units": "metres"
+}
+
+[node name="33_ceiling_soffit__cream_soffit" type="MeshInstance3D" parent="SoffitCenter/33_ceiling_soffit" unique_id=78827186]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
+
+[node name="33_ceiling_soffit__downlight_diffuser" type="MeshInstance3D" parent="SoffitCenter/33_ceiling_soffit" unique_id=1249517571]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -1.4, -0.016, 0)
+
+[node name="33_ceiling_soffit__downlight_diffuser_001" type="MeshInstance3D" parent="SoffitCenter/33_ceiling_soffit" unique_id=114728508]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.7, -0.016, 0)
+
+[node name="33_ceiling_soffit__downlight_diffuser_002" type="MeshInstance3D" parent="SoffitCenter/33_ceiling_soffit" unique_id=86450906]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, -0.016, 0)
+
+[node name="33_ceiling_soffit__downlight_diffuser_003" type="MeshInstance3D" parent="SoffitCenter/33_ceiling_soffit" unique_id=1987824672]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.7, -0.016, 0)
+
+[node name="33_ceiling_soffit__downlight_diffuser_004" type="MeshInstance3D" parent="SoffitCenter/33_ceiling_soffit" unique_id=24645203]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 1.4, -0.016, 0)
+
+[node name="33_ceiling_soffit__downlight_recess" type="MeshInstance3D" parent="SoffitCenter/33_ceiling_soffit" unique_id=2102497210]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -1.4, -0.003, 0)
+
+[node name="33_ceiling_soffit__downlight_recess_001" type="MeshInstance3D" parent="SoffitCenter/33_ceiling_soffit" unique_id=1917868220]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.7, -0.003, 0)
+
+[node name="33_ceiling_soffit__downlight_recess_002" type="MeshInstance3D" parent="SoffitCenter/33_ceiling_soffit" unique_id=2105706004]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, -0.003, 0)
+
+[node name="33_ceiling_soffit__downlight_recess_003" type="MeshInstance3D" parent="SoffitCenter/33_ceiling_soffit" unique_id=827733149]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.7, -0.003, 0)
+
+[node name="33_ceiling_soffit__downlight_recess_004" type="MeshInstance3D" parent="SoffitCenter/33_ceiling_soffit" unique_id=391972998]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 1.4, -0.003, 0)
+
+[node name="33_ceiling_soffit__downlight_trim" type="MeshInstance3D" parent="SoffitCenter/33_ceiling_soffit" unique_id=1993042248]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -1.4, -0.01, 0)
+
+[node name="33_ceiling_soffit__downlight_trim_001" type="MeshInstance3D" parent="SoffitCenter/33_ceiling_soffit" unique_id=1262863010]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.7, -0.01, 0)
+
+[node name="33_ceiling_soffit__downlight_trim_002" type="MeshInstance3D" parent="SoffitCenter/33_ceiling_soffit" unique_id=408621256]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, -0.01, 0)
+
+[node name="33_ceiling_soffit__downlight_trim_003" type="MeshInstance3D" parent="SoffitCenter/33_ceiling_soffit" unique_id=960951225]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.7, -0.01, 0)
+
+[node name="33_ceiling_soffit__downlight_trim_004" type="MeshInstance3D" parent="SoffitCenter/33_ceiling_soffit" unique_id=623358922]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 1.4, -0.01, 0)
+
+[node name="Batch17" type="MeshInstance3D" parent="SoffitCenter" unique_id=1798354171]
+transform = Transform3D(0.5, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5.65, 1.7)
+mesh = ExtResource("18_lvxlx")
+
+[node name="Batch18" type="MeshInstance3D" parent="SoffitCenter" unique_id=1668102241]
+transform = Transform3D(0.5, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5.65, 1.7)
+mesh = ExtResource("19_nw23b")
+
+[node name="SoffitRight" type="Node3D" parent="." unique_id=393388136]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.3, 5.65, -1.7)
+
+[node name="33_ceiling_soffit" type="Node3D" parent="SoffitRight" unique_id=941371806]
+metadata/extras = {
+"asset_id": "33_ceiling_soffit",
+"reference": "references/",
+"title_ru": "Потолочная балка с точечным светом",
+"units": "metres"
+}
+
+[node name="33_ceiling_soffit__cream_soffit" type="MeshInstance3D" parent="SoffitRight/33_ceiling_soffit" unique_id=1059356731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
+
+[node name="33_ceiling_soffit__downlight_diffuser" type="MeshInstance3D" parent="SoffitRight/33_ceiling_soffit" unique_id=1725922337]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -1.4, -0.016, 0)
+
+[node name="33_ceiling_soffit__downlight_diffuser_001" type="MeshInstance3D" parent="SoffitRight/33_ceiling_soffit" unique_id=1221948441]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.7, -0.016, 0)
+
+[node name="33_ceiling_soffit__downlight_diffuser_002" type="MeshInstance3D" parent="SoffitRight/33_ceiling_soffit" unique_id=1776670719]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, -0.016, 0)
+
+[node name="33_ceiling_soffit__downlight_diffuser_003" type="MeshInstance3D" parent="SoffitRight/33_ceiling_soffit" unique_id=1191591946]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.7, -0.016, 0)
+
+[node name="33_ceiling_soffit__downlight_diffuser_004" type="MeshInstance3D" parent="SoffitRight/33_ceiling_soffit" unique_id=1375648645]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 1.4, -0.016, 0)
+
+[node name="33_ceiling_soffit__downlight_recess" type="MeshInstance3D" parent="SoffitRight/33_ceiling_soffit" unique_id=197731552]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -1.4, -0.003, 0)
+
+[node name="33_ceiling_soffit__downlight_recess_001" type="MeshInstance3D" parent="SoffitRight/33_ceiling_soffit" unique_id=2044322380]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.7, -0.003, 0)
+
+[node name="33_ceiling_soffit__downlight_recess_002" type="MeshInstance3D" parent="SoffitRight/33_ceiling_soffit" unique_id=801561808]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, -0.003, 0)
+
+[node name="33_ceiling_soffit__downlight_recess_003" type="MeshInstance3D" parent="SoffitRight/33_ceiling_soffit" unique_id=594020227]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.7, -0.003, 0)
+
+[node name="33_ceiling_soffit__downlight_recess_004" type="MeshInstance3D" parent="SoffitRight/33_ceiling_soffit" unique_id=1275711443]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 1.4, -0.003, 0)
+
+[node name="33_ceiling_soffit__downlight_trim" type="MeshInstance3D" parent="SoffitRight/33_ceiling_soffit" unique_id=1321453660]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -1.4, -0.01, 0)
+
+[node name="33_ceiling_soffit__downlight_trim_001" type="MeshInstance3D" parent="SoffitRight/33_ceiling_soffit" unique_id=171870237]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.7, -0.01, 0)
+
+[node name="33_ceiling_soffit__downlight_trim_002" type="MeshInstance3D" parent="SoffitRight/33_ceiling_soffit" unique_id=1537793127]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, -0.01, 0)
+
+[node name="33_ceiling_soffit__downlight_trim_003" type="MeshInstance3D" parent="SoffitRight/33_ceiling_soffit" unique_id=401180718]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.7, -0.01, 0)
+
+[node name="33_ceiling_soffit__downlight_trim_004" type="MeshInstance3D" parent="SoffitRight/33_ceiling_soffit" unique_id=563998294]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 1.4, -0.01, 0)
+
+[node name="Batch19" type="MeshInstance3D" parent="SoffitRight" unique_id=1794978744]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.3, -5.65, 1.7)
+mesh = ExtResource("20_spv40")
+
+[node name="Batch20" type="MeshInstance3D" parent="SoffitRight" unique_id=1686739650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.3, -5.65, 1.7)
+mesh = ExtResource("21_h1vww")
+
+[node name="CeilingStripLeft01" type="Node3D" parent="." unique_id=381778031]
+transform = Transform3D(4, 0, 0, 0, 1, 0, 0, 0, 1, -4, 5.95, 1)
+
+[node name="32_ceiling_strip_light" type="Node3D" parent="CeilingStripLeft01" unique_id=1446035744]
+metadata/extras = {
+"asset_id": "32_ceiling_strip_light",
+"reference": "references/",
+"title_ru": "Линейный потолочный светильник",
+"units": "metres"
+}
+
+[node name="32_ceiling_strip_light__end_cap" type="MeshInstance3D" parent="CeilingStripLeft01/32_ceiling_strip_light" unique_id=1473445977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.71, 0.02, 0)
+
+[node name="32_ceiling_strip_light__end_cap_001" type="MeshInstance3D" parent="CeilingStripLeft01/32_ceiling_strip_light" unique_id=650773868]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.71, 0.02, 0)
+
+[node name="32_ceiling_strip_light__housing_screw" type="MeshInstance3D" parent="CeilingStripLeft01/32_ceiling_strip_light" unique_id=2081761183]
+transform = Transform3D(-1, -8.7422784e-08, 0, 8.7422784e-08, -1, 0, 0, 0, 1, -0.71, -0.004, 0)
+
+[node name="32_ceiling_strip_light__housing_screw_001" type="MeshInstance3D" parent="CeilingStripLeft01/32_ceiling_strip_light" unique_id=2096051447]
+transform = Transform3D(-1, -8.7422784e-08, 0, 8.7422784e-08, -1, 0, 0, 0, 1, 0.71, -0.004, 0)
+
+[node name="32_ceiling_strip_light__light_diffuser" type="MeshInstance3D" parent="CeilingStripLeft01/32_ceiling_strip_light" unique_id=1369304275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.013, 0)
+
+[node name="32_ceiling_strip_light__light_housing" type="MeshInstance3D" parent="CeilingStripLeft01/32_ceiling_strip_light" unique_id=217877199]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.065, 0)
+
+[node name="32_ceiling_strip_light__recessed_channel" type="MeshInstance3D" parent="CeilingStripLeft01/32_ceiling_strip_light" unique_id=1691668251]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.004, 0)
+
+[node name="Batch21" type="MeshInstance3D" parent="CeilingStripLeft01" unique_id=1989087168]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, 1, -5.95, -1)
+mesh = ExtResource("22_dwu34")
+
+[node name="Batch22" type="MeshInstance3D" parent="CeilingStripLeft01" unique_id=1940377904]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, 1, -5.95, -1)
+mesh = ExtResource("23_ccxvl")
+
+[node name="Batch23" type="MeshInstance3D" parent="CeilingStripLeft01" unique_id=1614043522]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, 1, -5.95, -1)
+mesh = ExtResource("24_5y2on")
+
+[node name="Batch24" type="MeshInstance3D" parent="CeilingStripLeft01" unique_id=1957868961]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, 1, -5.95, -1)
+mesh = ExtResource("25_ywfnf")
+
+[node name="CeilingStripRight01" type="Node3D" parent="." unique_id=1703791581]
+transform = Transform3D(4, 0, 0, 0, 1, 0, 0, 0, 1, 4, 5.95, 1)
+
+[node name="32_ceiling_strip_light" type="Node3D" parent="CeilingStripRight01" unique_id=768720928]
+metadata/extras = {
+"asset_id": "32_ceiling_strip_light",
+"reference": "references/",
+"title_ru": "Линейный потолочный светильник",
+"units": "metres"
+}
+
+[node name="32_ceiling_strip_light__end_cap" type="MeshInstance3D" parent="CeilingStripRight01/32_ceiling_strip_light" unique_id=1427165452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.71, 0.02, 0)
+
+[node name="32_ceiling_strip_light__end_cap_001" type="MeshInstance3D" parent="CeilingStripRight01/32_ceiling_strip_light" unique_id=1246818530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.71, 0.02, 0)
+
+[node name="32_ceiling_strip_light__housing_screw" type="MeshInstance3D" parent="CeilingStripRight01/32_ceiling_strip_light" unique_id=44496594]
+transform = Transform3D(-1, -8.7422784e-08, 0, 8.7422784e-08, -1, 0, 0, 0, 1, -0.71, -0.004, 0)
+
+[node name="32_ceiling_strip_light__housing_screw_001" type="MeshInstance3D" parent="CeilingStripRight01/32_ceiling_strip_light" unique_id=970534419]
+transform = Transform3D(-1, -8.7422784e-08, 0, 8.7422784e-08, -1, 0, 0, 0, 1, 0.71, -0.004, 0)
+
+[node name="32_ceiling_strip_light__light_diffuser" type="MeshInstance3D" parent="CeilingStripRight01/32_ceiling_strip_light" unique_id=1914996114]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.013, 0)
+
+[node name="32_ceiling_strip_light__light_housing" type="MeshInstance3D" parent="CeilingStripRight01/32_ceiling_strip_light" unique_id=636032557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.065, 0)
+
+[node name="32_ceiling_strip_light__recessed_channel" type="MeshInstance3D" parent="CeilingStripRight01/32_ceiling_strip_light" unique_id=978694663]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.004, 0)
+
+[node name="Batch25" type="MeshInstance3D" parent="CeilingStripRight01" unique_id=929316743]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, -1, -5.95, -1)
+mesh = ExtResource("26_cld1k")
+
+[node name="Batch26" type="MeshInstance3D" parent="CeilingStripRight01" unique_id=36754772]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, -1, -5.95, -1)
+mesh = ExtResource("27_e8nio")
+
+[node name="Batch27" type="MeshInstance3D" parent="CeilingStripRight01" unique_id=1956992510]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, -1, -5.95, -1)
+mesh = ExtResource("28_jmaon")
+
+[node name="Batch28" type="MeshInstance3D" parent="CeilingStripRight01" unique_id=1960118561]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, -1, -5.95, -1)
+mesh = ExtResource("29_ka0h0")
+
+[node name="CeilingStripLeft02" type="Node3D" parent="." unique_id=649451526]
+transform = Transform3D(4, 0, 0, 0, 1, 0, 0, 0, 1, -4, 5.95, 4.6)
+
+[node name="32_ceiling_strip_light" type="Node3D" parent="CeilingStripLeft02" unique_id=1977708951]
+metadata/extras = {
+"asset_id": "32_ceiling_strip_light",
+"reference": "references/",
+"title_ru": "Линейный потолочный светильник",
+"units": "metres"
+}
+
+[node name="32_ceiling_strip_light__end_cap" type="MeshInstance3D" parent="CeilingStripLeft02/32_ceiling_strip_light" unique_id=1335512140]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.71, 0.02, 0)
+
+[node name="32_ceiling_strip_light__end_cap_001" type="MeshInstance3D" parent="CeilingStripLeft02/32_ceiling_strip_light" unique_id=246872269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.71, 0.02, 0)
+
+[node name="32_ceiling_strip_light__housing_screw" type="MeshInstance3D" parent="CeilingStripLeft02/32_ceiling_strip_light" unique_id=1546052220]
+transform = Transform3D(-1, -8.7422784e-08, 0, 8.7422784e-08, -1, 0, 0, 0, 1, -0.71, -0.004, 0)
+
+[node name="32_ceiling_strip_light__housing_screw_001" type="MeshInstance3D" parent="CeilingStripLeft02/32_ceiling_strip_light" unique_id=1523540521]
+transform = Transform3D(-1, -8.7422784e-08, 0, 8.7422784e-08, -1, 0, 0, 0, 1, 0.71, -0.004, 0)
+
+[node name="32_ceiling_strip_light__light_diffuser" type="MeshInstance3D" parent="CeilingStripLeft02/32_ceiling_strip_light" unique_id=724346138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.013, 0)
+
+[node name="32_ceiling_strip_light__light_housing" type="MeshInstance3D" parent="CeilingStripLeft02/32_ceiling_strip_light" unique_id=81015840]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.065, 0)
+
+[node name="32_ceiling_strip_light__recessed_channel" type="MeshInstance3D" parent="CeilingStripLeft02/32_ceiling_strip_light" unique_id=1169977151]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.004, 0)
+
+[node name="Batch29" type="MeshInstance3D" parent="CeilingStripLeft02" unique_id=1451554064]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, 1, -5.95, -4.6)
+mesh = ExtResource("30_dfgfy")
+
+[node name="Batch30" type="MeshInstance3D" parent="CeilingStripLeft02" unique_id=1997626843]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, 1, -5.95, -4.6)
+mesh = ExtResource("31_lsoye")
+
+[node name="Batch31" type="MeshInstance3D" parent="CeilingStripLeft02" unique_id=1631832227]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, 1, -5.95, -4.6)
+mesh = ExtResource("32_myem7")
+
+[node name="Batch32" type="MeshInstance3D" parent="CeilingStripLeft02" unique_id=1692400046]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, 1, -5.95, -4.6)
+mesh = ExtResource("33_53vmo")
+
+[node name="CeilingStripRight02" type="Node3D" parent="." unique_id=529892805]
+transform = Transform3D(4, 0, 0, 0, 1, 0, 0, 0, 1, 4, 5.95, 4.6)
+
+[node name="32_ceiling_strip_light" type="Node3D" parent="CeilingStripRight02" unique_id=149971067]
+metadata/extras = {
+"asset_id": "32_ceiling_strip_light",
+"reference": "references/",
+"title_ru": "Линейный потолочный светильник",
+"units": "metres"
+}
+
+[node name="32_ceiling_strip_light__end_cap" type="MeshInstance3D" parent="CeilingStripRight02/32_ceiling_strip_light" unique_id=2009346222]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.71, 0.02, 0)
+
+[node name="32_ceiling_strip_light__end_cap_001" type="MeshInstance3D" parent="CeilingStripRight02/32_ceiling_strip_light" unique_id=163172486]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.71, 0.02, 0)
+
+[node name="32_ceiling_strip_light__housing_screw" type="MeshInstance3D" parent="CeilingStripRight02/32_ceiling_strip_light" unique_id=791567411]
+transform = Transform3D(-1, -8.7422784e-08, 0, 8.7422784e-08, -1, 0, 0, 0, 1, -0.71, -0.004, 0)
+
+[node name="32_ceiling_strip_light__housing_screw_001" type="MeshInstance3D" parent="CeilingStripRight02/32_ceiling_strip_light" unique_id=1456324606]
+transform = Transform3D(-1, -8.7422784e-08, 0, 8.7422784e-08, -1, 0, 0, 0, 1, 0.71, -0.004, 0)
+
+[node name="32_ceiling_strip_light__light_diffuser" type="MeshInstance3D" parent="CeilingStripRight02/32_ceiling_strip_light" unique_id=452750106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.013, 0)
+
+[node name="32_ceiling_strip_light__light_housing" type="MeshInstance3D" parent="CeilingStripRight02/32_ceiling_strip_light" unique_id=1834324981]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.065, 0)
+
+[node name="32_ceiling_strip_light__recessed_channel" type="MeshInstance3D" parent="CeilingStripRight02/32_ceiling_strip_light" unique_id=76767811]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.004, 0)
+
+[node name="Batch33" type="MeshInstance3D" parent="CeilingStripRight02" unique_id=2140236867]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, -1, -5.95, -4.6)
+mesh = ExtResource("34_0j2le")
+
+[node name="Batch34" type="MeshInstance3D" parent="CeilingStripRight02" unique_id=65356289]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, -1, -5.95, -4.6)
+mesh = ExtResource("35_63rw7")
+
+[node name="Batch35" type="MeshInstance3D" parent="CeilingStripRight02" unique_id=1287879092]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, -1, -5.95, -4.6)
+mesh = ExtResource("36_0u8tq")
+
+[node name="Batch36" type="MeshInstance3D" parent="CeilingStripRight02" unique_id=1193429603]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, -1, -5.95, -4.6)
+mesh = ExtResource("37_egbqy")
+
+[node name="CeilingStripLeft03" type="Node3D" parent="." unique_id=1139898941]
+transform = Transform3D(4, 0, 0, 0, 1, 0, 0, 0, 1, -4, 5.95, 8.2)
+
+[node name="32_ceiling_strip_light" type="Node3D" parent="CeilingStripLeft03" unique_id=186838586]
+metadata/extras = {
+"asset_id": "32_ceiling_strip_light",
+"reference": "references/",
+"title_ru": "Линейный потолочный светильник",
+"units": "metres"
+}
+
+[node name="32_ceiling_strip_light__end_cap" type="MeshInstance3D" parent="CeilingStripLeft03/32_ceiling_strip_light" unique_id=788269867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.71, 0.02, 0)
+
+[node name="32_ceiling_strip_light__end_cap_001" type="MeshInstance3D" parent="CeilingStripLeft03/32_ceiling_strip_light" unique_id=1459449768]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.71, 0.02, 0)
+
+[node name="32_ceiling_strip_light__housing_screw" type="MeshInstance3D" parent="CeilingStripLeft03/32_ceiling_strip_light" unique_id=659907792]
+transform = Transform3D(-1, -8.7422784e-08, 0, 8.7422784e-08, -1, 0, 0, 0, 1, -0.71, -0.004, 0)
+
+[node name="32_ceiling_strip_light__housing_screw_001" type="MeshInstance3D" parent="CeilingStripLeft03/32_ceiling_strip_light" unique_id=1474833607]
+transform = Transform3D(-1, -8.7422784e-08, 0, 8.7422784e-08, -1, 0, 0, 0, 1, 0.71, -0.004, 0)
+
+[node name="32_ceiling_strip_light__light_diffuser" type="MeshInstance3D" parent="CeilingStripLeft03/32_ceiling_strip_light" unique_id=866166040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.013, 0)
+
+[node name="32_ceiling_strip_light__light_housing" type="MeshInstance3D" parent="CeilingStripLeft03/32_ceiling_strip_light" unique_id=524292547]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.065, 0)
+
+[node name="32_ceiling_strip_light__recessed_channel" type="MeshInstance3D" parent="CeilingStripLeft03/32_ceiling_strip_light" unique_id=1428120445]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.004, 0)
+
+[node name="Batch37" type="MeshInstance3D" parent="CeilingStripLeft03" unique_id=1698911438]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, 1, -5.95, -8.2)
+mesh = ExtResource("38_bbnpc")
+
+[node name="Batch38" type="MeshInstance3D" parent="CeilingStripLeft03" unique_id=300236399]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, 1, -5.95, -8.2)
+mesh = ExtResource("39_0jkol")
+
+[node name="Batch39" type="MeshInstance3D" parent="CeilingStripLeft03" unique_id=1637244812]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, 1, -5.95, -8.2)
+mesh = ExtResource("40_j7011")
+
+[node name="Batch40" type="MeshInstance3D" parent="CeilingStripLeft03" unique_id=1725686545]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, 1, -5.95, -8.2)
+mesh = ExtResource("41_3a6kr")
+
+[node name="CeilingStripRight03" type="Node3D" parent="." unique_id=1755024216]
+transform = Transform3D(4, 0, 0, 0, 1, 0, 0, 0, 1, 4, 5.95, 8.2)
+
+[node name="32_ceiling_strip_light" type="Node3D" parent="CeilingStripRight03" unique_id=1616485955]
+metadata/extras = {
+"asset_id": "32_ceiling_strip_light",
+"reference": "references/",
+"title_ru": "Линейный потолочный светильник",
+"units": "metres"
+}
+
+[node name="32_ceiling_strip_light__end_cap" type="MeshInstance3D" parent="CeilingStripRight03/32_ceiling_strip_light" unique_id=273794994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.71, 0.02, 0)
+
+[node name="32_ceiling_strip_light__end_cap_001" type="MeshInstance3D" parent="CeilingStripRight03/32_ceiling_strip_light" unique_id=813644791]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.71, 0.02, 0)
+
+[node name="32_ceiling_strip_light__housing_screw" type="MeshInstance3D" parent="CeilingStripRight03/32_ceiling_strip_light" unique_id=405709636]
+transform = Transform3D(-1, -8.7422784e-08, 0, 8.7422784e-08, -1, 0, 0, 0, 1, -0.71, -0.004, 0)
+
+[node name="32_ceiling_strip_light__housing_screw_001" type="MeshInstance3D" parent="CeilingStripRight03/32_ceiling_strip_light" unique_id=230358812]
+transform = Transform3D(-1, -8.7422784e-08, 0, 8.7422784e-08, -1, 0, 0, 0, 1, 0.71, -0.004, 0)
+
+[node name="32_ceiling_strip_light__light_diffuser" type="MeshInstance3D" parent="CeilingStripRight03/32_ceiling_strip_light" unique_id=842275079]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.013, 0)
+
+[node name="32_ceiling_strip_light__light_housing" type="MeshInstance3D" parent="CeilingStripRight03/32_ceiling_strip_light" unique_id=486997030]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.065, 0)
+
+[node name="32_ceiling_strip_light__recessed_channel" type="MeshInstance3D" parent="CeilingStripRight03/32_ceiling_strip_light" unique_id=1175014767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.004, 0)
+
+[node name="Batch41" type="MeshInstance3D" parent="CeilingStripRight03" unique_id=381154294]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, -1, -5.95, -8.2)
+mesh = ExtResource("42_5wytg")
+
+[node name="Batch42" type="MeshInstance3D" parent="CeilingStripRight03" unique_id=653349611]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, -1, -5.95, -8.2)
+mesh = ExtResource("43_1avv1")
+
+[node name="Batch43" type="MeshInstance3D" parent="CeilingStripRight03" unique_id=654013718]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, -1, -5.95, -8.2)
+mesh = ExtResource("44_23oh5")
+
+[node name="Batch44" type="MeshInstance3D" parent="CeilingStripRight03" unique_id=1233879850]
+transform = Transform3D(0.25, 0, 0, 0, 1, 0, 0, 0, 1, -1, -5.95, -8.2)
+mesh = ExtResource("45_doxtx")

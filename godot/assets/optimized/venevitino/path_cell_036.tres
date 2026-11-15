@@ -1,0 +1,7 @@
+[gd_resource type="MultiMesh" load_steps=2 format=3]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/venevitino/path_mesh_0.res" id="mesh"]
+[resource]
+transform_format = 1
+instance_count = 3
+mesh = ExtResource("mesh")
+buffer = PackedFloat32Array(-6.515982e-06, 0, 0.94828, -3.793106, 0, 1, 0, 0, -1.8, 0, -3.432764e-06, -7.6293945e-06, -6.515982e-06, 0, 0.94828, 3.8146973e-06, 0, 1, 0, 0, -1.8, 0, -3.432764e-06, -7.6293945e-06, -6.515982e-06, 0, 0.94828, 3.7931023, 0, 1, 0, 0, -1.8, 0, -3.432764e-06, -7.6293945e-06)

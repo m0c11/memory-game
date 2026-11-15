@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cm8077e2agg37"
-path="res://.godot/imported/duffel_bag_canvas_red_orm.png-f3c9c1bad4d2f9c26418abd8e8291447.ctex"
+path.s3tc="res://.godot/imported/duffel_bag_canvas_red_orm.png-f3c9c1bad4d2f9c26418abd8e8291447.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "f5f1f3640b9063109d20fe1a42b5a8d9"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/venevitino/models/duffel_bag_canvas_red_orm.png"
-dest_files=["res://.godot/imported/duffel_bag_canvas_red_orm.png-f3c9c1bad4d2f9c26418abd8e8291447.ctex"]
+dest_files=["res://.godot/imported/duffel_bag_canvas_red_orm.png-f3c9c1bad4d2f9c26418abd8e8291447.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
@@ -40,4 +41,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=1
+detect_3d/compress_to=0

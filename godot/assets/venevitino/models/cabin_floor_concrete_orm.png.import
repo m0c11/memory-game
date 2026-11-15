@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bimnvlgew6nxq"
-path="res://.godot/imported/cabin_floor_concrete_orm.png-c0d3ccda29c661a4ac3a498043f51e09.ctex"
+path.s3tc="res://.godot/imported/cabin_floor_concrete_orm.png-c0d3ccda29c661a4ac3a498043f51e09.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "40f05a300e12ff757cd60037383178da"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/venevitino/models/cabin_floor_concrete_orm.png"
-dest_files=["res://.godot/imported/cabin_floor_concrete_orm.png-c0d3ccda29c661a4ac3a498043f51e09.ctex"]
+dest_files=["res://.godot/imported/cabin_floor_concrete_orm.png-c0d3ccda29c661a4ac3a498043f51e09.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
@@ -40,4 +41,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=1
+detect_3d/compress_to=0

@@ -1,0 +1,32 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/14_red_sports_bag.glb" id="11_bag"]
+[ext_resource type="PackedScene" path="res://assets/models/15_kneepads_pair.glb" id="12_pads"]
+[ext_resource type="PackedScene" path="res://assets/models/16_water_bottle.glb" id="13_water"]
+[ext_resource type="PackedScene" path="res://assets/models/17_performance_programme.glb" id="20_programme"]
+[sub_resource type="BoxShape3D" id="Shape_bag"]
+size = Vector3(0.74, 0.43, 0.4)
+
+[node name="Memories" type="Node3D"]
+
+[node name="SportsBag" type="StaticBody3D" parent="."]
+position = Vector3(-6.9, 0, -0.8)
+rotation = Vector3(0, 0.3, 0)
+
+[node name="Model" parent="SportsBag" instance=ExtResource("11_bag")]
+
+[node name="Collision" type="CollisionShape3D" parent="SportsBag"]
+position = Vector3(0, 0.215, 0)
+shape = SubResource("Shape_bag")
+
+[node name="Kneepads" parent="." instance=ExtResource("12_pads")]
+position = Vector3(-6.1, 0, -0.7)
+rotation = Vector3(0, -0.4, 0)
+
+[node name="WaterBottle" parent="." instance=ExtResource("13_water")]
+position = Vector3(-6.45, 0, -0.9)
+
+[node name="ProgrammeOnStage" parent="." instance=ExtResource("20_programme")]
+position = Vector3(-4.25, 0.734, -3.1)
+rotation = Vector3(0, 0.4, 0)
+
