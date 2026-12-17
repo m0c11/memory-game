@@ -19,13 +19,12 @@
 
 ## Повторное создание ассетов
 
-Из корня репозитория:
+Из папки с project.godot, с установленными Blender и Pillow
 
 ```sh
-blender -b -t 4 --python godot/art/polet_cast/build_cast.py
-python godot/art/polet_cast/pack_cast.py
-blender -b -t 4 --python godot/art/polet_cast/render_portraits.py
-python godot/art/polet_cast/author_audio.py
+blender -b -t 4 --python art/polet_cast/build_cast.py
+python art/polet_cast/pack_cast.py
+blender -b -t 4 --python art/polet_cast/render_portraits.py
 ```
 
 Сборка перезаписывает эти созданные ассеты; для ручных правок открывать .blend, а затем рендерить нужные кадры. Оригинальная модель героини для других уровней остаётся отдельно. Уровень использует отдельные сцены персонажей и сохранённые SpriteFrames, а скрипты только выбирают направление и анимацию по движению.

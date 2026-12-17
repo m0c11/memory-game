@@ -1,7 +1,14 @@
-[gd_scene load_steps=6 format=3]
+[gd_scene load_steps=7 format=3]
 
 [ext_resource type="Script" path="res://scripts/organizer.gd" id="1"]
-[ext_resource type="PackedScene" path="res://assets/venevitino/models/organizer_static.glb" id="2"]
+[ext_resource type="PackedScene" path="res://assets/optimized/patrol.glb" id="2"]
+
+[sub_resource type="StandardMaterial3D" id="Uniform"]
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+albedo_color = Color(0.63, 0.63, 0.63, 1)
+roughness = 0.94
+metallic_specular = 0.12
 
 [sub_resource type="CapsuleShape3D" id="Body"]
 radius = 0.28
@@ -40,6 +47,9 @@ shape = SubResource("Body")
 [node name="Model" parent="." instance=ExtResource("2")]
 rotation = Vector3(0, 3.14159265, 0)
 
+[node name="Patrol" parent="Model" index="0"]
+material_override = SubResource("Uniform")
+
 [node name="Eyes" type="Marker3D" parent="."]
 position = Vector3(0, 1.55, -0.06)
 
@@ -66,3 +76,5 @@ path_height_offset = 0.2
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 libraries = {&"": SubResource("Animations")}
+
+[editable path="Model"]

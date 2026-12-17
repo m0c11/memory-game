@@ -87,36 +87,10 @@ for row in range(3):
   x=-50+col*170+(row%2)*45;y=450+row*95
   a +=[rect(x,y,150,150,'#402f3c',30),rect(x+8,y+8,134,85,'#64434c',24),line(x+28,y+25,x+120,y+25,'#85585b',2)]
 svg('cinema',a)
-# Busts. Expressions and two persistent outfit variants, not a claim of photoreal likeness.
-for person in ['dasha','gleb','mother']:
- for mood in ['soft','smile','worried']:
-  for outfit in (['cream','blue'] if person=='dasha' else ['default']):
-   hair='url(#hair)' if person=='dasha' else ('#292b36' if person=='gleb' else '#766252')
-   clothes='url(#coat)' if outfit=='blue' or person=='gleb' else ('url(#knit)' if person=='dasha' else '#7d8b85')
-   p=[ellipse(200,625,170,20,'#172330')]
-   if person!='gleb':p +=[path('M85 220 Q60 45 200 38 Q345 30 325 245 L352 460 Q280 515 64 450Z',hair)]
-   p +=[path('M50 640 L62 400 Q68 351 145 334 L255 334 Q333 350 340 400 L355 640Z',clothes,'#373b45',3),path('M168 275 L231 275 L237 353 Q202 395 161 353Z','url(#skin)','#b68173',2)]
-   if person=='dasha':
-    p +=[path('M148 324 Q199 352 248 324 L247 369 Q195 398 149 369Z','url(#knit)','#c6b6a2',2)]
-    for x in range(160,241,12):p +=[line(x,338,x,370,'#aa9d91',1)]
-   elif person=='gleb':p +=[path('M145 331 L197 375 L256 330 L245 411 L203 391 L158 414Z','#a3acb2'),path('M145 345 L125 438 L190 490 L195 382Z','#35485e'),path('M256 345 L280 435 L210 492 L205 381Z','#35485e')]
-   else:p +=[path('M150 330 L200 390 L250 330 L265 375 L205 450 L137 375Z','#abb2a3'),line(202,400,202,630,'#556762',3)]
-   p +=[ellipse(117,211,16,26,'#d9a18b'),ellipse(284,211,16,26,'#d9a18b'),path('M116 142 Q128 76 201 76 Q276 80 286 150 L277 246 Q265 288 201 310 Q142 292 122 249Z','url(#skin)','#885c53',2)]
-   p +=[path('M107 191 Q82 72 175 53 Q258 24 296 104 Q320 150 288 199 L270 145 Q231 140 204 104 Q171 153 107 191Z',hair,'#41333a',2)]
-   if person=='dasha':
-    p +=[path('M111 153 Q132 50 236 69','none','#ead7b5',10),path('M112 181 Q101 350 77 426 Q121 401 134 300','none','#946c4e',5),path('M281 187 Q311 350 325 434','none','#a07854',4)]
-   if person=='mother':p +=[path('M115 135 Q110 220 95 276 L120 287 M281 146 Q300 225 303 271','none','#a08a72',7)]
-   eyebrows='M148 183 L173 177 M227 177 L252 183' if mood!='worried' else 'M148 187 L175 172 M226 172 L252 188'
-   p +=[path(eyebrows,'none','#6b4d43',4)]
-   for x in [160,240]:
-    p +=[ellipse(x,202,13,8,'#fff1df'),ellipse(x+1,202,5.5,8,'#57615a'),ellipse(x+1,202,3,6,'#282f35'),ellipse(x+3,200,2,2,'#fff3dd'),path(f'M{x-13} 200 Q{x} 190 {x+13} 200','none','#4e3e3c',2)]
-   p +=[path('M200 207 L193 231 Q199 235 205 231','none','#b78373',2),ellipse(149,232,17,7,'#dd9c8b'),ellipse(253,232,17,7,'#dd9c8b')]
-   mouth={'soft':'M183 261 Q200 269 217 260','smile':'M178 255 Q199 283 222 255 Q200 264 178 255Z','worried':'M185 265 Q200 259 215 265'}[mood]
-   p +=[path(mouth,'#faf0d9' if mood=='smile' else 'none','#9b6061',2.5)]
-   if person=='gleb':p +=[rect(130,184,58,39,'none',10,'stroke="#293540" stroke-width="5"'),rect(212,184,58,39,'none',10,'stroke="#293540" stroke-width="5"'),path('M188 195 Q199 188 212 195','none','#293540',5)]
-   if person=='mother':p +=[ellipse(115,249,5,8,'#d2b27e'),ellipse(286,249,5,8,'#d2b27e')]
-   p +=[path('M86 428 L101 625 M310 427 L298 625','none','#74757a',2)]
-   svg(f'{person}_{outfit}_{mood}',p,400,650)
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import portraits
+portraits.novel()
 p=[ellipse(190,265,150,28,'#26313d'),path('M90 260 Q55 139 155 126 Q246 110 275 262Z','#737e83','#424e58',4),path('M95 127 L90 46 L147 77 Q190 58 230 78 L286 39 L273 157 Q245 204 185 203 Q118 196 95 127Z','#8d9698','#485560',4),path('M105 97 L104 66 L135 87Z','#c49c97'),path('M249 84 L273 60 L266 109Z','#c49c97'),path('M120 124 L163 131 M214 130 L253 119','none','#323e49',6),ellipse(143,135,10,4,'#aeb473'),ellipse(233,133,10,4,'#aeb473'),path('M176 153 L198 153 L188 163Z','#b58f8a'),path('M188 163 L188 171 M188 171 L175 179 M188 171 L202 178','none','#46535c',3),path('M262 250 Q343 252 317 183','none','#737e83',28)]
 for y in [152,162,173]:p +=[line(130,y,55,y-10,'#c5ccca',2),line(245,y,320,y-10,'#c5ccca',2)]
 svg('irzhik',p,380,300)

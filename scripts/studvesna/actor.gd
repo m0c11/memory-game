@@ -4,6 +4,8 @@ extends Node3D
 @export var face_camera := true
 @export var costume := false
 @export var scarf := false
+@export var rehearsal_head: Texture2D
+@onready var stage_head: Texture2D = $Facing/Rig/Head.texture
 @export var phase := 0.0
 var performance := false
 var celebrating := false
@@ -11,9 +13,15 @@ var last_animation := ""
 func _ready() -> void: set_costume(costume)
 func set_costume(value: bool) -> void:
  costume = value
+ if rehearsal_head:
+  $Facing/Rig/Head.texture = stage_head if costume else rehearsal_head
  $Facing/Rig/Scarf.visible = scarf and costume
- for part in [$Facing/Rig/Torso,$Facing/Rig/LeftArm/Sprite,$Facing/Rig/RightArm/Sprite]:
-  part.modulate = Color(0.24,0.25,0.31) if costume else Color.WHITE
+ $Facing/Rig/Torso.texture = preload("res://assets/studvesna/characters/torso_stage.svg") if costume else preload("res://assets/studvesna/characters/torso.svg")
+ var sleeve = preload("res://assets/studvesna/characters/arm_stage.svg") if costume else preload("res://assets/studvesna/characters/arm.svg")
+ $Facing/Rig/LeftArm/Sprite.texture = sleeve
+ $Facing/Rig/RightArm/Sprite.texture = sleeve
+ $Facing/Rig/RightArm/Sprite.flip_h = true
+ $Facing/Rig/LeftLeg/Sprite.flip_h = true
 func _process(_delta: float) -> void:
  if not is_visible_in_tree(): return
  var camera := get_viewport().get_camera_3d()

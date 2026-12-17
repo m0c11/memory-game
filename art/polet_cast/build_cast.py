@@ -1,5 +1,5 @@
 """Offline Blender model / animation authoring and transparent sprite rendering.
-Run blender -b -t 4 --python godot/art/polet_cast/build_cast.py
+Run blender -b -t 4 --python art/polet_cast/build_cast.py
 No runtime asset generation. Source heroine is kept unchanged.
 """
 import bpy, math, os
@@ -16,7 +16,10 @@ for c in list(bpy.data.collections):
   for obj in list(c.objects):bpy.data.objects.remove(obj,do_unlink=True)
   bpy.data.collections.remove(c)
 palette={'skin':(.73,.46,.30,1),'hair':(.105,.042,.020,1),'jacket':(.10,.30,.29,1),'pants':(.075,.12,.18,1),'cream':(.83,.78,.62,1),'shoe':(.16,.11,.07,1),'headband':(.93,.87,.65,1),'eye_white':(.9,.88,.8,1),'iris':(.13,.065,.025,1),'black':(.01,.008,.006,1)}
-roles=[('heroine',(.10,.30,.29,1),'long'),('child',(.76,.47,.07,1),'short'),('director',(.30,.19,.40,1),'bun'),('counselor',(.58,.21,.13,1),'tail'),('counselor_male',(.16,.29,.47,1),'short')]
+palette.update({'skin':(.94,.54,.35,1),'hair':(.115,.038,.018,1),'Soft rose lips':(.55,.14,.12,1),
+                'mouth':(.18,.034,.032,1),'Ear warm interior':(.65,.24,.14,1),
+                'Tonal stitching':(.56,.36,.15,1),'Soft brown lashes':(.045,.018,.012,1)})
+roles=[('heroine',(.035,.36,.335,1),'long'),('child',(.95,.49,.028,1),'short'),('director',(.30,.19,.40,1),'bun'),('counselor',(.73,.18,.085,1),'tail'),('counselor_male',(.16,.29,.47,1),'short')]
 casts=[]
 for role,coat,hair in roles:
  coll=bpy.data.collections.new(role);scene.collection.children.link(coll);mapping={}
@@ -49,27 +52,55 @@ for role,coat,hair in roles:
  root.name=role+'_root'; rig.name=role+'_rig'
  # Readable head/body ratio in the 64px silhouette, without changing the photo's features.
  for b in rig.pose.bones:b.rotation_mode='XYZ';b.rotation_euler=(0,0,0);b.location=(0,0,0)
+ def blob(name,loc,scale,color,bone='Head',angle=0):
+  bpy.ops.mesh.primitive_uv_sphere_add(segments=20,ring_count=12,location=loc,rotation=(0,angle,0))
+  ob=bpy.context.object;ob.name=role+'_'+name
+  for c in list(ob.users_collection):c.objects.unlink(ob)
+  coll.objects.link(ob);ob.scale=scale;ob.parent=root
+  mat=bpy.data.materials.new(ob.name);mat.diffuse_color=(*color,1);ob.data.materials.append(mat)
+  for poly in ob.data.polygons:poly.use_smooth=True
+  # Vertex group follows the same Head bone as the face.
+  bpy.context.view_layer.objects.active=ob;ob.select_set(True);bpy.ops.object.transform_apply(location=True,rotation=True,scale=True)
+  if name=='hair_cap':
+   for v in ob.data.vertices:
+    if v.co.y < .01 and v.co.z < 1.535:v.co.z=1.535
+  group=ob.vertex_groups.new(name=bone);group.add(list(range(len(ob.data.vertices))),1,'REPLACE')
+  mod=ob.modifiers.new('Head binding','ARMATURE');mod.object=rig
+ # Separate locks follow the head through all four viewing directions.
  if hair!='long':
-  def blob(name,loc,scale,color):
-   bpy.ops.mesh.primitive_uv_sphere_add(segments=20,ring_count=12,location=loc)
-   ob=bpy.context.object;ob.name=role+'_'+name
-   for c in list(ob.users_collection):c.objects.unlink(ob)
-   coll.objects.link(ob);ob.scale=scale;ob.parent=root
-   mat=bpy.data.materials.new(ob.name);mat.diffuse_color=(*color,1);ob.data.materials.append(mat)
-   for poly in ob.data.polygons:poly.use_smooth=True
-   # Vertex group follows the same Head bone as the face.
-   bpy.context.view_layer.objects.active=ob;ob.select_set(True);bpy.ops.object.transform_apply(location=True,rotation=False,scale=True)
-   if name=='hair_cap':
-    for v in ob.data.vertices:
-     if v.co.y < .01 and v.co.z < 1.535:v.co.z=1.535
-   group=ob.vertex_groups.new(name='Head');group.add(list(range(len(ob.data.vertices))),1,'REPLACE')
-   mod=ob.modifiers.new('Head binding','ARMATURE');mod.object=rig
-  col=(.12,.06,.025) if hair=='short' else ((.21,.08,.03) if hair=='tail' else (.25,.23,.20))
-  blob('hair_cap',(0,.018,1.53),(.145,.125,.143),col)
-  if hair=='bun':blob('hair_bun',(0,.13,1.53),(.08,.08,.09),col)
-  if hair=='tail':blob('ponytail',(0,.11,1.39),(.085,.07,.21),col)
- if role=='child':root.scale*=.78
- if role=='counselor_male':root.scale.x*=1.12
+  col={'director':(.28,.24,.215),'counselor':(.31,.075,.026),'child':(.19,.072,.02),
+       'counselor_male':(.057,.025,.018)}[role]
+  blob('hair_cap',(0,.028,1.535),(.135,.116,.135),col)
+  for side in (-1,1):
+   blob('temple',(.104*side,-.028,1.544),(.022,.048,.057),col,angle=-.18*side)
+  for i in range(4):
+   x=-.067+.028*i
+   blob('sweep',(x,-.071,1.575+i*.012),(.073,.035,.028),
+        tuple(c*(1+i*.11) for c in col),angle=-.55 if role!='child' else .5)
+  blob('part',(.079,-.055,1.574),(.056,.035,.035),col,angle=.91)
+  if hair=='bun':
+   blob('hair_bun',(0,.125,1.603),(.086,.08,.08),col)
+   for side in (-1,1):
+    blob('pearl',(.118*side,-.017,1.434),(.011,.011,.014),(.92,.76,.53))
+  if hair=='tail':
+   blob('ribbon',(0,.14,1.57),(.063,.05,.058),(.96,.54,.12))
+   blob('ponytail',(0,.166,1.435),(.079,.067,.153),col)
+   blob('curl',(.034,.185,1.316),(.05,.037,.094),col,angle=-.42)
+ # Fastenings and a small sun pin on the lapel.
+ gold=(.99,.64,.19)
+ blob('pin',(-.119,-.096,1.234),(.022,.009,.022),gold,'Chest')
+ blob('pin_core',(-.119,-.105,1.234),(.012,.006,.012),(.99,.88,.59),'Chest')
+ if role in ('counselor','counselor_male','child'):
+  cloth=(.74,.043,.027) if role!='counselor' else (.026,.37,.31)
+  blob('neckerchief',(0,-.013,1.33),(.095,.076,.044),cloth,'Chest')
+  blob('knot',(0,-.083,1.307),(.031,.024,.031),cloth,'Chest')
+  for side in (-1,1):
+   blob('tie',(.024*side,-.096,1.255),(.022,.013,.072),cloth,'Chest',.3*side)
+ if role=='child':
+  root.scale*=.78
+  root.scale.x*=1.08
+  rig.pose.bones['Head']['size']=1.32
+ if role=='counselor_male':root.scale.x*=1.15
  coll.hide_render=True;casts.append((role,coll,root,rig))
 # Remove original meshes only after sharing/copying the model data.
 for o in originals:bpy.data.objects.remove(o,do_unlink=True)
@@ -79,9 +110,9 @@ camera.data.type='ORTHO';camera.data.ortho_scale=2.15
 camera.rotation_euler=(Vector((0,0,.83))-camera.location).to_track_quat('-Z','Y').to_euler()
 scene.render.engine='BLENDER_WORKBENCH'
 scene.display.shading.light='STUDIO';scene.display.shading.studio_light='paint.sl'
-scene.display.render_aa='OFF'
+scene.display.render_aa='8'
 scene.display.shading.color_type='MATERIAL';scene.display.shading.show_shadows=True
-scene.display.shading.show_cavity=True;scene.display.shading.cavity_type='BOTH';scene.display.shading.curvature_ridge_factor=1.25;scene.display.shading.curvature_valley_factor=1.0
+scene.display.shading.show_cavity=True;scene.display.shading.cavity_type='BOTH';scene.display.shading.curvature_ridge_factor=0.55;scene.display.shading.curvature_valley_factor=0.65
 scene.display.shading.show_object_outline=False
 scene.render.resolution_x=64;scene.render.resolution_y=64;scene.render.resolution_percentage=100
 scene.render.film_transparent=True;scene.render.image_settings.file_format='PNG';scene.render.image_settings.color_mode='RGBA'
@@ -89,7 +120,7 @@ scene.view_settings.view_transform='Standard';scene.render.fps=8
 # Five authored actions, compatible with all cast rigs.
 def pose(rig,phase,kind):
  for b in rig.pose.bones:b.rotation_euler=(0,0,0);b.location=(0,0,0)
- rig.pose.bones['Head'].scale=(1.15,1.15,1.15)
+ rig.pose.bones['Head'].scale=(rig.pose.bones['Head'].get('size',1.14),)*3
  wave=math.sin(phase)
  rig.pose.bones['Chest'].rotation_euler.x=.018*wave
  rig.pose.bones['Head'].rotation_euler.z=.025*wave
@@ -122,7 +153,10 @@ for role,coll,root,rig in casts:
  rig.animation_data_clear();pose(rig,0,'idle')
 scene.frame_start=1;scene.frame_end=8
 casts[0][1].hide_render=False
+bpy.context.preferences.filepaths.save_version=0
 bpy.ops.wm.save_as_mainfile(filepath=str(ROOT/'art/polet_cast/polet_cast.blend'),compress=True)
+# Preserve pixel edges on the 64px map. Portraits use the saved scene's antialiasing.
+scene.display.render_aa='OFF'
 # Each file is a real camera render, packed into an atlas by pack_cast.py afterwards.
 for role,coll,root,rig in casts:
  for other in casts:other[1].hide_render=True

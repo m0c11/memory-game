@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" path="res://assets/studvesna/characters/scarf.svg" id="scarf"]
 [ext_resource type="Texture2D" path="res://assets/studvesna/characters/bow.svg" id="bow"]
 [ext_resource type="Texture2D" path="res://assets/studvesna/characters/dasha_head.svg" id="dasha_head"]
+[ext_resource type="Texture2D" path="res://assets/studvesna/characters/dasha_rehearsal.svg" id="rehearsal"]
 
 [sub_resource type="Animation" id="idle"]
 resource_name = "idle"
@@ -153,6 +154,7 @@ _data = {"idle": SubResource("idle"), "walk": SubResource("walk"), "dance": SubR
 [node name="Dasha" type="Node3D"]
 script = ExtResource("script")
 scarf = true
+rehearsal_head = ExtResource("rehearsal")
 
 [node name="Facing" type="Node3D" parent="."]
 
