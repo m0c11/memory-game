@@ -1,0 +1,178 @@
+{
+  "engine": "Godot 4.7.2 stable Mono",
+  "suites": 19,
+  "checks": 1453,
+  "results": [
+    {
+      "name": "backstage_smoke",
+      "exit": 0,
+      "pass_lines": 27,
+      "errors": [],
+      "summaries": [
+        "BACKSTAGE RESULT: 27 checks, 0 failures: []"
+      ]
+    },
+    {
+      "name": "bottle_hunt_smoke",
+      "exit": 0,
+      "pass_lines": 76,
+      "errors": [],
+      "summaries": [
+        "BOTTLE HUNT RESULT 76 checks; failures=[]"
+      ]
+    },
+    {
+      "name": "december_smoke",
+      "exit": 0,
+      "pass_lines": 165,
+      "errors": [],
+      "summaries": [
+        "DECEMBER: 165 checks, 0 failures"
+      ]
+    },
+    {
+      "name": "fps_overlay_smoke",
+      "exit": 0,
+      "pass_lines": 10,
+      "errors": [],
+      "summaries": [
+        "FPS OVERLAY: 10 checks, 0 failures"
+      ]
+    },
+    {
+      "name": "gift_review_smoke",
+      "exit": 0,
+      "pass_lines": 50,
+      "errors": [],
+      "summaries": [
+        "GIFT REVIEW: 50 checks, 0 failures"
+      ]
+    },
+    {
+      "name": "interior_visibility_smoke",
+      "exit": 0,
+      "pass_lines": 14,
+      "errors": [],
+      "summaries": [
+        "INTERIOR VISIBILITY: 14 checks, 0 failures"
+      ]
+    },
+    {
+      "name": "journey_smoke",
+      "exit": 0,
+      "pass_lines": 74,
+      "errors": [],
+      "summaries": [
+        "JOURNEY MAP: 74 checks, 0 failures"
+      ]
+    },
+    {
+      "name": "mesh_lod_smoke",
+      "exit": 0,
+      "pass_lines": 18,
+      "errors": [],
+      "summaries": [
+        "MESH LODS: 18 resources, 0 failures"
+      ]
+    },
+    {
+      "name": "organizer_smoke",
+      "exit": 0,
+      "pass_lines": 36,
+      "errors": [],
+      "summaries": [
+        "ORGANIZER RESULT 36 checks; failures=[]"
+      ]
+    },
+    {
+      "name": "polet_finish_smoke",
+      "exit": 0,
+      "pass_lines": 0,
+      "errors": [],
+      "summaries": [
+        "Polet finish: 127 checks, 0 failures"
+      ]
+    },
+    {
+      "name": "polet_smoke",
+      "exit": 0,
+      "pass_lines": 0,
+      "errors": [],
+      "summaries": [
+        "POLET SMOKE: 131 checks, 0 failures: []"
+      ]
+    },
+    {
+      "name": "polet_story_smoke",
+      "exit": 0,
+      "pass_lines": 0,
+      "errors": [],
+      "summaries": [
+        "Polet story: 128 checks, 0 failures"
+      ]
+    },
+    {
+      "name": "render_settings_smoke",
+      "exit": 0,
+      "pass_lines": 7,
+      "errors": [],
+      "summaries": [
+        "RENDER SETTINGS: 7 checks, 0 failures"
+      ]
+    },
+    {
+      "name": "revision_smoke",
+      "exit": 0,
+      "pass_lines": 0,
+      "errors": [],
+      "summaries": [
+        "REVISION: 350 checks, 0 failures"
+      ]
+    },
+    {
+      "name": "static_batches_smoke",
+      "exit": 0,
+      "pass_lines": 28,
+      "errors": [],
+      "summaries": [
+        "STATIC BATCHES: 28 checks, 0 failures"
+      ]
+    },
+    {
+      "name": "studvesna_smoke",
+      "exit": 0,
+      "pass_lines": 63,
+      "errors": [],
+      "summaries": [
+        "STUDVESNA: 63 checks, 0 failures"
+      ]
+    },
+    {
+      "name": "thread_map_smoke",
+      "exit": 0,
+      "pass_lines": 28,
+      "errors": [],
+      "summaries": [
+        "THREAD MAP: 28 checks, 0 failures"
+      ]
+    },
+    {
+      "name": "venevitino_batch_smoke",
+      "exit": 0,
+      "pass_lines": 23,
+      "errors": [],
+      "summaries": [
+        "VENEVITINO BATCH RESULT 23 checks; failures=[]"
+      ]
+    },
+    {
+      "name": "venevitino_smoke",
+      "exit": 0,
+      "pass_lines": 98,
+      "errors": [],
+      "summaries": [
+        "VENEVITINO RESULT 98 checks; failures=[]"
+      ]
+    }
+  ]
+}

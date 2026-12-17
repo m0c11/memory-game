@@ -1,0 +1,272 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/stage_props_0.res" id="1_88k7b"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/stage_props_1.res" id="2_uijhe"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/stage_props_2.res" id="3_cl4ew"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/stage_props_3.res" id="4_ptwdl"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/stage_props_4.res" id="5_pevd0"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/stage_props_5.res" id="6_ld3ew"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/stage_props_6.res" id="7_6g1b0"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/stage_props_7.res" id="8_wclu8"]
+
+[sub_resource type="BoxShape3D" id="Shape_folded_chairs"]
+size = Vector3(1.7, 0.95, 0.48)
+
+[sub_resource type="CylinderShape3D" id="Shape_music_stand"]
+height = 1.35
+radius = 0.25
+
+[node name="BackstageProps" type="Node3D" unique_id=516496664]
+
+[node name="FoldedChairs" type="StaticBody3D" parent="." unique_id=1782004989]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.2, 0.734, -5.65)
+
+[node name="Chair01" type="Node3D" parent="FoldedChairs" unique_id=906790688]
+transform = Transform3D(0.97589743, 0, -0.21822962, 0, 1, 0, 0.21822962, 0, 0.97589743, -0.55, 0, 0)
+
+[node name="03_folding_chair_folded" type="Node3D" parent="FoldedChairs/Chair01" unique_id=858181277]
+metadata/extras = {
+"asset_id": "03_folding_chair_folded",
+"reference": "references/",
+"title_ru": "Складной стул — сложен",
+"units": "metres"
+}
+
+[node name="03_folding_chair_folded__back_pad" type="MeshInstance3D" parent="FoldedChairs/Chair01/03_folding_chair_folded" unique_id=1556508087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.773, 0.015)
+
+[node name="03_folding_chair_folded__back_top" type="MeshInstance3D" parent="FoldedChairs/Chair01/03_folding_chair_folded" unique_id=1339756957]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, 0, 0.898, 0)
+
+[node name="03_folding_chair_folded__crossbar" type="MeshInstance3D" parent="FoldedChairs/Chair01/03_folding_chair_folded" unique_id=1363187028]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, 0, 0.2, -0.066)
+
+[node name="03_folding_chair_folded__folded_leg" type="MeshInstance3D" parent="FoldedChairs/Chair01/03_folding_chair_folded" unique_id=314827806]
+transform = Transform3D(1, 0, 0, 0, 0.99869716, -0.0510292, 0, 0.0510292, 0.99869716, -0.205, 0.36749998, -0.052500002)
+
+[node name="03_folding_chair_folded__folded_leg_001" type="MeshInstance3D" parent="FoldedChairs/Chair01/03_folding_chair_folded" unique_id=47019345]
+transform = Transform3D(1, 0, 0, 0, 0.99869716, -0.0510292, 0, 0.0510292, 0.99869716, 0.205, 0.36749998, -0.052500002)
+
+[node name="03_folding_chair_folded__folded_seat_pad" type="MeshInstance3D" parent="FoldedChairs/Chair01/03_folding_chair_folded" unique_id=318315497]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0.06)
+
+[node name="03_folding_chair_folded__folded_seat_rim" type="MeshInstance3D" parent="FoldedChairs/Chair01/03_folding_chair_folded" unique_id=658286544]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0.031)
+
+[node name="03_folding_chair_folded__foot" type="MeshInstance3D" parent="FoldedChairs/Chair01/03_folding_chair_folded" unique_id=1171618294]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.205, 0.02, -0.025)
+
+[node name="03_folding_chair_folded__foot_001" type="MeshInstance3D" parent="FoldedChairs/Chair01/03_folding_chair_folded" unique_id=233815410]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.205, 0.02, -0.025)
+
+[node name="03_folding_chair_folded__hinge" type="MeshInstance3D" parent="FoldedChairs/Chair01/03_folding_chair_folded" unique_id=1950041298]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, -0.205, 0.61, -0.02)
+
+[node name="03_folding_chair_folded__hinge_001" type="MeshInstance3D" parent="FoldedChairs/Chair01/03_folding_chair_folded" unique_id=223759955]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, 0.205, 0.61, -0.02)
+
+[node name="03_folding_chair_folded__main_tube" type="MeshInstance3D" parent="FoldedChairs/Chair01/03_folding_chair_folded" unique_id=951933874]
+
+[node name="03_folding_chair_folded__main_tube_001" type="MeshInstance3D" parent="FoldedChairs/Chair01/03_folding_chair_folded" unique_id=12319997]
+
+[node name="Chair02" type="Node3D" parent="FoldedChairs" unique_id=856135821]
+
+[node name="03_folding_chair_folded" type="Node3D" parent="FoldedChairs/Chair02" unique_id=795379386]
+metadata/extras = {
+"asset_id": "03_folding_chair_folded",
+"reference": "references/",
+"title_ru": "Складной стул — сложен",
+"units": "metres"
+}
+
+[node name="03_folding_chair_folded__back_pad" type="MeshInstance3D" parent="FoldedChairs/Chair02/03_folding_chair_folded" unique_id=1115409841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.773, 0.015)
+
+[node name="03_folding_chair_folded__back_top" type="MeshInstance3D" parent="FoldedChairs/Chair02/03_folding_chair_folded" unique_id=100777713]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, 0, 0.898, 0)
+
+[node name="03_folding_chair_folded__crossbar" type="MeshInstance3D" parent="FoldedChairs/Chair02/03_folding_chair_folded" unique_id=812129968]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, 0, 0.2, -0.066)
+
+[node name="03_folding_chair_folded__folded_leg" type="MeshInstance3D" parent="FoldedChairs/Chair02/03_folding_chair_folded" unique_id=1010534478]
+transform = Transform3D(1, 0, 0, 0, 0.99869716, -0.0510292, 0, 0.0510292, 0.99869716, -0.205, 0.36749998, -0.052500002)
+
+[node name="03_folding_chair_folded__folded_leg_001" type="MeshInstance3D" parent="FoldedChairs/Chair02/03_folding_chair_folded" unique_id=1779548542]
+transform = Transform3D(1, 0, 0, 0, 0.99869716, -0.0510292, 0, 0.0510292, 0.99869716, 0.205, 0.36749998, -0.052500002)
+
+[node name="03_folding_chair_folded__folded_seat_pad" type="MeshInstance3D" parent="FoldedChairs/Chair02/03_folding_chair_folded" unique_id=1693896291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0.06)
+
+[node name="03_folding_chair_folded__folded_seat_rim" type="MeshInstance3D" parent="FoldedChairs/Chair02/03_folding_chair_folded" unique_id=1511286066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0.031)
+
+[node name="03_folding_chair_folded__foot" type="MeshInstance3D" parent="FoldedChairs/Chair02/03_folding_chair_folded" unique_id=42343156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.205, 0.02, -0.025)
+
+[node name="03_folding_chair_folded__foot_001" type="MeshInstance3D" parent="FoldedChairs/Chair02/03_folding_chair_folded" unique_id=395564074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.205, 0.02, -0.025)
+
+[node name="03_folding_chair_folded__hinge" type="MeshInstance3D" parent="FoldedChairs/Chair02/03_folding_chair_folded" unique_id=359255625]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, -0.205, 0.61, -0.02)
+
+[node name="03_folding_chair_folded__hinge_001" type="MeshInstance3D" parent="FoldedChairs/Chair02/03_folding_chair_folded" unique_id=1668147919]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, 0.205, 0.61, -0.02)
+
+[node name="03_folding_chair_folded__main_tube" type="MeshInstance3D" parent="FoldedChairs/Chair02/03_folding_chair_folded" unique_id=14141368]
+
+[node name="03_folding_chair_folded__main_tube_001" type="MeshInstance3D" parent="FoldedChairs/Chair02/03_folding_chair_folded" unique_id=1331660566]
+
+[node name="Chair03" type="Node3D" parent="FoldedChairs" unique_id=1516234545]
+transform = Transform3D(0.97589743, 0, 0.21822962, 0, 1, 0, -0.21822962, 0, 0.97589743, 0.55, 0, 0)
+
+[node name="03_folding_chair_folded" type="Node3D" parent="FoldedChairs/Chair03" unique_id=2007825349]
+metadata/extras = {
+"asset_id": "03_folding_chair_folded",
+"reference": "references/",
+"title_ru": "Складной стул — сложен",
+"units": "metres"
+}
+
+[node name="03_folding_chair_folded__back_pad" type="MeshInstance3D" parent="FoldedChairs/Chair03/03_folding_chair_folded" unique_id=939928905]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.773, 0.015)
+
+[node name="03_folding_chair_folded__back_top" type="MeshInstance3D" parent="FoldedChairs/Chair03/03_folding_chair_folded" unique_id=441479649]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, 0, 0.898, 0)
+
+[node name="03_folding_chair_folded__crossbar" type="MeshInstance3D" parent="FoldedChairs/Chair03/03_folding_chair_folded" unique_id=1812396238]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, 0, 0.2, -0.066)
+
+[node name="03_folding_chair_folded__folded_leg" type="MeshInstance3D" parent="FoldedChairs/Chair03/03_folding_chair_folded" unique_id=410207409]
+transform = Transform3D(1, 0, 0, 0, 0.99869716, -0.0510292, 0, 0.0510292, 0.99869716, -0.205, 0.36749998, -0.052500002)
+
+[node name="03_folding_chair_folded__folded_leg_001" type="MeshInstance3D" parent="FoldedChairs/Chair03/03_folding_chair_folded" unique_id=1366826305]
+transform = Transform3D(1, 0, 0, 0, 0.99869716, -0.0510292, 0, 0.0510292, 0.99869716, 0.205, 0.36749998, -0.052500002)
+
+[node name="03_folding_chair_folded__folded_seat_pad" type="MeshInstance3D" parent="FoldedChairs/Chair03/03_folding_chair_folded" unique_id=1599745195]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0.06)
+
+[node name="03_folding_chair_folded__folded_seat_rim" type="MeshInstance3D" parent="FoldedChairs/Chair03/03_folding_chair_folded" unique_id=2144134586]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0.031)
+
+[node name="03_folding_chair_folded__foot" type="MeshInstance3D" parent="FoldedChairs/Chair03/03_folding_chair_folded" unique_id=1459161878]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.205, 0.02, -0.025)
+
+[node name="03_folding_chair_folded__foot_001" type="MeshInstance3D" parent="FoldedChairs/Chair03/03_folding_chair_folded" unique_id=679305131]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.205, 0.02, -0.025)
+
+[node name="03_folding_chair_folded__hinge" type="MeshInstance3D" parent="FoldedChairs/Chair03/03_folding_chair_folded" unique_id=1747642230]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, -0.205, 0.61, -0.02)
+
+[node name="03_folding_chair_folded__hinge_001" type="MeshInstance3D" parent="FoldedChairs/Chair03/03_folding_chair_folded" unique_id=1557428394]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, 0.205, 0.61, -0.02)
+
+[node name="03_folding_chair_folded__main_tube" type="MeshInstance3D" parent="FoldedChairs/Chair03/03_folding_chair_folded" unique_id=1927199888]
+
+[node name="03_folding_chair_folded__main_tube_001" type="MeshInstance3D" parent="FoldedChairs/Chair03/03_folding_chair_folded" unique_id=321993028]
+
+[node name="Collision" type="CollisionShape3D" parent="FoldedChairs" unique_id=2137318637]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.475, 0)
+shape = SubResource("Shape_folded_chairs")
+
+[node name="Batch0" type="MeshInstance3D" parent="FoldedChairs" unique_id=2042604181]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2, -0.734, 5.65)
+mesh = ExtResource("1_88k7b")
+
+[node name="Batch1" type="MeshInstance3D" parent="FoldedChairs" unique_id=1591738578]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2, -0.734, 5.65)
+mesh = ExtResource("2_uijhe")
+
+[node name="Batch2" type="MeshInstance3D" parent="FoldedChairs" unique_id=108910411]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2, -0.734, 5.65)
+mesh = ExtResource("3_cl4ew")
+
+[node name="Batch3" type="MeshInstance3D" parent="FoldedChairs" unique_id=1547660102]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2, -0.734, 5.65)
+mesh = ExtResource("4_ptwdl")
+
+[node name="MusicStand" type="StaticBody3D" parent="." unique_id=1517422251]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1, 0.734, -5.55)
+
+[node name="Model" type="Node3D" parent="MusicStand" unique_id=2009799524]
+
+[node name="04_music_stand" type="Node3D" parent="MusicStand/Model" unique_id=1935509825]
+metadata/extras = {
+"asset_id": "04_music_stand",
+"reference": "references/",
+"title_ru": "Пюпитр",
+"units": "metres"
+}
+
+[node name="04_music_stand__height_collar" type="MeshInstance3D" parent="MusicStand/Model/04_music_stand" unique_id=1008089116]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0.76, 0)
+
+[node name="04_music_stand__knob" type="MeshInstance3D" parent="MusicStand/Model/04_music_stand" unique_id=1615602853]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0.76, 0)
+
+[node name="04_music_stand__leg" type="MeshInstance3D" parent="MusicStand/Model/04_music_stand" unique_id=2009632757]
+transform = Transform3D(-1, -8.720826e-08, -6.117311e-08, 8.720826e-08, -0.3404411, -0.94026583, 6.117311e-08, -0.94026583, 0.34044105, 0, 0.0775, -0.145)
+
+[node name="04_music_stand__leg_001" type="MeshInstance3D" parent="MusicStand/Model/04_music_stand" unique_id=1664785822]
+transform = Transform3D(0.5, -0.8142941, 0.2948306, -8.940697e-08, -0.3404411, -0.9402659, 0.86602545, 0.47013295, -0.17022073, -0.12557368, 0.0775, 0.0725)
+
+[node name="04_music_stand__leg_002" type="MeshInstance3D" parent="MusicStand/Model/04_music_stand" unique_id=1034267568]
+transform = Transform3D(0.5, 0.8142941, -0.2948306, 8.940697e-08, -0.3404411, -0.9402659, -0.86602545, 0.47013295, -0.17022073, 0.12557368, 0.0775, 0.0725)
+
+[node name="04_music_stand__lower_tube" type="MeshInstance3D" parent="MusicStand/Model/04_music_stand" unique_id=1781908192]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0.45, 0)
+
+[node name="04_music_stand__rubber_foot" type="MeshInstance3D" parent="MusicStand/Model/04_music_stand" unique_id=426101851]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, -0.29)
+
+[node name="04_music_stand__rubber_foot_001" type="MeshInstance3D" parent="MusicStand/Model/04_music_stand" unique_id=1021132996]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25114736, 0.025, 0.145)
+
+[node name="04_music_stand__rubber_foot_002" type="MeshInstance3D" parent="MusicStand/Model/04_music_stand" unique_id=538242169]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25114736, 0.025, 0.145)
+
+[node name="04_music_stand__tightening_screw" type="MeshInstance3D" parent="MusicStand/Model/04_music_stand" unique_id=1446650684]
+transform = Transform3D(1.1920929e-07, 1, 1.1920929e-07, 0, 1.1920929e-07, -1, -1, 1.1920929e-07, 0, 0.0235, 0.76, 0)
+
+[node name="04_music_stand__tilt_hinge" type="MeshInstance3D" parent="MusicStand/Model/04_music_stand" unique_id=1659138772]
+transform = Transform3D(5.9604645e-08, 1, 1.1920929e-07, -0.22495097, 5.9604645e-08, -0.9743701, -0.9743701, 1.1920929e-07, 0.22495091, 0, 1.0889516, -0.05697088)
+
+[node name="04_music_stand__tray" type="MeshInstance3D" parent="MusicStand/Model/04_music_stand" unique_id=1203048703]
+transform = Transform3D(1, 0, 0, 0, 0.97437006, 0.22495103, 0, -0.22495103, 0.97437006, 0, 1.1758991, -0.035992153)
+
+[node name="04_music_stand__tray_lip" type="MeshInstance3D" parent="MusicStand/Model/04_music_stand" unique_id=607082438]
+transform = Transform3D(1, 0, 0, 0, 0.97437006, 0.22495103, 0, -0.22495103, 0.97437006, 0, 1.0341681, 0.021360323)
+
+[node name="04_music_stand__tray_rivet" type="MeshInstance3D" parent="MusicStand/Model/04_music_stand" unique_id=1537643858]
+transform = Transform3D(1, 0, 0, 0, 0.22495085, -0.9743701, 0, 0.9743701, 0.22495085, -0.055, 1.1097178, -0.011476257)
+
+[node name="04_music_stand__tray_rivet_001" type="MeshInstance3D" parent="MusicStand/Model/04_music_stand" unique_id=5726456]
+transform = Transform3D(1, 0, 0, 0, 0.22495085, -0.9743701, 0, 0.9743701, 0.22495085, 0.055, 1.1097178, -0.011476257)
+
+[node name="04_music_stand__tray_rivet_002" type="MeshInstance3D" parent="MusicStand/Model/04_music_stand" unique_id=2136638624]
+transform = Transform3D(1, 0, 0, 0, 0.22495085, -0.9743701, 0, 0.9743701, 0.22495085, 0, 1.2266423, -0.038470373)
+
+[node name="04_music_stand__tripod_hub" type="MeshInstance3D" parent="MusicStand/Model/04_music_stand" unique_id=1049656389]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0.13, 0)
+
+[node name="04_music_stand__upper_tube" type="MeshInstance3D" parent="MusicStand/Model/04_music_stand" unique_id=1992560246]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0.95, 0)
+
+[node name="Collision" type="CollisionShape3D" parent="MusicStand" unique_id=185954144]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.675, 0)
+shape = SubResource("Shape_music_stand")
+
+[node name="Batch4" type="MeshInstance3D" parent="MusicStand" unique_id=1571198509]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1, -0.734, 5.55)
+mesh = ExtResource("5_pevd0")
+
+[node name="Batch5" type="MeshInstance3D" parent="MusicStand" unique_id=779879845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1, -0.734, 5.55)
+mesh = ExtResource("6_ld3ew")
+
+[node name="Batch6" type="MeshInstance3D" parent="MusicStand" unique_id=901577005]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1, -0.734, 5.55)
+mesh = ExtResource("7_6g1b0")
+
+[node name="Batch7" type="MeshInstance3D" parent="MusicStand" unique_id=1397234696]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1, -0.734, 5.55)
+mesh = ExtResource("8_wclu8")

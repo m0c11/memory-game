@@ -1,0 +1,29 @@
+[gd_resource type="Environment" load_steps=4 format=3]
+
+[ext_resource type="Shader" path="res://shaders/venevitino/moonlight.gdshader" id="sky"]
+
+[sub_resource type="ShaderMaterial" id="SkyMaterial"]
+shader = ExtResource("sky")
+
+[sub_resource type="Sky" id="Sky"]
+sky_material = SubResource("SkyMaterial")
+process_mode = 1
+
+[resource]
+background_mode = 2
+sky = SubResource("Sky")
+ambient_light_source = 2
+ambient_light_color = Color(0.42, 0.52, 0.76, 1)
+ambient_light_energy = 0.45
+reflected_light_source = 2
+tonemap_mode = 2
+tonemap_exposure = 1.12
+fog_enabled = true
+fog_light_color = Color(0.135, 0.214, 0.315, 1)
+fog_light_energy = 1.0
+fog_sky_affect = 0.0
+fog_mode = 1
+fog_density = 1.0
+fog_depth_begin = 9.0
+fog_depth_end = 56.0
+fog_depth_curve = 1.55

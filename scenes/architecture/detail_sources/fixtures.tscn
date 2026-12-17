@@ -1,0 +1,49 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/12_stage_spotlight.glb" id="15_spot_fixture"]
+[ext_resource type="PackedScene" path="res://assets/models/32_ceiling_strip_light.glb" id="16_strip"]
+[ext_resource type="PackedScene" path="res://assets/models/33_ceiling_soffit.glb" id="17_soffit"]
+[node name="Fixtures" type="Node3D"]
+
+[node name="StageSpotLeft" parent="." instance=ExtResource("15_spot_fixture")]
+position = Vector3(-3.2, 5.1, -2.4)
+rotation = Vector3(0.4, 3.141593, 0)
+
+[node name="StageSpotRight" parent="." instance=ExtResource("15_spot_fixture")]
+position = Vector3(3.2, 5.1, -2.4)
+rotation = Vector3(0.4, 3.141593, 0)
+
+[node name="SoffitLeft" parent="." instance=ExtResource("17_soffit")]
+position = Vector3(-5.3, 5.65, -1.7)
+
+[node name="SoffitCenter" parent="." instance=ExtResource("17_soffit")]
+position = Vector3(0, 5.65, -1.7)
+scale = Vector3(2, 1, 1)
+
+[node name="SoffitRight" parent="." instance=ExtResource("17_soffit")]
+position = Vector3(5.3, 5.65, -1.7)
+
+[node name="CeilingStripLeft01" parent="." instance=ExtResource("16_strip")]
+position = Vector3(-4, 5.95, 1)
+scale = Vector3(4, 1, 1)
+
+[node name="CeilingStripRight01" parent="." instance=ExtResource("16_strip")]
+position = Vector3(4, 5.95, 1)
+scale = Vector3(4, 1, 1)
+
+[node name="CeilingStripLeft02" parent="." instance=ExtResource("16_strip")]
+position = Vector3(-4, 5.95, 4.6)
+scale = Vector3(4, 1, 1)
+
+[node name="CeilingStripRight02" parent="." instance=ExtResource("16_strip")]
+position = Vector3(4, 5.95, 4.6)
+scale = Vector3(4, 1, 1)
+
+[node name="CeilingStripLeft03" parent="." instance=ExtResource("16_strip")]
+position = Vector3(-4, 5.95, 8.2)
+scale = Vector3(4, 1, 1)
+
+[node name="CeilingStripRight03" parent="." instance=ExtResource("16_strip")]
+position = Vector3(4, 5.95, 8.2)
+scale = Vector3(4, 1, 1)
+

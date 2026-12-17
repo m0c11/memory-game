@@ -1,0 +1,54 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="Texture2D" path="res://assets/last_december/room.svg" id="art"]
+
+[sub_resource type="Gradient" id="warm"]
+offsets = PackedFloat32Array(0, 0.2, 0.58, 1)
+colors = PackedColorArray(1,0.78,0.47,0.45, 1,0.7,0.36,0.28, 1,0.58,0.29,0.1, 1,0.44,0.21,0)
+
+[sub_resource type="GradientTexture2D" id="light"]
+gradient = SubResource("warm")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="CanvasItemMaterial" id="additive"]
+blend_mode = 1
+
+[node name="room" type="Control"]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 2
+
+[node name="Illustration" type="TextureRect" parent="."]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1280.0
+offset_bottom = 720.0
+texture = ExtResource("art")
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="ReadingLight" type="TextureRect" parent="."]
+material = SubResource("additive")
+offset_left = 930.0
+offset_top = 82.0
+offset_right = 1420.0
+offset_bottom = 468.0
+mouse_filter = 2
+texture = SubResource("light")
+expand_mode = 1
+
+[node name="LamplightOnDesk" type="TextureRect" parent="."]
+material = SubResource("additive")
+offset_left = 1000.0
+offset_top = 356.0
+offset_right = 1350.0
+offset_bottom = 464.0
+mouse_filter = 2
+texture = SubResource("light")
+expand_mode = 1
