@@ -37,6 +37,8 @@ func _initialize() -> void:
 			for side in [-1,1]:
 				for pos in [Vector3(extent.x*side,0,0),Vector3(extent.x*0.55*side,0,extent.y),Vector3(extent.x*0.55*side,0,-extent.y)]:
 					stamp(xz(house.transform*pos),axis,Vector2(0.16,0.16),3.15,0,1.0)
+	for lantern in ["WestLantern","EastLantern"]:
+		stamp(xz(site.get_node("Lighting/"+lantern).position),Vector2.RIGHT,Vector2.ZERO,3.8,0,1.0)
 	for trunk in site.get_node("Vegetation").get_children():
 		if str(trunk.name).begins_with("Tree"):
 			stamp(xz(trunk.position),Vector2.RIGHT,Vector2.ZERO,2.7,0.8,0)

@@ -1,6 +1,6 @@
 extends Node2D
 @onready var level = get_parent().get_parent()
-func _process(_delta: float) -> void:
+func update_map() -> void:
 	visible = level.overview
 	if not visible: return
 	if level.current_location == level.locations.camp:
@@ -13,3 +13,4 @@ func _process(_delta: float) -> void:
 	var targets: Array[Vector2] = [Vector2(480,448),Vector2(840,1155),Vector2(1945,1580),Vector2(1824,1216),Vector2(1016,1584),Vector2(1824,1216)]
 	$Goal.visible = stage < targets.size()
 	if $Goal.visible: $Goal.position = targets[stage]
+	level.get_node("CampMap").show_summer(self)

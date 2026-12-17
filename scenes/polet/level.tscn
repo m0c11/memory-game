@@ -1,5 +1,8 @@
-[gd_scene load_steps=26 format=3]
+[gd_scene load_steps=29 format=3]
 
+[ext_resource type="PackedScene" path="res://scenes/atlas/camp_map.tscn" id="atlas"]
+[ext_resource type="Texture2D" path="res://assets/atlas/summer.png" id="plan"]
+[ext_resource type="Texture2D" path="res://assets/atlas/chapter1.png" id="print"]
 [ext_resource type="Script" path="res://scripts/polet/level.gd" id="1"]
 
 [ext_resource type="PackedScene" path="res://scenes/polet/camp.tscn" id="2"]
@@ -177,19 +180,6 @@ theme_override_colors/font_shadow_color = Color(0,0,0,1)
 theme_override_constants/shadow_offset_x = 2
 theme_override_constants/shadow_offset_y = 2
 
-[node name="OverviewLegend" type="Label" parent="Interface"]
-visible = false
-offset_left = 30.0
-offset_top = 14.0
-offset_right = 1240.0
-offset_bottom = 50.0
-horizontal_alignment = 1
-theme_override_colors/font_shadow_color = Color(0,0,0,1)
-theme_override_constants/shadow_offset_x = 2
-theme_override_constants/shadow_offset_y = 2
-theme_override_font_sizes/font_size = 17
-text = "КАРТА · бирюзовая стрелка — ты · жёлтый ромб — цель     |     Tab / Esc — вернуться"
-
 [node name="Story" parent="." instance=ExtResource("story")]
 
 [node name="Child" parent="World/Camp" instance=ExtResource("child")]
@@ -321,6 +311,12 @@ metadata/prompt = "Комната 2 · Открытки"
 [node name="RightDoor" parent="World/Corridor1"]
 metadata/link = "right"
 metadata/prompt = "Комната 3 · Солнечная"
+
+[node name="CampMap" parent="." instance=ExtResource("atlas")]
+night = false
+map_art = ExtResource("plan")
+postcard = ExtResource("print")
+
 [editable path="World/Corridor1"]
 
 [node name="Room1b" parent="World" instance=ExtResource("room_b")]

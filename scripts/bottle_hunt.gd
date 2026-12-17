@@ -37,8 +37,8 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	notice_time = maxf(0.0, notice_time - delta)
 	notice.visible = notice_time > 0.0
-	_update_hint()
-	crosshair.visible = player.first_person
+	if not player.first_person: return
+	if hint_enabled: _update_hint()
 	_set_focus(find_target())
 	if focused and Input.is_action_just_pressed("interact"):
 		focused.collect()
@@ -94,6 +94,7 @@ func _on_bottle_collected(bottle: BottlePickup) -> void:
 		completion.show()
 		$CompletionTimer.start()
 		hunt_completed.emit()
+	refresh_view()
 
 
 func _update_counter() -> void:
@@ -104,7 +105,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("request_hint") and not event.is_echo():
 		hint_enabled = not hint_enabled and not completed
 		if hint_enabled: _choose_hint()
-		_update_hint()
+		refresh_view()
 		get_viewport().set_input_as_handled()
 
 func _choose_hint() -> void:
@@ -121,12 +122,14 @@ func _choose_hint() -> void:
 			hint_target = candidate
 			hint_spot = spot
 
+func refresh_view() -> void:
+	crosshair.visible = player.first_person
+	_update_hint()
+	if not player.first_person:
+		_set_focus(null)
+		get_parent().get_node("CampMap").show_night(self)
+
 func _update_hint() -> void:
-	$HUD/Objective.size = Vector2(384,114) if player.first_person else Vector2(240,64)
-	$HUD/Objective/Counter.size.x = 360 if player.first_person else 208
-	$HUD/Objective/Task.visible = player.first_person
-	$HUD/SearchHint.size = Vector2(556,110) if player.first_person else Vector2(240,220)
-	$HUD/SearchHint/Text.size = Vector2(520,90) if player.first_person else Vector2(204,198)
 	$HUD/SearchHint.visible = hint_enabled and not completed
 	$HintMarker.visible = hint_enabled and not completed and not player.first_person
 	if not hint_enabled or completed: return
@@ -136,6 +139,7 @@ func _update_hint() -> void:
 		$HintMarker.hide()
 		return
 	$HintMarker.global_position = hint_spot.global_position + Vector3.UP * 4.0
+	if not player.first_person: return
 	var offset: Vector3 = hint_spot.global_position - player.global_position
 	offset.y = 0.0
 	var distance := ceili(offset.length())
@@ -148,5 +152,5 @@ func _update_hint() -> void:
 		var side := right.dot(offset.normalized())
 		direction = "прямо" if ahead > 0.7 else "позади" if ahead < -0.7 else "справа" if side > 0.0 else "слева"
 	var clue := str(hint_spot.get_meta("hint_text", hint_target.discovery_text))
-	var footer := "Золотая отметка — место поиска. Tab — вернуться." if not player.first_person else "%s · около %d м · Tab — посмотреть на плане" % [direction.capitalize(), distance]
+	var footer := "%s · около %d м · Tab — посмотреть на плане" % [direction.capitalize(), distance]
 	$HUD/SearchHint/Text.text = "Подсказка · H — скрыть\n%s\n%s" % [clue, footer]

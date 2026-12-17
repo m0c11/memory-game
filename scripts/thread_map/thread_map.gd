@@ -15,6 +15,8 @@ var reveal_tween: Tween
 func _ready() -> void:
 	get_viewport().size_changed.connect(fit_ui)
 	fit_ui()
+	for i in journey.CHAPTERS.size():
+		ui.get_node("Album/Chapters").get_child(i).pressed.connect(go_to.bind(i))
 	ui.get_node("Menu").pressed.connect(func(): journey.travel(-1))
 	ui.get_node("Ending/Continue").pressed.connect(func():
 		ui.get_node("Ending/Continue").hide()
@@ -80,6 +82,19 @@ func _process(delta: float) -> void:
 		stops[i].visible = i <= target_stop and absf(stops[i].position.x-ball.position.x)<750 and stops[i].position.distance_to(ball.position)<600
 
 func refresh() -> void:
+	var album := ui.get_node("Album")
+	album.visible = target_stop < journey.CHAPTERS.size()
+	if album.visible:
+		ui.get_node("Hint").text = "Глава %02d   /   04" % (target_stop+1)
+		album.get_node("Print/Caption").text = ["День выступления","Последний день смены","После заката","Вечер вдвоём"][target_stop]
+		for i in journey.CHAPTERS.size():
+			album.get_node("Print/Print%d" % i).visible = i == target_stop
+			var button: Button = album.get_node("Chapters").get_child(i)
+			button.disabled = rolling or i > journey.map_unlocked or i == target_stop
+			var symbol := "✓" if i in journey.map_completed else "%02d" % (i+1)
+			button.text = "%s     %s" % [symbol, stops[i].get_meta("title")]
+			button.add_theme_color_override("font_disabled_color", Color("ffd086") if i == target_stop else Color("94a6aa"))
+
 	ui.get_node("Card/Title").text = str(stops[target_stop].get_meta("title"))
 	ui.get_node("Card/Description").text = "Нить ведёт к следующему воспоминанию…" if rolling else "Клубок на месте. Можно войти и прожить этот момент."
 	var enter: Button = ui.get_node("Card/Enter")
@@ -122,6 +137,7 @@ func enter_chapter() -> void:
 func reveal_word() -> void:
 	revealing = true
 	for stop in stops: stop.hide()
+	ui.get_node("Album").hide()
 	ui.get_node("Card").hide()
 	ui.get_node("Heading").hide()
 	ui.get_node("Hint").hide()

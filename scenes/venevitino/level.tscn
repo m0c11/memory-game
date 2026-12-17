@@ -1,5 +1,8 @@
-[gd_scene load_steps=15 format=3]
+[gd_scene load_steps=18 format=3]
 
+[ext_resource type="PackedScene" path="res://scenes/atlas/camp_map.tscn" id="atlas"]
+[ext_resource type="Texture2D" path="res://assets/atlas/night.png" id="plan"]
+[ext_resource type="Texture2D" path="res://assets/atlas/chapter2.png" id="print"]
 [ext_resource type="Environment" path="res://materials/venevitino/night_environment.tres" id="e1"]
 [ext_resource type="PackedScene" path="res://scenes/venevitino/terrain.tscn" id="e2"]
 [ext_resource type="PackedScene" path="res://scenes/venevitino/perimeter.tscn" id="e3"]
@@ -78,6 +81,7 @@ rotation = Vector3(0, -0.882, 0)
 [node name="MapCamera" type="Camera3D" groups=["overview_camera"] parent="."]
 position = Vector3(94, 230, 120)
 rotation_degrees = Vector3(-90, 0, 0)
+cull_mask = 0
 projection = 1
 size = 260.0
 far = 500.0
@@ -104,3 +108,8 @@ theme_override_constants/shadow_offset_y = 2
 theme_override_font_sizes/font_size = 16
 text = "WASD — идти · E — подобрать · F — фонарик · H — подсказка · Tab — план · Esc — пауза"
 horizontal_alignment = 1
+
+[node name="CampMap" parent="." instance=ExtResource("atlas")]
+night = true
+map_art = ExtResource("plan")
+postcard = ExtResource("print")

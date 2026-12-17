@@ -1,6 +1,6 @@
 shader_type spatial;
 render_mode specular_disabled;
-uniform sampler2D grass : source_color, repeat_enable, filter_linear_mipmap_anisotropic;
+uniform sampler2D grass : source_color, repeat_enable, filter_linear_mipmap;
 uniform sampler2D detail : hint_normal, repeat_enable, filter_linear_mipmap;
 uniform sampler2D lighting : repeat_disable, filter_linear_mipmap;
 varying vec2 world;

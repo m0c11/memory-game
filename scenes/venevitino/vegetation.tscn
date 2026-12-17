@@ -1,4 +1,4 @@
-[gd_scene load_steps=220 format=3]
+[gd_scene load_steps=225 format=3]
 
 [ext_resource type="PackedScene" path="res://assets/optimized/birch_a.tscn" id="e1"]
 [ext_resource type="PackedScene" path="res://assets/optimized/birch_b.tscn" id="e2"]
@@ -10,6 +10,12 @@
 [ext_resource type="PackedScene" path="res://assets/venevitino/models/rock_cluster.glb" id="e8"]
 [ext_resource type="PackedScene" path="res://assets/optimized/bush_large.tscn" id="e9"]
 [ext_resource type="PackedScene" path="res://assets/venevitino/models/reeds_cattails.glb" id="e10"]
+
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/birch_a.res" id="silver"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/birch_b.res" id="birch"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/pine_tree.res" id="pine"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/bush_small.res" id="small"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/bush_large.res" id="large"]
 
 [sub_resource type="BoxShape3D" id="r1"]
 size = Vector3(0.32000, 4.00000, 0.32000)
@@ -8363,6 +8369,360 @@ visibility_range_end = 48.0
 visibility_range_end_margin = 5.0
 metadata/render_distance = 48.0
 cast_shadow = 0
+
+[node name="TreeGate0" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(54.4, 0, 219.4)
+rotation = Vector3(0, 0.0, 0)
+scale = Vector3(0.87, 0.87, 0.87)
+mesh = ExtResource("silver")
+cast_shadow = 0
+visibility_range_end = 62.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 62.0
+
+[node name="GateTrunk0" type="StaticBody3D" parent="."]
+
+[node name="Shape" type="CollisionShape3D" parent="GateTrunk0"]
+position = Vector3(54.4, 2, 219.4)
+shape = SubResource("r1")
+
+[node name="TreeGate1" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(53.6, 0, 218.8)
+rotation = Vector3(0, 2.4, 0)
+scale = Vector3(0.81, 0.81, 0.81)
+mesh = ExtResource("birch")
+cast_shadow = 0
+visibility_range_end = 62.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 62.0
+
+[node name="GateTrunk1" type="StaticBody3D" parent="."]
+
+[node name="Shape" type="CollisionShape3D" parent="GateTrunk1"]
+position = Vector3(53.6, 2, 218.8)
+shape = SubResource("r1")
+
+[node name="TreeGate2" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(51.3, 0, 213.6)
+rotation = Vector3(0, 4.8, 0)
+scale = Vector3(1.19, 1.19, 1.19)
+mesh = ExtResource("pine")
+cast_shadow = 0
+visibility_range_end = 62.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 62.0
+
+[node name="GateTrunk2" type="StaticBody3D" parent="."]
+
+[node name="Shape" type="CollisionShape3D" parent="GateTrunk2"]
+position = Vector3(51.3, 2, 213.6)
+shape = SubResource("r1")
+
+[node name="TreeGate3" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(54, 0, 210)
+rotation = Vector3(0, 7.2, 0)
+scale = Vector3(1.12, 1.12, 1.12)
+mesh = ExtResource("pine")
+cast_shadow = 0
+visibility_range_end = 62.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 62.0
+
+[node name="GateTrunk3" type="StaticBody3D" parent="."]
+
+[node name="Shape" type="CollisionShape3D" parent="GateTrunk3"]
+position = Vector3(54, 2, 210)
+shape = SubResource("r1")
+
+[node name="TreeGate4" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(64, 0, 224.85)
+rotation = Vector3(0, 9.6, 0)
+scale = Vector3(1.02, 1.02, 1.02)
+mesh = ExtResource("silver")
+cast_shadow = 0
+visibility_range_end = 62.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 62.0
+
+[node name="GateTrunk4" type="StaticBody3D" parent="."]
+
+[node name="Shape" type="CollisionShape3D" parent="GateTrunk4"]
+position = Vector3(64, 2, 224.85)
+shape = SubResource("r1")
+
+[node name="TreeGate5" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(65.3, 0, 225.1)
+rotation = Vector3(0, 12.0, 0)
+scale = Vector3(0.9, 0.9, 0.9)
+mesh = ExtResource("birch")
+cast_shadow = 0
+visibility_range_end = 62.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 62.0
+
+[node name="GateTrunk5" type="StaticBody3D" parent="."]
+
+[node name="Shape" type="CollisionShape3D" parent="GateTrunk5"]
+position = Vector3(65.3, 2, 225.1)
+shape = SubResource("r1")
+
+[node name="TreeGate6" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(73, 0, 224.8)
+rotation = Vector3(0, 14.4, 0)
+scale = Vector3(1.13, 1.13, 1.13)
+mesh = ExtResource("pine")
+cast_shadow = 0
+visibility_range_end = 62.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 62.0
+
+[node name="GateTrunk6" type="StaticBody3D" parent="."]
+
+[node name="Shape" type="CollisionShape3D" parent="GateTrunk6"]
+position = Vector3(73, 2, 224.8)
+shape = SubResource("r1")
+
+[node name="TreeGate7" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(75.4, 0, 222.9)
+rotation = Vector3(0, 16.8, 0)
+scale = Vector3(0.93, 0.93, 0.93)
+mesh = ExtResource("pine")
+cast_shadow = 0
+visibility_range_end = 62.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 62.0
+
+[node name="GateTrunk7" type="StaticBody3D" parent="."]
+
+[node name="Shape" type="CollisionShape3D" parent="GateTrunk7"]
+position = Vector3(75.4, 2, 222.9)
+shape = SubResource("r1")
+
+[node name="TreeGate8" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(63, 0, 208.3)
+rotation = Vector3(0, 19.2, 0)
+scale = Vector3(1.29, 1.29, 1.29)
+mesh = ExtResource("pine")
+cast_shadow = 0
+visibility_range_end = 62.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 62.0
+
+[node name="GateTrunk8" type="StaticBody3D" parent="."]
+
+[node name="Shape" type="CollisionShape3D" parent="GateTrunk8"]
+position = Vector3(63, 2, 208.3)
+shape = SubResource("r1")
+
+[node name="GateBush0" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(53.9, 0, 220.3)
+rotation = Vector3(0, 0.0, 0)
+scale = Vector3(0.85, 0.85, 0.85)
+mesh = ExtResource("large")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush1" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(54.6, 0, 219.9)
+rotation = Vector3(0, 1.72, 0)
+scale = Vector3(0.68, 0.68, 0.68)
+mesh = ExtResource("small")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush2" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(55.7, 0, 218)
+rotation = Vector3(0, 3.44, 0)
+scale = Vector3(0.9, 0.9, 0.9)
+mesh = ExtResource("large")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush3" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(56.7, 0, 218.5)
+rotation = Vector3(0, 5.16, 0)
+scale = Vector3(0.69, 0.69, 0.69)
+mesh = ExtResource("small")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush4" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(58, 0, 218.45)
+rotation = Vector3(0, 6.88, 0)
+scale = Vector3(0.55, 0.55, 0.55)
+mesh = ExtResource("small")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush5" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(59.9, 0, 218.5)
+rotation = Vector3(0, 8.6, 0)
+scale = Vector3(0.71, 0.71, 0.71)
+mesh = ExtResource("small")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush6" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(60.7, 0, 217.95)
+rotation = Vector3(0, 10.32, 0)
+scale = Vector3(0.62, 0.62, 0.62)
+mesh = ExtResource("small")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush7" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(51.8, 0, 215.4)
+rotation = Vector3(0, 12.04, 0)
+scale = Vector3(1.13, 1.13, 1.13)
+mesh = ExtResource("large")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush8" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(53.1, 0, 216)
+rotation = Vector3(0, 13.76, 0)
+scale = Vector3(1.08, 1.08, 1.08)
+mesh = ExtResource("large")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush9" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(62.2, 0, 224.9)
+rotation = Vector3(0, 15.48, 0)
+scale = Vector3(0.9, 0.9, 0.9)
+mesh = ExtResource("large")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush10" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(63.1, 0, 224.2)
+rotation = Vector3(0, 17.2, 0)
+scale = Vector3(0.72, 0.72, 0.72)
+mesh = ExtResource("small")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush11" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(64.3, 0, 224.5)
+rotation = Vector3(0, 18.92, 0)
+scale = Vector3(1.05, 1.05, 1.05)
+mesh = ExtResource("large")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush12" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(64.9, 0, 223.7)
+rotation = Vector3(0, 20.64, 0)
+scale = Vector3(0.67, 0.67, 0.67)
+mesh = ExtResource("small")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush13" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(66.1, 0, 225)
+rotation = Vector3(0, 22.36, 0)
+scale = Vector3(0.88, 0.88, 0.88)
+mesh = ExtResource("large")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush14" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(68.3, 0, 222.6)
+rotation = Vector3(0, 24.08, 0)
+scale = Vector3(0.78, 0.78, 0.78)
+mesh = ExtResource("small")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush15" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(68.9, 0, 222.3)
+rotation = Vector3(0, 25.8, 0)
+scale = Vector3(0.68, 0.68, 0.68)
+mesh = ExtResource("small")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush16" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(71.7, 0, 224.4)
+rotation = Vector3(0, 27.52, 0)
+scale = Vector3(1.17, 1.17, 1.17)
+mesh = ExtResource("large")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush17" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(74.2, 0, 223.1)
+rotation = Vector3(0, 29.24, 0)
+scale = Vector3(1.05, 1.05, 1.05)
+mesh = ExtResource("large")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush18" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(65.7, 0, 217.9)
+rotation = Vector3(0, 30.96, 0)
+scale = Vector3(0.85, 0.85, 0.85)
+mesh = ExtResource("large")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush19" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(66.85, 0, 218.6)
+rotation = Vector3(0, 32.68, 0)
+scale = Vector3(0.65, 0.65, 0.65)
+mesh = ExtResource("small")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
+
+[node name="GateBush20" type="MeshInstance3D" parent="." groups=["distance_culled"]]
+position = Vector3(70, 0, 217.8)
+rotation = Vector3(0, 34.4, 0)
+scale = Vector3(0.95, 0.95, 0.95)
+mesh = ExtResource("large")
+cast_shadow = 0
+visibility_range_end = 35.0
+visibility_range_end_margin = 3.0
+metadata/render_distance = 35.0
 
 [editable path="Tree000"]
 [editable path="Tree001"]

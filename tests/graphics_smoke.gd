@@ -44,7 +44,12 @@ func run() -> void:
 	menu.item_selected.emit(flow.Graphics.BALANCED)
 	check(shadow.visible and shadow.cast_shadow == GeometryInstance3D.SHADOW_CASTING_SETTING_SHADOWS_ONLY and near_mesh.cast_shadow == GeometryInstance3D.SHADOW_CASTING_SETTING_OFF, "Balanced uses a lightweight shadow shell")
 	check(camera.far == 60.0 and flashlight.shadow_enabled and root.scaling_3d_scale == 1.0, "Restores native resolution and shadows")
+	for i in 12: flow.sample_3d(0.09)
+	check(not flow.reduced_3d, "A single slow window keeps native resolution")
+	for i in 12: flow.sample_3d(0.09)
+	check(is_equal_approx(root.scaling_3d_scale, 0.8), "Two slow windows scale only the 3D image")
 	menu.item_selected.emit(flow.Graphics.DETAIL)
+	check(not flow.reduced_3d and root.scaling_3d_scale == 1.0, "Switching to Detail resets adaptive scale")
 	check(not shadow.visible and near_mesh.cast_shadow == GeometryInstance3D.SHADOW_CASTING_SETTING_ON and shell.visibility_range_begin > 20.0, "Detail keeps full cabins and original shadows farther away")
 	check(camera.far == 98.0 and current_scene.get_node("MapCamera").far == 500.0, "Map camera keeps the whole camp")
 	flow.test_mode = false

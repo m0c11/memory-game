@@ -1,6 +1,7 @@
 extends CanvasLayer
 ## Presentation and audio only; the world and all emitters are authored in scenes.
 @onready var level = get_parent()
+@onready var journey = get_node("/root/Journey")
 var volume: float = 0.7
 var wind: bool = true
 var startup_delay: float = 0.2
@@ -20,7 +21,7 @@ func _process(delta: float) -> void:
 			$Air.play()
 	var outdoors: bool = level.current_location == level.locations.get("camp")
 	$Air.volume_db = move_toward($Air.volume_db, -13.0 if outdoors else -25.0, delta * 18.0)
-	$Grade.visible = not level.story.busy
+	$Grade.visible = not level.story.busy and journey.graphics != journey.Graphics.FAST
 
 func sound(kind: String) -> void:
 	var node := get_node_or_null(kind) as AudioStreamPlayer

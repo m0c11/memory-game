@@ -4,9 +4,6 @@ extends "res://scripts/capsule_player.gd"
 @onready var flashlight: SpotLight3D = $Head/FirstPersonCamera/Flashlight
 @onready var beam_probe: RayCast3D = $Head/FirstPersonCamera/BeamProbe
 @onready var normal_energy := flashlight.light_energy
-var night_environment: Environment
-var night_ambient_color: Color
-var night_ambient_energy: float
 # Logical input state also works without a window in physics tests.
 var interaction_enabled: bool = true
 
@@ -17,11 +14,6 @@ func _ready() -> void:
 	visual.hide()
 	first_person_camera.make_current()
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
-	var world := get_parent().get_node_or_null("Environment") as WorldEnvironment
-	if world:
-		night_environment = world.environment
-		night_ambient_color = night_environment.ambient_light_color
-		night_ambient_energy = night_environment.ambient_light_energy
 
 func _physics_process(delta: float) -> void:
 	# The plan is a safe inspection mode, not remote control of an unseen character.
@@ -49,18 +41,25 @@ func _unhandled_input(event: InputEvent) -> void:
 				interaction_enabled = true
 		super._unhandled_input(event)
 
+func _reset_position() -> void:
+	super._reset_position()
+	if not first_person and is_node_ready():
+		get_parent().get_node("BottleHunt").refresh_view()
+
 func _toggle_camera() -> void:
 	super._toggle_camera()
 	interaction_enabled = first_person
 	$PlanMarker.visible = not first_person
-	get_parent().get_node("Interface/Hint").text = "WASD — идти · E — подобрать · F — фонарик · H — подсказка · Tab — план · Esc — пауза" if first_person else "ПЛАН БАЗЫ · голубая точка — ты · H — подсказка · Tab — вернуться · время остановлено"
-	for name in ["Vegetation", "LushVegetation"]:
-		get_parent().get_node(name).visible = first_person
-	# The overview shows the full authored plan; walking uses scene-defined distances.
-	for geometry in get_tree().get_nodes_in_group("distance_culled"):
-		geometry.visibility_range_end = float(geometry.get_meta("render_distance")) if first_person else 0.0
-		if geometry.is_in_group("overview_detail"): geometry.visible = first_person
-	if night_environment:
-		night_environment.fog_enabled = first_person
-		night_environment.ambient_light_energy = night_ambient_energy if first_person else 0.85
-		night_environment.ambient_light_color = night_ambient_color if first_person else Color(0.8, 0.8, 0.8)
+	var site := get_parent()
+	site.get_node("Interface").visible = first_person
+	site.get_node("BottleHunt/HUD").visible = first_person
+	site.get_node("CampMap").visible = not first_person
+	# The flat atlas replaces the entire 3D view. Preserve each batch's LOD settings.
+	get_viewport().disable_3d = not first_person
+	for branch in ["Vegetation", "LushVegetation"]:
+		site.get_node(branch).visible = first_person
+	site.get_node("BottleHunt").refresh_view()
+
+func _exit_tree() -> void:
+	if not first_person:
+		get_viewport().disable_3d = false

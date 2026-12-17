@@ -81,6 +81,9 @@ func run() -> void:
 	level.enter_location("room_1","Entrance")
 	before = level.player.global_position
 	level.set_overview(true)
+	var atlas = level.get_node("CampMap")
+	check(atlas.visible and not level.get_node("World").visible,"Illustrated map replaces world rendering")
+	check(atlas.get_node("Page/Goal").visible and atlas.get_node("Page/Info").text.contains("Уборка"),"Map shows active cleanup objective")
 	await frames()
 	check(level.get_node("World/MapLabels").visible, "Map shows readable labels from indoors")
 	check(level.get_node("World/MapLabels/Goal").position.is_equal_approx(Vector2(480,448)), "Map points to current objective")

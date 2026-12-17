@@ -28,6 +28,10 @@ var fullscreen := true
 var antialiasing := false
 enum Graphics { FAST, BALANCED, DETAIL }
 var graphics := Graphics.BALANCED
+var sample_time := 0.0
+var sampled_frames := 0
+var slow_windows := 0
+var reduced_3d := false
 var transitioning := false
 var test_mode := false
 var previous_mouse := Input.MOUSE_MODE_VISIBLE
@@ -79,9 +83,29 @@ func _ready() -> void:
 func set_graphics(index: int) -> void:
 	graphics = clampi(index, Graphics.FAST, Graphics.DETAIL) as Graphics
 	settings.get_node("Graphics").select(graphics)
-	get_viewport().mesh_lod_threshold = [5.0, 3.5, 2.0][graphics]
-	get_viewport().scaling_3d_scale = 0.75 if graphics == Graphics.FAST else 1.0
+	get_viewport().mesh_lod_threshold = [6.0, 4.0, 2.0][graphics]
+	reset_scale()
 	apply_scene_graphics()
+
+func reset_scale() -> void:
+	sample_time = 0.0
+	sampled_frames = 0
+	slow_windows = 0
+	reduced_3d = false
+	get_viewport().scaling_3d_scale = 0.75 if graphics == Graphics.FAST else 1.0
+
+# A single downshift per visit prevents repeated framebuffer allocations on a slow GPU.
+# Keep the interface, 2D chapters and high-detail preset at their original resolution.
+func sample_3d(delta: float) -> void:
+	sample_time += minf(delta,0.12)
+	sampled_frames += 1
+	if sample_time < 1.0: return
+	slow_windows = slow_windows + 1 if sampled_frames/sample_time < 46.0 else 0
+	sample_time = 0.0
+	sampled_frames = 0
+	if slow_windows < 2: return
+	reduced_3d = true
+	get_viewport().scaling_3d_scale = 0.60 if graphics == Graphics.FAST else 0.80
 
 func apply_scene_graphics() -> void:
 	var scene := get_tree().current_scene
@@ -139,6 +163,8 @@ func restore_window_rect() -> void:
 	window.position = area.position + (area.size - window.size) / 2
 
 func _process(delta: float) -> void:
+	if not reduced_3d and graphics != Graphics.DETAIL and chapter in [0,2] and not transitioning and not get_tree().paused and not get_viewport().disable_3d:
+		sample_3d(delta)
 	music_delay = maxf(0.0, music_delay - delta)
 	var scene := get_tree().current_scene
 	var in_menu_or_map := is_instance_valid(scene) and scene.scene_file_path in [MENU,MAP] and not transitioning
@@ -253,6 +279,7 @@ func on_scene_changed() -> void:
 	if not is_instance_valid(scene) or scene == activated_scene or scene.get_meta("test_mode", false): return
 	activated_scene = scene
 	chapter = CHAPTERS.find(scene.scene_file_path)
+	reset_scale()
 	apply_scene_graphics()
 	$UI/Shortcut.visible = chapter in [0,2] and not transitioning
 	get_tree().auto_accept_quit = false

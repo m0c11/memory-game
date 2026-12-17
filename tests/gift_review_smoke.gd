@@ -60,11 +60,19 @@ func run():
  check(hunt.hint_enabled and hunt.hint_target!=null and hunt.hint_spot!=null,"H selects an uncollected hiding place")
  check(hunt.get_node("HUD/SearchHint/Text").text.contains("м"),"Hint explains direction and distance")
  check(not hunt.get_node("HintMarker").visible,"No through-wall marker during walking")
+ p.rotation.y = -0.75
  await key(KEY_TAB)
  var pos: Vector3=p.position;var grace: float=watch.grace_time
  var guards: Array=[]
  for g in watch.guards:guards.append([g.position,g.suspicion,g.waypoint])
- check(hunt.get_node("HintMarker").visible,"Optional marker is visible on plan")
+ var atlas=scene.get_node("CampMap")
+ check(is_equal_approx(atlas.get_node("Page/Here").rotation,0.75),"Player heading survives camera switch")
+ check(root.disable_3d and atlas.visible and atlas.get_node("Page/Goal").visible,"Map uses only the atlas and optional goal")
+ check(atlas.get_node("Page/Goal").position.is_equal_approx(atlas.night_point(hunt.hint_spot.global_position)),"Hint maps to the correct inspection spot")
+ await key(KEY_H)
+ check(not atlas.get_node("Page/Goal").visible,"Hint can be hidden on plan")
+ await key(KEY_H)
+ check(hunt.get_node("HintMarker").visible and atlas.get_node("Page/Goal").visible,"Optional marker is visible on plan")
  check(p.get_node("PlanMarker").visible,"Player position is readable on map")
  check(not scene.get_node("LushVegetation").visible,"Fine foliage does not obscure map")
  Input.action_press("move_forward");await frames(120);Input.action_release("move_forward")

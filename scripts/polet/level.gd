@@ -7,7 +7,6 @@ signal location_changed(location_id: String)
 @onready var overview_camera: Camera2D = $OverviewCamera
 @onready var location_label: Label = $Interface/Location
 @onready var prompt_label: Label = $Interface/Prompt
-@onready var overview_label: Label = $Interface/OverviewLegend
 @onready var story: Node = $Story
 var locations: Dictionary = {}
 var current_location: Node2D
@@ -26,19 +25,19 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	transition_cooldown = maxf(0.0, transition_cooldown - delta)
 	message_remaining = maxf(0.0, message_remaining - delta)
-	if story.busy:
+	if story.busy or overview:
 		prompt_label.text = ""
 		return
 	if message_remaining > 0.0:
 		return
 	var portal := nearest_portal()
-	if action_is_closer(portal):
-		prompt_label.text = story.current_prompt()
+	var target: Node2D = story.nearest_target()
+	if action_is_closer(portal,target):
+		prompt_label.text = story.current_prompt(target)
 		return
 	prompt_label.text = "E · " + str(portal.get_meta("prompt")) if portal != null and not overview else ""
 
-func action_is_closer(portal: Area2D) -> bool:
-	var target: Node2D = story.nearest_target()
+func action_is_closer(portal: Area2D, target: Node2D = story.nearest_target()) -> bool:
 	if target == null:
 		return false
 	return portal == null or player.global_position.distance_squared_to(target.global_position) < player.global_position.distance_squared_to(portal.global_position)
@@ -115,7 +114,9 @@ func set_overview(enabled: bool) -> void:
 	player.movement_enabled = not overview
 	player.velocity = Vector2.ZERO
 	player.visible = not overview or current_location == locations.get("camp")
-	overview_label.visible = overview
+	$World.visible = not overview
+	$Presentation.visible = not overview
+	$CampMap.visible = overview
 	$Interface/HeaderBackground.visible = not overview
 	location_label.visible = not overview
 	$Interface/Controls.visible = not overview
@@ -127,6 +128,7 @@ func set_overview(enabled: bool) -> void:
 		player_camera.make_current()
 		player_camera.force_update_scroll()
 	story.refresh()
+	$World/MapLabels.update_map()
 
 func _unhandled_input(event: InputEvent) -> void:
 	if story.busy:

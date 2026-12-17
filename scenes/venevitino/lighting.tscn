@@ -1,7 +1,9 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene load_steps=3 format=3]
 
 [ext_resource type="PackedScene" path="res://scenes/venevitino/path_lamp.tscn" id="e1"]
 
+
+[ext_resource type="PackedScene" path="res://scenes/venevitino/gate_lantern.tscn" id="gate"]
 
 [node name="PathLighting" type="Node3D"]
 
@@ -80,3 +82,9 @@ rotation = Vector3(0.00000, 0.00000, 0.00000)
 
 [node name="EntryLamp" parent="." instance=ExtResource("e1")]
 position = Vector3(49, 0, 225)
+
+[node name="WestLantern" parent="." instance=ExtResource("gate")]
+position = Vector3(45.1, 2.6, 226.6)
+
+[node name="EastLantern" parent="." instance=ExtResource("gate")]
+position = Vector3(61.6, 2.6, 226.6)

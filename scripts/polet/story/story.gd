@@ -59,9 +59,8 @@ func _process(delta: float) -> void:
 	$PartyMusic.volume_db = -18.0 if str(level.current_location.get_meta("location_id")) == "glass" else -45.0
 	if busy:
 		return
-	var target := nearest_target()
 	if hold_target != null:
-		if target != hold_target or not Input.is_action_pressed("interact") or level.overview:
+		if not Input.is_action_pressed("interact") or level.overview or nearest_target() != hold_target:
 			hold_target = null
 			hold_time = 0.0
 		else:
@@ -108,10 +107,10 @@ func nearest_target() -> Node2D:
 	var nearest: Node2D
 	var closest: float = 38.0 * 38.0
 	for target: Node2D in get_tree().get_nodes_in_group("polet_action"):
-		if not level.current_location.is_ancestor_of(target) or not enabled(str(target.get_meta("action_id"))):
+		if not level.current_location.is_ancestor_of(target):
 			continue
 		var distance := target.global_position.distance_squared_to(level.player.global_position)
-		if distance > closest:
+		if distance > closest or not enabled(str(target.get_meta("action_id"))):
 			continue
 		# Interactions cannot reach through a wall or furniture.
 		var query := PhysicsRayQueryParameters2D.create(level.player.global_position, target.global_position, 1)
@@ -121,8 +120,7 @@ func nearest_target() -> Node2D:
 		nearest = target
 	return nearest
 
-func current_prompt() -> String:
-	var target := nearest_target()
+func current_prompt(target: Node2D = nearest_target()) -> String:
 	if target == null:
 		return ""
 	var id := str(target.get_meta("action_id"))

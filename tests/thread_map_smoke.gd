@@ -26,7 +26,8 @@ func run() -> void:
 	check(not map.revealing and not map.get_node("HUD/UI/Page/Ending").visible,"Unfinished chapters keep final camera closed")
 	check(not map.get_node("Stops/Stop4").visible,"Final knot label hidden")
 	map.go_to(4);check(map.target_stop==3,"Cannot jump past locked stops")
-	map.go_to(2)
+	map.get_node("HUD/UI/Page/Album/Chapters/Chapter2").pressed.emit()
+	check(map.rolling and map.target_stop==2,"Chapter list navigates to an unlocked stop")
 	var before: float=map.ball.progress
 	await frames(20)
 	check(map.ball.progress<before,"Replays roll backward along same curve")
@@ -49,7 +50,7 @@ func run() -> void:
 	check(not map.get_node("HUD/UI/Page/Menu").visible, "Gift reveal hides menu until explicit Continue")
 	check(map.camera.zoom.x<0.3,"Camera pulls back to the whole word")
 	check(map.get_node("Stops").get_children().all(func(n):return not n.visible),"Chapter labels stay hidden during reveal")
-	check(not map.get_node("HUD/UI/Page/Card").visible,"Gameplay card clears the final view")
+	check(not map.get_node("HUD/UI/Page/Card").visible and not map.get_node("HUD/UI/Page/Album").visible,"Gameplay card and postcards clear the final view")
 	check(is_equal_approx(float(map.get_node("Thread").material.get_shader_parameter("revealed")),1.0),"Finale lights the complete strand")
 	check(is_equal_approx(flow.map_progress,1.0),"Final arrival saved at end of route")
 	change_scene_to_file(flow.MAP);await scene_changed;await frames()
