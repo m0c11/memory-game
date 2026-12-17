@@ -1,0 +1,12 @@
+{
+  "name": "venevitino_bottle_revision_smoke",
+  "exit": 0,
+  "pass_lines": 61,
+  "errors": [
+    "ERROR: 1 resources still in use at exit (run with --verbose for details)."
+  ],
+  "summaries": [
+    "BOTTLE HUNT RESULT 61 checks; failures=[]"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-regression/venevitino-bottle-revision-smoke/run.log"
+}

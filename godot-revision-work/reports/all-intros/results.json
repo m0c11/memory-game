@@ -1,0 +1,22 @@
+[
+  {
+    "name": "briefing_flow_smoke",
+    "exit": 0,
+    "pass_lines": 14,
+    "errors": [],
+    "summaries": [
+      "AUTOMATIC BRIEFING: 14 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/all-intros/briefing-flow-smoke/run.log"
+  },
+  {
+    "name": "visual_style_smoke",
+    "exit": 0,
+    "pass_lines": 4,
+    "errors": [],
+    "summaries": [
+      "VISUAL STYLE: 4 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/all-intros/visual-style-smoke/run.log"
+  }
+]

@@ -1,0 +1,27 @@
+[journey]
+
+version=1
+run_id=0
+last=2
+bottles=Array[String](["Bottles/Open/Entrance", "Bottles/Rooms/West01", "Bottles/Open/CanopyTable"])
+hall={}
+novel={}
+
+[map]
+
+route_schema=2
+started=true
+advance=false
+completed=Array[int]([])
+unlocked=2
+stop=2
+progress=0.0
+revealed=0.0
+
+[settings]
+
+volume=0.7
+motion=true
+fullscreen=true
+display_schema=1
+antialiasing=false

@@ -1,0 +1,320 @@
+[
+  {
+    "name": "startup",
+    "exit": 0,
+    "pass_lines": 0,
+    "errors": [],
+    "summaries": [],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/startup/run.log"
+  },
+  {
+    "name": "backstage_smoke",
+    "exit": 0,
+    "pass_lines": 27,
+    "errors": [],
+    "summaries": [
+      "BACKSTAGE RESULT: 27 checks, 0 failures: []"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/backstage-smoke/run.log"
+  },
+  {
+    "name": "bottle_hunt_smoke",
+    "exit": 0,
+    "pass_lines": 61,
+    "errors": [],
+    "summaries": [
+      "BOTTLE HUNT RESULT 61 checks; failures=[]"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/bottle-hunt-smoke/run.log"
+  },
+  {
+    "name": "briefing_flow_smoke",
+    "exit": 0,
+    "pass_lines": 14,
+    "errors": [],
+    "summaries": [
+      "AUTOMATIC BRIEFING: 14 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/briefing-flow-smoke/run.log"
+  },
+  {
+    "name": "chapter_briefing_smoke",
+    "exit": 0,
+    "pass_lines": 34,
+    "errors": [],
+    "summaries": [
+      "CHAPTER BRIEFINGS: 34 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/chapter-briefing-smoke/run.log"
+  },
+  {
+    "name": "december_smoke",
+    "exit": 0,
+    "pass_lines": 165,
+    "errors": [],
+    "summaries": [
+      "DECEMBER: 165 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/december-smoke/run.log"
+  },
+  {
+    "name": "display_revision_smoke",
+    "exit": 0,
+    "pass_lines": 11,
+    "errors": [],
+    "summaries": [
+      "DISPLAY REVISION: 11 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/display-revision-smoke/run.log"
+  },
+  {
+    "name": "fps_overlay_smoke",
+    "exit": 0,
+    "pass_lines": 10,
+    "errors": [],
+    "summaries": [
+      "FPS OVERLAY: 10 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/fps-overlay-smoke/run.log"
+  },
+  {
+    "name": "gift_review_smoke",
+    "exit": 0,
+    "pass_lines": 49,
+    "errors": [],
+    "summaries": [
+      "GIFT REVIEW: 49 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/gift-review-smoke/run.log"
+  },
+  {
+    "name": "interior_visibility_smoke",
+    "exit": 0,
+    "pass_lines": 14,
+    "errors": [],
+    "summaries": [
+      "INTERIOR VISIBILITY: 14 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/interior-visibility-smoke/run.log"
+  },
+  {
+    "name": "journey_smoke",
+    "exit": 0,
+    "pass_lines": 83,
+    "errors": [],
+    "summaries": [
+      "JOURNEY MAP: 83 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/journey-smoke/run.log"
+  },
+  {
+    "name": "mesh_lod_smoke",
+    "exit": 0,
+    "pass_lines": 18,
+    "errors": [],
+    "summaries": [
+      "MESH LODS: 18 resources, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/mesh-lod-smoke/run.log"
+  },
+  {
+    "name": "organizer_smoke",
+    "exit": 0,
+    "pass_lines": 60,
+    "errors": [],
+    "summaries": [
+      "ORGANIZER RESULT 60 checks; failures=[]"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/organizer-smoke/run.log"
+  },
+  {
+    "name": "polet_finish_smoke",
+    "exit": 0,
+    "pass_lines": 0,
+    "errors": [],
+    "summaries": [
+      "Polet finish: 127 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/polet-finish-smoke/run.log"
+  },
+  {
+    "name": "polet_smoke",
+    "exit": 0,
+    "pass_lines": 0,
+    "errors": [],
+    "summaries": [
+      "POLET SMOKE: 131 checks, 0 failures: []"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/polet-smoke/run.log"
+  },
+  {
+    "name": "polet_story_smoke",
+    "exit": 0,
+    "pass_lines": 0,
+    "errors": [],
+    "summaries": [
+      "Polet story: 128 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/polet-story-smoke/run.log"
+  },
+  {
+    "name": "render_settings_smoke",
+    "exit": 0,
+    "pass_lines": 7,
+    "errors": [],
+    "summaries": [
+      "RENDER SETTINGS: 7 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/render-settings-smoke/run.log"
+  },
+  {
+    "name": "revision_smoke",
+    "exit": 0,
+    "pass_lines": 0,
+    "errors": [],
+    "summaries": [
+      "REVISION: 350 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/revision-smoke/run.log"
+  },
+  {
+    "name": "static_batches_smoke",
+    "exit": 0,
+    "pass_lines": 28,
+    "errors": [],
+    "summaries": [
+      "STATIC BATCHES: 28 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/static-batches-smoke/run.log"
+  },
+  {
+    "name": "story_order_smoke",
+    "exit": 0,
+    "pass_lines": 0,
+    "errors": [],
+    "summaries": [
+      "STORY ORDER: 277 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/story-order-smoke/run.log"
+  },
+  {
+    "name": "studvesna_prerequisites",
+    "exit": 0,
+    "pass_lines": 13,
+    "errors": [],
+    "summaries": [
+      "PREREQUISITES: 13 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/studvesna-prerequisites/run.log"
+  },
+  {
+    "name": "studvesna_rhythm",
+    "exit": 0,
+    "pass_lines": 23,
+    "errors": [],
+    "summaries": [
+      "RHYTHM: 23 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/studvesna-rhythm/run.log"
+  },
+  {
+    "name": "studvesna_rhythm_scene",
+    "exit": 0,
+    "pass_lines": 22,
+    "errors": [],
+    "summaries": [
+      "RHYTHM SCENE: 22 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/studvesna-rhythm-scene/run.log"
+  },
+  {
+    "name": "studvesna_smoke",
+    "exit": 0,
+    "pass_lines": 64,
+    "errors": [],
+    "summaries": [
+      "STUDVESNA: 64 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/studvesna-smoke/run.log"
+  },
+  {
+    "name": "thread_map_smoke",
+    "exit": 0,
+    "pass_lines": 28,
+    "errors": [],
+    "summaries": [
+      "THREAD MAP: 28 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/thread-map-smoke/run.log"
+  },
+  {
+    "name": "venevitino_all_guards_smoke",
+    "exit": 0,
+    "pass_lines": 39,
+    "errors": [],
+    "summaries": [
+      "ALL GUARDS RESULT 39 checks; failures=[]"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/venevitino-all-guards-smoke/run.log"
+  },
+  {
+    "name": "venevitino_batch_smoke",
+    "exit": 0,
+    "pass_lines": 23,
+    "errors": [],
+    "summaries": [
+      "VENEVITINO BATCH RESULT 23 checks; failures=[]"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/venevitino-batch-smoke/run.log"
+  },
+  {
+    "name": "venevitino_bottle_revision_smoke",
+    "exit": 0,
+    "pass_lines": 61,
+    "errors": [],
+    "summaries": [
+      "BOTTLE HUNT RESULT 61 checks; failures=[]"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/venevitino-bottle-revision-smoke/run.log"
+  },
+  {
+    "name": "venevitino_organizer_revision_smoke",
+    "exit": 0,
+    "pass_lines": 65,
+    "errors": [],
+    "summaries": [
+      "ORGANIZER RESULT 65 checks; failures=[]"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/venevitino-organizer-revision-smoke/run.log"
+  },
+  {
+    "name": "venevitino_revision_smoke",
+    "exit": 0,
+    "pass_lines": 93,
+    "errors": [],
+    "summaries": [
+      "VENEVITINO REVISION RESULT 93 checks; failures=[]"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/venevitino-revision-smoke/run.log"
+  },
+  {
+    "name": "venevitino_smoke",
+    "exit": 0,
+    "pass_lines": 98,
+    "errors": [],
+    "summaries": [
+      "VENEVITINO RESULT 98 checks; failures=[]"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/venevitino-smoke/run.log"
+  },
+  {
+    "name": "visual_style_smoke",
+    "exit": 0,
+    "pass_lines": 4,
+    "errors": [],
+    "summaries": [
+      "VISUAL STYLE: 4 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/visual-style-smoke/run.log"
+  }
+]

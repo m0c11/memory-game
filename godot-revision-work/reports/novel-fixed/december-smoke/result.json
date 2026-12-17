@@ -1,0 +1,10 @@
+{
+  "name": "december_smoke",
+  "exit": 0,
+  "pass_lines": 165,
+  "errors": [],
+  "summaries": [
+    "DECEMBER: 165 checks, 0 failures"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/novel-fixed/december-smoke/run.log"
+}

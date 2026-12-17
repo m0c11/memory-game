@@ -1,0 +1,42 @@
+[
+  {
+    "name": "studvesna_rhythm",
+    "exit": 0,
+    "pass_lines": 23,
+    "errors": [],
+    "summaries": [
+      "RHYTHM: 23 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/studvesna-checks/studvesna-rhythm/run.log"
+  },
+  {
+    "name": "studvesna_prerequisites",
+    "exit": 0,
+    "pass_lines": 13,
+    "errors": [],
+    "summaries": [
+      "PREREQUISITES: 13 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/studvesna-checks/studvesna-prerequisites/run.log"
+  },
+  {
+    "name": "studvesna_rhythm_scene",
+    "exit": 0,
+    "pass_lines": 22,
+    "errors": [],
+    "summaries": [
+      "RHYTHM SCENE: 22 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/studvesna-checks/studvesna-rhythm-scene/run.log"
+  },
+  {
+    "name": "studvesna_smoke",
+    "exit": 0,
+    "pass_lines": 64,
+    "errors": [],
+    "summaries": [
+      "STUDVESNA: 64 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/studvesna-checks/studvesna-smoke/run.log"
+  }
+]

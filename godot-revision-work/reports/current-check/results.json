@@ -1,0 +1,56 @@
+[
+  {
+    "name": "december_smoke",
+    "exit": 1,
+    "pass_lines": 146,
+    "errors": [
+      "FAIL Packing all three items advances",
+      "FAIL Reach checkpoint through authored story: sure",
+      "FAIL Reach checkpoint through authored story: bus_early",
+      "FAIL Leaving early genuinely changes the bus monologue",
+      "FAIL Reach checkpoint through authored story: compliment_blue",
+      "FAIL Gleb notices the chosen outfit",
+      "FAIL Reach checkpoint through authored story: security",
+      "FAIL Photo receives a later callback",
+      "FAIL Esc closes history without opening global pause",
+      "FAIL Esc resumes the novel",
+      "FAIL Full conversational route 0 reaches cinema",
+      "FAIL Route retains items and popcorn choice",
+      "FAIL Starting the movie alone does not finish the chapter",
+      "FAIL Full conversational route 1 reaches cinema",
+      "FAIL Route retains items and popcorn choice",
+      "FAIL Starting the movie alone does not finish the chapter",
+      "FAIL Full conversational route 2 reaches cinema",
+      "FAIL Route retains items and popcorn choice",
+      "FAIL Starting the movie alone does not finish the chapter",
+      "FAIL Playthroughs cover caring, humorous and worried choices",
+      "FAIL Global pause also freezes cinema playback",
+      "FAIL Movie completion unlocks LOVE and returns through actual Journey transition",
+      "FAIL Final checkpoint and automatic final roll are preserved"
+    ],
+    "summaries": [
+      "DECEMBER: 169 checks, 23 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/current-check/december-smoke/run.log"
+  },
+  {
+    "name": "venevitino_all_guards_smoke",
+    "exit": 0,
+    "pass_lines": 39,
+    "errors": [],
+    "summaries": [
+      "ALL GUARDS RESULT 39 checks; failures=[]"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/current-check/venevitino-all-guards-smoke/run.log"
+  },
+  {
+    "name": "venevitino_revision_smoke",
+    "exit": 0,
+    "pass_lines": 93,
+    "errors": [],
+    "summaries": [
+      "VENEVITINO REVISION RESULT 93 checks; failures=[]"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/current-check/venevitino-revision-smoke/run.log"
+  }
+]

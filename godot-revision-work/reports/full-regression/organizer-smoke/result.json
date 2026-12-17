@@ -1,0 +1,12 @@
+{
+  "name": "organizer_smoke",
+  "exit": 1,
+  "pass_lines": 59,
+  "errors": [
+    "FAIL three authored organizers"
+  ],
+  "summaries": [
+    "ORGANIZER RESULT 60 checks; failures=[\"three authored organizers\"]"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/full-regression/organizer-smoke/run.log"
+}

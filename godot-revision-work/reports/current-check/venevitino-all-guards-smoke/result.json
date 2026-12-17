@@ -1,0 +1,10 @@
+{
+  "name": "venevitino_all_guards_smoke",
+  "exit": 0,
+  "pass_lines": 39,
+  "errors": [],
+  "summaries": [
+    "ALL GUARDS RESULT 39 checks; failures=[]"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/current-check/venevitino-all-guards-smoke/run.log"
+}

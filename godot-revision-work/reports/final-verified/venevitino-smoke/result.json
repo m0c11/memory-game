@@ -1,0 +1,10 @@
+{
+  "name": "venevitino_smoke",
+  "exit": 0,
+  "pass_lines": 98,
+  "errors": [],
+  "summaries": [
+    "VENEVITINO RESULT 98 checks; failures=[]"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/venevitino-smoke/run.log"
+}

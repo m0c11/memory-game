@@ -1,0 +1,10 @@
+{
+  "name": "polet_finish_smoke",
+  "exit": 0,
+  "pass_lines": 0,
+  "errors": [],
+  "summaries": [
+    "Polet finish: 127 checks, 0 failures"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/polet-finish-smoke/run.log"
+}

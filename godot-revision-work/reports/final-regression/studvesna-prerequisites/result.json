@@ -1,0 +1,12 @@
+{
+  "name": "studvesna_prerequisites",
+  "exit": 0,
+  "pass_lines": 13,
+  "errors": [
+    "ERROR: 1 resources still in use at exit (run with --verbose for details)."
+  ],
+  "summaries": [
+    "PREREQUISITES: 13 checks, 0 failures"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-regression/studvesna-prerequisites/run.log"
+}

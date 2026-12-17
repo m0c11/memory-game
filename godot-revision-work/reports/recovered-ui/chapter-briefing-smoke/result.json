@@ -1,0 +1,15 @@
+{
+  "name": "chapter_briefing_smoke",
+  "exit": 1,
+  "pass_lines": 30,
+  "errors": [
+    "FAIL Controls do not overlap caution 0",
+    "FAIL Controls do not overlap caution 1",
+    "FAIL Controls do not overlap caution 2",
+    "FAIL Controls do not overlap caution 3"
+  ],
+  "summaries": [
+    "CHAPTER BRIEFINGS: 34 checks, 4 failures"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/recovered-ui/chapter-briefing-smoke/run.log"
+}

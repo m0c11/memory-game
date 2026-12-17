@@ -1,0 +1,345 @@
+[gd_scene load_steps=39 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/architecture/hall_shell_batched.tscn" id="1_shell"]
+[ext_resource type="PackedScene" path="res://scenes/architecture/stage.tscn" id="2_stage"]
+[ext_resource type="PackedScene" path="res://scenes/architecture/seating.tscn" id="3_seating"]
+[ext_resource type="PackedScene" path="res://scenes/player/capsule_player.tscn" id="4_player"]
+[ext_resource type="PackedScene" path="res://scenes/props/tech_desk.tscn" id="5_desk"]
+[ext_resource type="PackedScene" path="res://scenes/props/floor_monitor.tscn" id="6_monitor"]
+[ext_resource type="PackedScene" path="res://scenes/props/microphone.tscn" id="7_microphone"]
+[ext_resource type="PackedScene" path="res://scenes/props/wall_display.tscn" id="8_display"]
+[ext_resource type="PackedScene" path="res://assets/models/03_folding_chair_folded.glb" id="9_folded"]
+[ext_resource type="PackedScene" path="res://assets/models/04_music_stand.glb" id="10_stand"]
+[ext_resource type="PackedScene" path="res://assets/models/14_red_sports_bag.glb" id="11_bag"]
+[ext_resource type="PackedScene" path="res://assets/models/15_kneepads_pair.glb" id="12_pads"]
+[ext_resource type="PackedScene" path="res://assets/models/16_water_bottle.glb" id="13_water"]
+[ext_resource type="PackedScene" path="res://assets/models/11_column_speaker.glb" id="14_speaker"]
+[ext_resource type="PackedScene" path="res://assets/models/12_stage_spotlight.glb" id="15_spot_fixture"]
+[ext_resource type="PackedScene" path="res://assets/models/32_ceiling_strip_light.glb" id="16_strip"]
+[ext_resource type="PackedScene" path="res://assets/models/33_ceiling_soffit.glb" id="17_soffit"]
+[ext_resource type="PackedScene" path="res://assets/models/13_audio_cable_coil.glb" id="18_cable"]
+[ext_resource type="PackedScene" path="res://assets/models/17_performance_programme.glb" id="20_programme"]
+[ext_resource type="Environment" path="res://materials/hall_environment.tres" id="21_environment"]
+[ext_resource type="LightmapGIData" path="res://assets/lighting/auditorium_details.lmbake" id="22_lightmap"]
+[ext_resource type="PackedScene" path="res://scenes/effects/stage_dust.tscn" id="23_dust"]
+[ext_resource type="PackedScene" path="res://assets/optimized/interiors/backstage_left.tscn" id="24_left_room"]
+[ext_resource type="PackedScene" path="res://assets/optimized/interiors/backstage_right.tscn" id="25_right_room"]
+[ext_resource type="PackedScene" path="res://scenes/interactions/room_portal.tscn" id="26_portal"]
+
+[ext_resource type="PackedScene" path="res://scenes/studvesna/story.tscn" id="story"]
+[ext_resource type="PackedScene" path="res://scenes/studvesna/dasha.tscn" id="heroine"]
+[ext_resource type="Script" path="res://scripts/interior_visibility.gd" id="visibility"]
+
+[ext_resource type="PackedScene" path="res://assets/optimized/interiors/equipment.tscn" id="detail_equipment"]
+[ext_resource type="PackedScene" path="res://assets/optimized/interiors/memories.tscn" id="detail_memories"]
+[ext_resource type="PackedScene" path="res://assets/optimized/interiors/stage_props.tscn" id="detail_stage_props"]
+[ext_resource type="PackedScene" path="res://assets/optimized/interiors/fixtures.tscn" id="detail_fixtures"]
+
+[sub_resource type="StyleBoxFlat" id="Style_header"]
+content_margin_left = 20.0
+content_margin_top = 13.0
+content_margin_right = 20.0
+content_margin_bottom = 13.0
+bg_color = Color(0.035, 0.05, 0.09, 0.86)
+border_width_left = 3
+border_color = Color(0.9, 0.7, 0.4, 1)
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+
+[sub_resource type="StyleBoxFlat" id="Style_controls"]
+content_margin_left = 18.0
+content_margin_top = 11.0
+content_margin_right = 18.0
+content_margin_bottom = 11.0
+bg_color = Color(0.035, 0.05, 0.09, 0.85)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+
+[sub_resource type="BoxShape3D" id="Shape_bag"]
+size = Vector3(0.74, 0.43, 0.4)
+
+[sub_resource type="BoxShape3D" id="Shape_folded_chairs"]
+size = Vector3(1.7, 0.95, 0.48)
+
+[sub_resource type="CylinderShape3D" id="Shape_music_stand"]
+height = 1.35
+radius = 0.25
+
+[sub_resource type="BoxShape3D" id="Shape_entrance_reach"]
+size = Vector3(1.15, 1.9, 1.9)
+
+[node name="Auditorium" type="Node3D"]
+
+[node name="InteriorVisibility" type="Node" parent="."]
+script = ExtResource("visibility")
+player_path = NodePath("../Player")
+left_room_path = NodePath("../Backstage/Left")
+right_room_path = NodePath("../Backstage/Right")
+hall_visual_paths = Array[NodePath]([NodePath("../Architecture"), NodePath("../Equipment"), NodePath("../Memories"), NodePath("../Atmosphere"), NodePath("../Lighting/Fixtures"), NodePath("../Lighting/StageWarmLeft"), NodePath("../Lighting/StageWarmRight"), NodePath("../Lighting/StageSoftFill"), NodePath("../Lighting/AudienceFillLeft"), NodePath("../Lighting/AudienceFillRight"), NodePath("../Lighting/FrontFillLeft"), NodePath("../Lighting/FrontFillRight"), NodePath("../Lighting/RearFill")])
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("21_environment")
+
+[node name="BakedLighting" type="LightmapGI" parent="."]
+quality = 1
+bounces = 3
+bounce_indirect_energy = 1.1
+directional = true
+interior = true
+environment_mode = 0
+generate_probes_subdiv = 1
+max_texture_size = 2048
+light_data = ExtResource("22_lightmap")
+
+[node name="RoomReflections" type="ReflectionProbe" parent="."]
+position = Vector3(0, 3, 2)
+size = Vector3(15.9, 5.9, 17.9)
+intensity = 0.55
+interior = true
+box_projection = true
+max_distance = 30.0
+enable_shadows = false
+
+[node name="Architecture" type="Node3D" parent="."]
+
+[node name="Hall" parent="Architecture" instance=ExtResource("1_shell")]
+
+[node name="Stage" parent="Architecture" instance=ExtResource("2_stage")]
+
+[node name="Seating" parent="Architecture" instance=ExtResource("3_seating")]
+
+[node name="Equipment" parent="." instance=ExtResource("detail_equipment")]
+
+[node name="BackstageProps" parent="." instance=ExtResource("detail_stage_props")]
+
+[node name="Memories" parent="." instance=ExtResource("detail_memories")]
+
+[node name="Lighting" type="Node3D" parent="."]
+
+[node name="RoomFill" type="DirectionalLight3D" parent="Lighting"]
+rotation = Vector3(-1.05, -0.35, 0)
+light_color = Color(0.75, 0.82, 1, 1)
+light_energy = 0.08
+light_bake_mode = 0
+
+[node name="StageWarmLeft" type="SpotLight3D" parent="Lighting"]
+position = Vector3(-3.2, 5.45, -2.4)
+rotation = Vector3(-1.02, -0.1, 0)
+light_color = Color(1, 0.79, 0.57, 1)
+light_energy = 5.5
+light_size = 0.35
+light_bake_mode = 2
+shadow_enabled = true
+shadow_bias = 0.04
+shadow_normal_bias = 0.5
+spot_range = 10.0
+spot_angle = 48.0
+spot_attenuation = 0.7
+
+[node name="StageWarmRight" type="SpotLight3D" parent="Lighting"]
+position = Vector3(3.2, 5.45, -2.4)
+rotation = Vector3(-1.02, 0.1, 0)
+light_color = Color(1, 0.85, 0.67, 1)
+light_energy = 5.5
+light_size = 0.35
+light_bake_mode = 2
+shadow_enabled = true
+shadow_bias = 0.04
+shadow_normal_bias = 0.5
+spot_range = 10.0
+spot_angle = 48.0
+spot_attenuation = 0.7
+
+[node name="StageSoftFill" type="OmniLight3D" parent="Lighting"]
+position = Vector3(0, 4.6, -5)
+light_color = Color(1, 0.85, 0.66, 1)
+light_energy = 0.7
+light_size = 0.5
+light_bake_mode = 2
+shadow_enabled = false
+omni_range = 7.0
+omni_attenuation = 0.8
+
+[node name="AudienceFillLeft" type="OmniLight3D" parent="Lighting"]
+position = Vector3(-4, 5.5, 4.2)
+light_color = Color(0.83, 0.9, 1, 1)
+light_energy = 2.2
+light_size = 0.8
+light_bake_mode = 2
+shadow_enabled = false
+omni_range = 9.0
+
+[node name="AudienceFillRight" type="OmniLight3D" parent="Lighting"]
+position = Vector3(4, 5.5, 4.2)
+light_color = Color(0.83, 0.9, 1, 1)
+light_energy = 2.2
+light_size = 0.8
+light_bake_mode = 2
+shadow_enabled = false
+omni_range = 9.0
+
+[node name="FrontFillLeft" type="OmniLight3D" parent="Lighting"]
+position = Vector3(-4, 5.5, 0.6)
+light_color = Color(1, 0.93, 0.83, 1)
+light_energy = 1.6
+light_size = 0.8
+light_bake_mode = 2
+shadow_enabled = false
+omni_range = 8.0
+
+[node name="FrontFillRight" type="OmniLight3D" parent="Lighting"]
+position = Vector3(4, 5.5, 0.6)
+light_color = Color(1, 0.93, 0.83, 1)
+light_energy = 1.6
+light_size = 0.8
+light_bake_mode = 2
+shadow_enabled = false
+omni_range = 8.0
+
+[node name="RearFill" type="OmniLight3D" parent="Lighting"]
+position = Vector3(0, 5.5, 8.4)
+light_color = Color(0.85, 0.92, 1, 1)
+light_energy = 2.3
+light_size = 1.0
+light_bake_mode = 2
+shadow_enabled = false
+omni_range = 9.0
+
+[node name="Fixtures" parent="Lighting" instance=ExtResource("detail_fixtures")]
+
+[node name="Atmosphere" type="Node3D" parent="."]
+
+[node name="DustLeft" parent="Atmosphere" instance=ExtResource("23_dust")]
+position = Vector3(-2.8, 2.6, -4.4)
+
+[node name="DustRight" parent="Atmosphere" instance=ExtResource("23_dust")]
+position = Vector3(2.8, 2.6, -4.4)
+rotation = Vector3(0, 1.3, 0)
+
+[node name="Cameras" type="Node3D" parent="."]
+
+[node name="ReferenceCamera" type="Camera3D" parent="Cameras" groups=["overview_camera"]]
+position = Vector3(0, 5.4, 14)
+rotation = Vector3(-0.28, 0, 0)
+cull_mask = 1048573
+current = true
+fov = 43.0
+near = 0.05
+far = 80.0
+
+[node name="Player" parent="." instance=ExtResource("4_player")]
+position = Vector3(0.2, 0.03, -0.55)
+
+[node name="Body" parent="Player/Visual" index="0"]
+visible = false
+[node name="FrontMarker" parent="Player/Visual" index="1"]
+visible = false
+[node name="Heroine" parent="Player/Visual" instance=ExtResource("heroine")]
+follow_player = true
+[node name="Story" parent="." instance=ExtResource("story")]
+
+[node name="Backstage" type="Node3D" parent="."]
+
+[node name="Left" parent="Backstage" instance=ExtResource("24_left_room")]
+position = Vector3(-20, 0, -4)
+
+[node name="Exit" parent="Backstage/Left"]
+destination_path = NodePath("../../../ReturnPoints/Left")
+camera_path = NodePath("../../../Cameras/ReferenceCamera")
+location_name = "Актовый зал"
+
+[node name="Right" parent="Backstage" instance=ExtResource("25_right_room")]
+position = Vector3(20, 0, -4)
+
+[node name="Exit" parent="Backstage/Right"]
+destination_path = NodePath("../../../ReturnPoints/Right")
+camera_path = NodePath("../../../Cameras/ReferenceCamera")
+location_name = "Актовый зал"
+
+[node name="ReturnPoints" type="Node3D" parent="."]
+
+[node name="Left" type="Marker3D" parent="ReturnPoints"]
+position = Vector3(-3.3, 0.76, -4.5)
+rotation = Vector3(0, 3.141593, 0)
+
+[node name="Right" type="Marker3D" parent="ReturnPoints"]
+position = Vector3(3.3, 0.76, -4.5)
+rotation = Vector3(0, 3.141593, 0)
+
+[node name="Passages" type="Node3D" parent="."]
+
+[node name="LeftEntrance" parent="Passages" instance=ExtResource("26_portal")]
+position = Vector3(-4.5, 1.68, -4.5)
+destination_path = NodePath("../../Backstage/Left/Arrival")
+camera_path = NodePath("../../Backstage/Left/OverviewCamera")
+location_name = "Левая кулиса · гримёрная"
+prompt_text = "E — войти в левую кулису"
+
+[node name="Reach" parent="Passages/LeftEntrance" index="0"]
+shape = SubResource("Shape_entrance_reach")
+
+[node name="RightEntrance" parent="Passages" instance=ExtResource("26_portal")]
+position = Vector3(4.5, 1.68, -4.5)
+destination_path = NodePath("../../Backstage/Right/Arrival")
+camera_path = NodePath("../../Backstage/Right/OverviewCamera")
+location_name = "Правая кулиса · рояль"
+prompt_text = "E — войти в правую кулису"
+
+[node name="Reach" parent="Passages/RightEntrance" index="0"]
+shape = SubResource("Shape_entrance_reach")
+
+[node name="Interface" type="CanvasLayer" parent="."]
+
+[node name="Title" type="PanelContainer" parent="Interface"]
+offset_left = 24.0
+offset_top = 22.0
+offset_right = 310.0
+offset_bottom = 95.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Style_header")
+
+[node name="Text" type="VBoxContainer" parent="Interface/Title"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Chapter" type="Label" parent="Interface/Title/Text"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.8, 0.54, 1)
+theme_override_font_sizes/font_size = 22
+text = "01  /  СТУДВЕСНА"
+
+[node name="Subtitle" type="Label" parent="Interface/Title/Text"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.82, 0.86, 0.93, 1)
+theme_override_font_sizes/font_size = 14
+text = "За пять минут до выхода"
+
+[node name="Controls" type="PanelContainer" parent="Interface"]
+anchors_preset = 12
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -507.0
+offset_top = -42.0
+offset_right = 507.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Style_controls")
+
+[node name="Text" type="Label" parent="Interface/Controls"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.86, 0.89, 0.94, 1)
+theme_override_font_sizes/font_size = 15
+text = "WASD — идти   Shift — бег   Пробел — прыжок   E — дверь   Tab — камера   R — к входу   Esc — пауза"
+horizontal_alignment = 1
+
+[connection signal="location_changed" from="Player" to="Interface/Title/Text/Subtitle" method="set_text"]
+
+[editable path="Backstage/Left"]
+[editable path="Backstage/Right"]
+[editable path="Passages/LeftEntrance"]
+[editable path="Passages/RightEntrance"]
+
+[editable path="Player"]

@@ -1,0 +1,10 @@
+{
+  "name": "interior_visibility_smoke",
+  "exit": 0,
+  "pass_lines": 14,
+  "errors": [],
+  "summaries": [
+    "INTERIOR VISIBILITY: 14 checks, 0 failures"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/full-regression/interior-visibility-smoke/run.log"
+}

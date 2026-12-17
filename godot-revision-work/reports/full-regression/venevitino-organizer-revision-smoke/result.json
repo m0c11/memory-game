@@ -1,0 +1,10 @@
+{
+  "name": "venevitino_organizer_revision_smoke",
+  "exit": 0,
+  "pass_lines": 65,
+  "errors": [],
+  "summaries": [
+    "ORGANIZER RESULT 65 checks; failures=[]"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/full-regression/venevitino-organizer-revision-smoke/run.log"
+}

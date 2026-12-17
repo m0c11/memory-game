@@ -1,0 +1,10 @@
+{
+  "name": "studvesna_rhythm",
+  "exit": 0,
+  "pass_lines": 23,
+  "errors": [],
+  "summaries": [
+    "RHYTHM: 23 checks, 0 failures"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/full-regression/studvesna-rhythm/run.log"
+}

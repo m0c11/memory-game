@@ -1,0 +1,1122 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://materials/backstage_floor.tres" id="1_j25b4"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_0.res" id="2_6wxsa"]
+[ext_resource type="Material" path="res://materials/backstage_plaster.tres" id="3_jr4v1"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_1.res" id="4_1igwu"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_2.res" id="5_wkbpx"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_3.res" id="6_dd03q"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_4.res" id="7_jsd1m"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_5.res" id="8_dowxv"]
+[ext_resource type="Material" path="res://materials/backstage_sage.tres" id="9_n4jgn"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_6.res" id="10_vpxxd"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_7.res" id="11_viofy"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_8.res" id="12_vxtqa"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_9.res" id="13_ex7ui"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_10.res" id="14_mbtp3"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_11.res" id="15_xtaej"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_12.res" id="16_t1tij"]
+[ext_resource type="Material" path="res://materials/stage_maple.tres" id="17_x0uvb"]
+[ext_resource type="Material" path="res://materials/backstage_metal.tres" id="18_fjtgi"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_13.res" id="19_nu631"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_14.res" id="20_5d7ja"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_15.res" id="21_tug81"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_16.res" id="22_mqguj"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_17.res" id="23_f1ymh"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_18.res" id="24_gqs50"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_19.res" id="25_3dsv8"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_20.res" id="26_a2pas"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_21.res" id="27_we4ep"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_22.res" id="28_6uavv"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_23.res" id="29_4j73w"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_24.res" id="30_bnql8"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_25.res" id="31_i2kuw"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_26.res" id="32_er7cl"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_left_27.res" id="33_ebotu"]
+[ext_resource type="Script" path="res://scripts/room_portal.gd" id="34_omhsc"]
+
+[sub_resource type="BoxShape3D" id="Floor"]
+size = Vector3(6.2, 0.2, 5.2)
+
+[sub_resource type="BoxShape3D" id="EndWall"]
+size = Vector3(6, 3.2, 0.2)
+
+[sub_resource type="BoxShape3D" id="SideWall"]
+size = Vector3(0.2, 3.2, 5.2)
+
+[sub_resource type="StandardMaterial3D" id="CeilingPaint"]
+albedo_color = Color(0.87, 0.84, 0.76, 1)
+roughness = 0.95
+
+[sub_resource type="BoxShape3D" id="Ceiling"]
+size = Vector3(6.2, 0.2, 5.2)
+
+[sub_resource type="StandardMaterial3D" id="TrimPaint"]
+albedo_color = Color(0.18, 0.21, 0.2, 1)
+roughness = 0.8
+
+[sub_resource type="BoxShape3D" id="Shape"]
+size = Vector3(1.95, 0.82, 0.7)
+
+[sub_resource type="StandardMaterial3D" id="Drawer"]
+albedo_color = Color(0.48, 0.43, 0.33, 1)
+roughness = 0.85
+
+[sub_resource type="StandardMaterial3D" id="Mirror"]
+albedo_color = Color(0.68, 0.77, 0.76, 1)
+metallic = 0.55
+roughness = 0.24
+
+[sub_resource type="BoxShape3D" id="MirrorShape"]
+size = Vector3(1.86, 1.4, 0.12)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_v47kr"]
+height = 0.48
+radius = 0.24
+
+[sub_resource type="StandardMaterial3D" id="Trim"]
+albedo_color = Color(0.18, 0.21, 0.2, 1)
+roughness = 0.85
+
+[sub_resource type="BoxShape3D" id="Shape_reach"]
+size = Vector3(1.15, 1.9, 1.1)
+
+[sub_resource type="StyleBoxFlat" id="Style_prompt"]
+content_margin_left = 22.0
+content_margin_top = 12.0
+content_margin_right = 22.0
+content_margin_bottom = 12.0
+bg_color = Color(0.025, 0.04, 0.065, 0.94)
+border_width_left = 3
+border_color = Color(0.93, 0.73, 0.42, 1)
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+
+[node name="BackstageLeft" type="Node3D" unique_id=1890251684]
+
+[node name="Shell" type="StaticBody3D" parent="." unique_id=1613476402]
+
+[node name="Floor" type="MeshInstance3D" parent="Shell" unique_id=1794383964]
+transform = Transform3D(6.2, 0, 0, 0, 0.2, 0, 0, 0, 5.2, 0, -0.1, 0)
+material_override = ExtResource("1_j25b4")
+
+[node name="Batch0" type="MeshInstance3D" parent="Shell/Floor" unique_id=1839994350]
+transform = Transform3D(0.16129033, 0, 0, 0, 5, 0, 0, 0, 0.19230771, 0, 0.5, 0)
+mesh = ExtResource("2_6wxsa")
+
+[node name="FloorCollision" type="CollisionShape3D" parent="Shell" unique_id=702971863]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+shape = SubResource("Floor")
+
+[node name="BackWall" type="MeshInstance3D" parent="Shell" unique_id=307350942]
+transform = Transform3D(6, 0, 0, 0, 3.2, 0, 0, 0, 0.2, 0, 1.6, -2.6)
+material_override = ExtResource("3_jr4v1")
+
+[node name="Batch1" type="MeshInstance3D" parent="Shell/BackWall" unique_id=1834668096]
+transform = Transform3D(0.16666667, 0, 0, 0, 0.3125, 0, 0, 0, 5, 0, -0.5, 13)
+mesh = ExtResource("4_1igwu")
+
+[node name="BackCollision" type="CollisionShape3D" parent="Shell" unique_id=1558267288]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, -2.6)
+shape = SubResource("EndWall")
+
+[node name="LeftWall" type="MeshInstance3D" parent="Shell" unique_id=554967244]
+transform = Transform3D(0.2, 0, 0, 0, 3.2, 0, 0, 0, 5.2, -3.1, 1.6, 0)
+material_override = ExtResource("3_jr4v1")
+
+[node name="Batch2" type="MeshInstance3D" parent="Shell/LeftWall" unique_id=1030640901]
+transform = Transform3D(5, 0, 0, 0, 0.3125, 0, 0, 0, 0.19230771, 15.5, -0.5, 0)
+mesh = ExtResource("5_wkbpx")
+
+[node name="LeftCollision" type="CollisionShape3D" parent="Shell" unique_id=2077843568]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1, 1.6, 0)
+shape = SubResource("SideWall")
+
+[node name="RightWall" type="MeshInstance3D" parent="Shell" unique_id=18063456]
+transform = Transform3D(0.2, 0, 0, 0, 3.2, 0, 0, 0, 5.2, 3.1, 1.6, 0)
+layers = 8
+material_override = ExtResource("3_jr4v1")
+
+[node name="Batch3" type="MeshInstance3D" parent="Shell/RightWall" unique_id=1114372401]
+transform = Transform3D(5, 0, 0, 0, 0.3125, 0, 0, 0, 0.19230771, -15.5, -0.5, 0)
+layers = 8
+mesh = ExtResource("6_dd03q")
+
+[node name="RightCollision" type="CollisionShape3D" parent="Shell" unique_id=1562310130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.1, 1.6, 0)
+shape = SubResource("SideWall")
+
+[node name="FrontWall" type="MeshInstance3D" parent="Shell" unique_id=1482425905]
+transform = Transform3D(6, 0, 0, 0, 3.2, 0, 0, 0, 0.2, 0, 1.6, 2.6)
+layers = 2
+material_override = ExtResource("3_jr4v1")
+
+[node name="Batch4" type="MeshInstance3D" parent="Shell/FrontWall" unique_id=175578425]
+transform = Transform3D(0.16666667, 0, 0, 0, 0.3125, 0, 0, 0, 5, 0, -0.5, -13)
+layers = 2
+mesh = ExtResource("7_jsd1m")
+
+[node name="FrontCollision" type="CollisionShape3D" parent="Shell" unique_id=1007974090]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 2.6)
+shape = SubResource("EndWall")
+
+[node name="Ceiling" type="MeshInstance3D" parent="Shell" unique_id=1596979947]
+transform = Transform3D(6.2, 0, 0, 0, 0.2, 0, 0, 0, 5.2, 0, 3.3, 0)
+layers = 4
+material_override = SubResource("CeilingPaint")
+
+[node name="Batch5" type="MeshInstance3D" parent="Shell/Ceiling" unique_id=855860059]
+transform = Transform3D(0.16129033, 0, 0, 0, 5, 0, 0, 0, 0.19230771, 0, -16.5, 0)
+layers = 4
+mesh = ExtResource("8_dowxv")
+
+[node name="CeilingCollision" type="CollisionShape3D" parent="Shell" unique_id=538932172]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.3, 0)
+shape = SubResource("Ceiling")
+
+[node name="BackWainscot" type="MeshInstance3D" parent="Shell" unique_id=656977981]
+transform = Transform3D(6, 0, 0, 0, 1.1, 0, 0, 0, 0.025, 0, 0.55, -2.485)
+material_override = ExtResource("9_n4jgn")
+
+[node name="Batch6" type="MeshInstance3D" parent="Shell/BackWainscot" unique_id=269561988]
+transform = Transform3D(0.16666667, 0, 0, 0, 0.90909094, 0, 0, 0, 40.000004, 0, -0.5, 99.4)
+mesh = ExtResource("10_vpxxd")
+
+[node name="LeftWainscot" type="MeshInstance3D" parent="Shell" unique_id=659248195]
+transform = Transform3D(0.025, 0, 0, 0, 1.1, 0, 0, 0, 5, -2.985, 0.55, 0)
+material_override = ExtResource("9_n4jgn")
+
+[node name="Batch7" type="MeshInstance3D" parent="Shell/LeftWainscot" unique_id=981108083]
+transform = Transform3D(40, 0, 0, 0, 0.9090909, 0, 0, 0, 0.2, 119.399994, -0.5, 0)
+mesh = ExtResource("11_viofy")
+
+[node name="RightWainscot" type="MeshInstance3D" parent="Shell" unique_id=722489919]
+transform = Transform3D(0.025, 0, 0, 0, 1.1, 0, 0, 0, 5, 2.985, 0.55, 0)
+layers = 8
+material_override = ExtResource("9_n4jgn")
+
+[node name="Batch8" type="MeshInstance3D" parent="Shell/RightWainscot" unique_id=1203484752]
+transform = Transform3D(40, 0, 0, 0, 0.9090909, 0, 0, 0, 0.2, -119.399994, -0.5, 0)
+layers = 8
+mesh = ExtResource("12_vxtqa")
+
+[node name="BackSkirting" type="MeshInstance3D" parent="Shell" unique_id=1344259893]
+transform = Transform3D(6, 0, 0, 0, 0.12, 0, 0, 0, 0.035, 0, 0.06, -2.46)
+material_override = SubResource("TrimPaint")
+
+[node name="Batch9" type="MeshInstance3D" parent="Shell/BackSkirting" unique_id=1635638662]
+transform = Transform3D(0.16666667, 0, 0, 0, 8.333334, 0, 0, 0, 28.571428, 0, -0.5, 70.28571)
+mesh = ExtResource("13_ex7ui")
+
+[node name="LeftSkirting" type="MeshInstance3D" parent="Shell" unique_id=6480560]
+transform = Transform3D(0.035, 0, 0, 0, 0.12, 0, 0, 0, 5, -2.96, 0.06, 0)
+material_override = SubResource("TrimPaint")
+
+[node name="Batch10" type="MeshInstance3D" parent="Shell/LeftSkirting" unique_id=1027486155]
+transform = Transform3D(28.571428, 0, 0, 0, 8.333333, 0, 0, 0, 0.2, 84.57143, -0.49999997, 0)
+mesh = ExtResource("14_mbtp3")
+
+[node name="RightSkirting" type="MeshInstance3D" parent="Shell" unique_id=1791771928]
+transform = Transform3D(0.035, 0, 0, 0, 0.12, 0, 0, 0, 5, 2.96, 0.06, 0)
+layers = 8
+material_override = SubResource("TrimPaint")
+
+[node name="Batch11" type="MeshInstance3D" parent="Shell/RightSkirting" unique_id=1711342084]
+transform = Transform3D(28.571428, 0, 0, 0, 8.333333, 0, 0, 0, 0.2, -84.57143, -0.49999997, 0)
+layers = 8
+mesh = ExtResource("15_xtaej")
+
+[node name="Lighting" type="Node3D" parent="." unique_id=1651888384]
+
+[node name="CeilingFixture" type="Node3D" parent="Lighting" unique_id=1540172817]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.05, 0)
+
+[node name="32_ceiling_strip_light" type="Node3D" parent="Lighting/CeilingFixture" unique_id=1446035744]
+metadata/extras = {
+"asset_id": "32_ceiling_strip_light",
+"reference": "references/",
+"title_ru": "Линейный потолочный светильник",
+"units": "metres"
+}
+
+[node name="32_ceiling_strip_light__end_cap" type="MeshInstance3D" parent="Lighting/CeilingFixture/32_ceiling_strip_light" unique_id=1473445977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.71, 0.02, 0)
+
+[node name="32_ceiling_strip_light__end_cap_001" type="MeshInstance3D" parent="Lighting/CeilingFixture/32_ceiling_strip_light" unique_id=650773868]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.71, 0.02, 0)
+
+[node name="32_ceiling_strip_light__housing_screw" type="MeshInstance3D" parent="Lighting/CeilingFixture/32_ceiling_strip_light" unique_id=2081761183]
+transform = Transform3D(-1, -8.7422784e-08, 0, 8.7422784e-08, -1, 0, 0, 0, 1, -0.71, -0.004, 0)
+
+[node name="32_ceiling_strip_light__housing_screw_001" type="MeshInstance3D" parent="Lighting/CeilingFixture/32_ceiling_strip_light" unique_id=2096051447]
+transform = Transform3D(-1, -8.7422784e-08, 0, 8.7422784e-08, -1, 0, 0, 0, 1, 0.71, -0.004, 0)
+
+[node name="32_ceiling_strip_light__light_diffuser" type="MeshInstance3D" parent="Lighting/CeilingFixture/32_ceiling_strip_light" unique_id=1369304275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.013, 0)
+
+[node name="32_ceiling_strip_light__light_housing" type="MeshInstance3D" parent="Lighting/CeilingFixture/32_ceiling_strip_light" unique_id=217877199]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.065, 0)
+
+[node name="32_ceiling_strip_light__recessed_channel" type="MeshInstance3D" parent="Lighting/CeilingFixture/32_ceiling_strip_light" unique_id=1691668251]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.004, 0)
+
+[node name="CeilingKey" type="OmniLight3D" parent="Lighting" unique_id=39068766]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.85, 0)
+light_color = Color(1, 0.88, 0.73, 1)
+light_energy = 1.15
+light_bake_mode = 0
+shadow_enabled = true
+shadow_bias = 0.04
+shadow_normal_bias = 0.35
+omni_range = 6.0
+omni_attenuation = 0.8
+
+[node name="RoomFill" type="OmniLight3D" parent="Lighting" unique_id=444941893]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 1.8, 1.3)
+light_color = Color(0.92, 0.95, 1, 1)
+light_bake_mode = 0
+
+[node name="RoomReflections" type="ReflectionProbe" parent="Lighting" unique_id=2135150278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+intensity = 0.7
+max_distance = 8.0
+size = Vector3(6.2, 3.2, 5.2)
+box_projection = true
+interior = true
+
+[node name="Batch12" type="MeshInstance3D" parent="Lighting" unique_id=734641989]
+mesh = ExtResource("16_t1tij")
+
+[node name="VanityLeft" type="Node3D" parent="." unique_id=1527710104]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1, 0, -2.08)
+
+[node name="Table" type="StaticBody3D" parent="VanityLeft" unique_id=899213226]
+
+[node name="Top" type="MeshInstance3D" parent="VanityLeft/Table" unique_id=484886326]
+transform = Transform3D(1.95, 0, 0, 0, 0.07, 0, 0, 0, 0.7, 0, 0.785, 0)
+material_override = ExtResource("17_x0uvb")
+
+[node name="LegFrontLeft" type="MeshInstance3D" parent="VanityLeft/Table" unique_id=339379648]
+transform = Transform3D(0.065, 0, 0, 0, 0.75, 0, 0, 0, 0.065, -0.87, 0.375, 0.24)
+material_override = ExtResource("18_fjtgi")
+
+[node name="LegFrontRight" type="MeshInstance3D" parent="VanityLeft/Table" unique_id=345270550]
+transform = Transform3D(0.065, 0, 0, 0, 0.75, 0, 0, 0, 0.065, 0.87, 0.375, 0.24)
+material_override = ExtResource("18_fjtgi")
+
+[node name="LegRearLeft" type="MeshInstance3D" parent="VanityLeft/Table" unique_id=292883130]
+transform = Transform3D(0.065, 0, 0, 0, 0.75, 0, 0, 0, 0.065, -0.87, 0.375, -0.24)
+material_override = ExtResource("18_fjtgi")
+
+[node name="LegRearRight" type="MeshInstance3D" parent="VanityLeft/Table" unique_id=542937726]
+transform = Transform3D(0.065, 0, 0, 0, 0.75, 0, 0, 0, 0.065, 0.87, 0.375, -0.24)
+material_override = ExtResource("18_fjtgi")
+
+[node name="RearBrace" type="MeshInstance3D" parent="VanityLeft/Table" unique_id=418432828]
+transform = Transform3D(1.8, 0, 0, 0, 0.045, 0, 0, 0, 0.045, 0, 0.2, -0.24)
+material_override = ExtResource("18_fjtgi")
+
+[node name="Collision" type="CollisionShape3D" parent="VanityLeft/Table" unique_id=2146026563]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.41, 0)
+shape = SubResource("Shape")
+
+[node name="Drawer" type="MeshInstance3D" parent="VanityLeft" unique_id=839483488]
+transform = Transform3D(1.65, 0, 0, 0, 0.17, 0, 0, 0, 0.5, 0, 0.66, 0.05)
+material_override = SubResource("Drawer")
+
+[node name="DrawerPull" type="MeshInstance3D" parent="VanityLeft" unique_id=575756705]
+transform = Transform3D(0.22, 0, 0, 0, 0.025, 0, 0, 0, 0.035, 0, 0.66, 0.315)
+material_override = ExtResource("9_n4jgn")
+
+[node name="MirrorFrame" type="StaticBody3D" parent="VanityLeft" unique_id=26427194]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, -0.3)
+
+[node name="Back" type="MeshInstance3D" parent="VanityLeft/MirrorFrame" unique_id=762992893]
+transform = Transform3D(1.86, 0, 0, 0, 1.4, 0, 0, 0, 0.1, 0, 0, 0)
+material_override = ExtResource("9_n4jgn")
+
+[node name="Glass" type="MeshInstance3D" parent="VanityLeft/MirrorFrame" unique_id=1965242011]
+transform = Transform3D(1.57, 0, 0, 0, 1.22, 0, 0, 0, 0.015, 0, 0, 0.057)
+material_override = SubResource("Mirror")
+
+[node name="Collision" type="CollisionShape3D" parent="VanityLeft/MirrorFrame" unique_id=1334137372]
+shape = SubResource("MirrorShape")
+
+[node name="LampLeft01" type="MeshInstance3D" parent="VanityLeft" unique_id=1129554130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.86, 1.12, -0.21)
+cast_shadow = 0
+
+[node name="LampLeft02" type="MeshInstance3D" parent="VanityLeft" unique_id=328329339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.86, 1.6, -0.21)
+cast_shadow = 0
+
+[node name="LampLeft03" type="MeshInstance3D" parent="VanityLeft" unique_id=1697543614]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.86, 2.08, -0.21)
+cast_shadow = 0
+
+[node name="LampRight01" type="MeshInstance3D" parent="VanityLeft" unique_id=1646067542]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, 1.12, -0.21)
+cast_shadow = 0
+
+[node name="LampRight02" type="MeshInstance3D" parent="VanityLeft" unique_id=1521531630]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, 1.6, -0.21)
+cast_shadow = 0
+
+[node name="LampRight03" type="MeshInstance3D" parent="VanityLeft" unique_id=1739757304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, 2.08, -0.21)
+cast_shadow = 0
+
+[node name="MirrorFill" type="OmniLight3D" parent="VanityLeft" unique_id=1761983755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0.35)
+light_color = Color(1, 0.83, 0.62, 1)
+light_energy = 0.35
+light_bake_mode = 0
+omni_range = 2.7
+
+[node name="Batch13" type="MeshInstance3D" parent="VanityLeft" unique_id=1512451967]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1, 0, 2.08)
+mesh = ExtResource("19_nu631")
+
+[node name="Batch14" type="MeshInstance3D" parent="VanityLeft" unique_id=1316320944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1, 0, 2.08)
+cast_shadow = 0
+mesh = ExtResource("20_5d7ja")
+
+[node name="VanityRight" type="Node3D" parent="." unique_id=1841791172]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1, 0, -2.08)
+
+[node name="Table" type="StaticBody3D" parent="VanityRight" unique_id=766975625]
+
+[node name="Top" type="MeshInstance3D" parent="VanityRight/Table" unique_id=1991126574]
+transform = Transform3D(1.95, 0, 0, 0, 0.07, 0, 0, 0, 0.7, 0, 0.785, 0)
+material_override = ExtResource("17_x0uvb")
+
+[node name="LegFrontLeft" type="MeshInstance3D" parent="VanityRight/Table" unique_id=104933933]
+transform = Transform3D(0.065, 0, 0, 0, 0.75, 0, 0, 0, 0.065, -0.87, 0.375, 0.24)
+material_override = ExtResource("18_fjtgi")
+
+[node name="LegFrontRight" type="MeshInstance3D" parent="VanityRight/Table" unique_id=482531988]
+transform = Transform3D(0.065, 0, 0, 0, 0.75, 0, 0, 0, 0.065, 0.87, 0.375, 0.24)
+material_override = ExtResource("18_fjtgi")
+
+[node name="LegRearLeft" type="MeshInstance3D" parent="VanityRight/Table" unique_id=1364341670]
+transform = Transform3D(0.065, 0, 0, 0, 0.75, 0, 0, 0, 0.065, -0.87, 0.375, -0.24)
+material_override = ExtResource("18_fjtgi")
+
+[node name="LegRearRight" type="MeshInstance3D" parent="VanityRight/Table" unique_id=714748644]
+transform = Transform3D(0.065, 0, 0, 0, 0.75, 0, 0, 0, 0.065, 0.87, 0.375, -0.24)
+material_override = ExtResource("18_fjtgi")
+
+[node name="RearBrace" type="MeshInstance3D" parent="VanityRight/Table" unique_id=1640324581]
+transform = Transform3D(1.8, 0, 0, 0, 0.045, 0, 0, 0, 0.045, 0, 0.2, -0.24)
+material_override = ExtResource("18_fjtgi")
+
+[node name="Collision" type="CollisionShape3D" parent="VanityRight/Table" unique_id=975384343]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.41, 0)
+shape = SubResource("Shape")
+
+[node name="Drawer" type="MeshInstance3D" parent="VanityRight" unique_id=1913763174]
+transform = Transform3D(1.65, 0, 0, 0, 0.17, 0, 0, 0, 0.5, 0, 0.66, 0.05)
+material_override = SubResource("Drawer")
+
+[node name="DrawerPull" type="MeshInstance3D" parent="VanityRight" unique_id=1305428019]
+transform = Transform3D(0.22, 0, 0, 0, 0.025, 0, 0, 0, 0.035, 0, 0.66, 0.315)
+material_override = ExtResource("9_n4jgn")
+
+[node name="MirrorFrame" type="StaticBody3D" parent="VanityRight" unique_id=647375065]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, -0.3)
+
+[node name="Back" type="MeshInstance3D" parent="VanityRight/MirrorFrame" unique_id=2059472044]
+transform = Transform3D(1.86, 0, 0, 0, 1.4, 0, 0, 0, 0.1, 0, 0, 0)
+material_override = ExtResource("9_n4jgn")
+
+[node name="Glass" type="MeshInstance3D" parent="VanityRight/MirrorFrame" unique_id=1630310759]
+transform = Transform3D(1.57, 0, 0, 0, 1.22, 0, 0, 0, 0.015, 0, 0, 0.057)
+material_override = SubResource("Mirror")
+
+[node name="Collision" type="CollisionShape3D" parent="VanityRight/MirrorFrame" unique_id=245472812]
+shape = SubResource("MirrorShape")
+
+[node name="LampLeft01" type="MeshInstance3D" parent="VanityRight" unique_id=1059392228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.86, 1.12, -0.21)
+cast_shadow = 0
+
+[node name="LampLeft02" type="MeshInstance3D" parent="VanityRight" unique_id=1606057265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.86, 1.6, -0.21)
+cast_shadow = 0
+
+[node name="LampLeft03" type="MeshInstance3D" parent="VanityRight" unique_id=137966128]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.86, 2.08, -0.21)
+cast_shadow = 0
+
+[node name="LampRight01" type="MeshInstance3D" parent="VanityRight" unique_id=1125580418]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, 1.12, -0.21)
+cast_shadow = 0
+
+[node name="LampRight02" type="MeshInstance3D" parent="VanityRight" unique_id=1038487105]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, 1.6, -0.21)
+cast_shadow = 0
+
+[node name="LampRight03" type="MeshInstance3D" parent="VanityRight" unique_id=1427679580]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, 2.08, -0.21)
+cast_shadow = 0
+
+[node name="MirrorFill" type="OmniLight3D" parent="VanityRight" unique_id=1763508813]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0.35)
+light_color = Color(1, 0.83, 0.62, 1)
+light_energy = 0.35
+light_bake_mode = 0
+omni_range = 2.7
+
+[node name="Batch15" type="MeshInstance3D" parent="VanityRight" unique_id=529607310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1, 0, 2.08)
+mesh = ExtResource("21_tug81")
+
+[node name="Batch16" type="MeshInstance3D" parent="VanityRight" unique_id=23844755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1, 0, 2.08)
+cast_shadow = 0
+mesh = ExtResource("22_mqguj")
+
+[node name="VanityStoolLeft" type="StaticBody3D" parent="." unique_id=1117659818]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1, 0, -1.2)
+
+[node name="Seat" type="MeshInstance3D" parent="VanityStoolLeft" unique_id=612280098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0)
+
+[node name="Leg01" type="MeshInstance3D" parent="VanityStoolLeft" unique_id=1644090051]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13, 0.215, -0.13)
+
+[node name="Leg02" type="MeshInstance3D" parent="VanityStoolLeft" unique_id=1317376425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13, 0.215, -0.13)
+
+[node name="Leg03" type="MeshInstance3D" parent="VanityStoolLeft" unique_id=1283476980]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13, 0.215, 0.13)
+
+[node name="Leg04" type="MeshInstance3D" parent="VanityStoolLeft" unique_id=436827927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13, 0.215, 0.13)
+
+[node name="Collision" type="CollisionShape3D" parent="VanityStoolLeft" unique_id=1040312306]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24, 0)
+shape = SubResource("CylinderShape3D_v47kr")
+
+[node name="Batch17" type="MeshInstance3D" parent="VanityStoolLeft" unique_id=1551032682]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1, 0, 1.2)
+mesh = ExtResource("23_f1ymh")
+
+[node name="VanityStoolRight" type="StaticBody3D" parent="." unique_id=651436474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1, 0, -1.2)
+
+[node name="Seat" type="MeshInstance3D" parent="VanityStoolRight" unique_id=49180640]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0)
+
+[node name="Leg01" type="MeshInstance3D" parent="VanityStoolRight" unique_id=516476774]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13, 0.215, -0.13)
+
+[node name="Leg02" type="MeshInstance3D" parent="VanityStoolRight" unique_id=2102527943]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13, 0.215, -0.13)
+
+[node name="Leg03" type="MeshInstance3D" parent="VanityStoolRight" unique_id=1906745631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13, 0.215, 0.13)
+
+[node name="Leg04" type="MeshInstance3D" parent="VanityStoolRight" unique_id=609500551]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13, 0.215, 0.13)
+
+[node name="Collision" type="CollisionShape3D" parent="VanityStoolRight" unique_id=353429681]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24, 0)
+shape = SubResource("CylinderShape3D_v47kr")
+
+[node name="Batch18" type="MeshInstance3D" parent="VanityStoolRight" unique_id=1844602972]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1, 0, 1.2)
+mesh = ExtResource("24_gqs50")
+
+[node name="HooksLeft" type="Node3D" parent="." unique_id=1776428559]
+transform = Transform3D(-1, 0, -3.2584137e-07, 0, 1, 0, 3.2584137e-07, 0, -1, -1.1, 1.7, 2.45)
+
+[node name="Board" type="MeshInstance3D" parent="HooksLeft" unique_id=364368208]
+
+[node name="Hook01" type="MeshInstance3D" parent="HooksLeft" unique_id=238959796]
+transform = Transform3D(1, 0, 0, 0, 0.3623577, -0.9320391, 0, 0.9320391, 0.3623577, -0.7, 0.015, 0.07)
+
+[node name="Hook02" type="MeshInstance3D" parent="HooksLeft" unique_id=719916280]
+transform = Transform3D(1, 0, 0, 0, 0.3623577, -0.9320391, 0, 0.9320391, 0.3623577, -0.35, 0.015, 0.07)
+
+[node name="Hook03" type="MeshInstance3D" parent="HooksLeft" unique_id=1766834814]
+transform = Transform3D(1, 0, 0, 0, 0.3623577, -0.9320391, 0, 0.9320391, 0.3623577, 0, 0.015, 0.07)
+
+[node name="Hook04" type="MeshInstance3D" parent="HooksLeft" unique_id=520649197]
+transform = Transform3D(1, 0, 0, 0, 0.3623577, -0.9320391, 0, 0.9320391, 0.3623577, 0.35, 0.015, 0.07)
+
+[node name="Hook05" type="MeshInstance3D" parent="HooksLeft" unique_id=429964573]
+transform = Transform3D(1, 0, 0, 0, 0.3623577, -0.9320391, 0, 0.9320391, 0.3623577, 0.7, 0.015, 0.07)
+
+[node name="Batch19" type="MeshInstance3D" parent="HooksLeft" unique_id=874565548]
+transform = Transform3D(-1, 0, 3.2584137e-07, 0, 1, 0, -3.2584137e-07, 0, -1, -1.1000009, -1.7, 2.4499996)
+mesh = ExtResource("25_3dsv8")
+
+[node name="HooksRight" type="Node3D" parent="." unique_id=120233526]
+transform = Transform3D(-1, 0, -3.2584137e-07, 0, 1, 0, 3.2584137e-07, 0, -1, 1.1, 1.7, 2.45)
+
+[node name="Board" type="MeshInstance3D" parent="HooksRight" unique_id=397212932]
+
+[node name="Hook01" type="MeshInstance3D" parent="HooksRight" unique_id=1729312097]
+transform = Transform3D(1, 0, 0, 0, 0.3623577, -0.9320391, 0, 0.9320391, 0.3623577, -0.7, 0.015, 0.07)
+
+[node name="Hook02" type="MeshInstance3D" parent="HooksRight" unique_id=608193976]
+transform = Transform3D(1, 0, 0, 0, 0.3623577, -0.9320391, 0, 0.9320391, 0.3623577, -0.35, 0.015, 0.07)
+
+[node name="Hook03" type="MeshInstance3D" parent="HooksRight" unique_id=321525806]
+transform = Transform3D(1, 0, 0, 0, 0.3623577, -0.9320391, 0, 0.9320391, 0.3623577, 0, 0.015, 0.07)
+
+[node name="Hook04" type="MeshInstance3D" parent="HooksRight" unique_id=86539482]
+transform = Transform3D(1, 0, 0, 0, 0.3623577, -0.9320391, 0, 0.9320391, 0.3623577, 0.35, 0.015, 0.07)
+
+[node name="Hook05" type="MeshInstance3D" parent="HooksRight" unique_id=774368260]
+transform = Transform3D(1, 0, 0, 0, 0.3623577, -0.9320391, 0, 0.9320391, 0.3623577, 0.7, 0.015, 0.07)
+
+[node name="Batch20" type="MeshInstance3D" parent="HooksRight" unique_id=195351704]
+transform = Transform3D(-1, 0, 3.2584137e-07, 0, 1, 0, -3.2584137e-07, 0, -1, 1.0999992, -1.7, 2.4500005)
+mesh = ExtResource("26_a2pas")
+
+[node name="NearStool01" type="StaticBody3D" parent="." unique_id=1957291894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8, 0, 1.95)
+
+[node name="Seat" type="MeshInstance3D" parent="NearStool01" unique_id=310976498]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0)
+
+[node name="Leg01" type="MeshInstance3D" parent="NearStool01" unique_id=1656809312]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13, 0.215, -0.13)
+
+[node name="Leg02" type="MeshInstance3D" parent="NearStool01" unique_id=1044211439]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13, 0.215, -0.13)
+
+[node name="Leg03" type="MeshInstance3D" parent="NearStool01" unique_id=762466961]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13, 0.215, 0.13)
+
+[node name="Leg04" type="MeshInstance3D" parent="NearStool01" unique_id=1068200370]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13, 0.215, 0.13)
+
+[node name="Collision" type="CollisionShape3D" parent="NearStool01" unique_id=2079113956]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24, 0)
+shape = SubResource("CylinderShape3D_v47kr")
+
+[node name="Batch21" type="MeshInstance3D" parent="NearStool01" unique_id=1796053296]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8, 0, -1.95)
+mesh = ExtResource("27_we4ep")
+
+[node name="NearStool02" type="StaticBody3D" parent="." unique_id=1110502419]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0, 1.9)
+
+[node name="Seat" type="MeshInstance3D" parent="NearStool02" unique_id=619866490]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0)
+
+[node name="Leg01" type="MeshInstance3D" parent="NearStool02" unique_id=1127933931]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13, 0.215, -0.13)
+
+[node name="Leg02" type="MeshInstance3D" parent="NearStool02" unique_id=1505676607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13, 0.215, -0.13)
+
+[node name="Leg03" type="MeshInstance3D" parent="NearStool02" unique_id=67504619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13, 0.215, 0.13)
+
+[node name="Leg04" type="MeshInstance3D" parent="NearStool02" unique_id=2054634339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13, 0.215, 0.13)
+
+[node name="Collision" type="CollisionShape3D" parent="NearStool02" unique_id=1476330569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24, 0)
+shape = SubResource("CylinderShape3D_v47kr")
+
+[node name="Batch22" type="MeshInstance3D" parent="NearStool02" unique_id=531255198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0, -1.9)
+mesh = ExtResource("28_6uavv")
+
+[node name="NearStool03" type="StaticBody3D" parent="." unique_id=800159767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 1.95)
+
+[node name="Seat" type="MeshInstance3D" parent="NearStool03" unique_id=1290754345]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0)
+
+[node name="Leg01" type="MeshInstance3D" parent="NearStool03" unique_id=31805274]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13, 0.215, -0.13)
+
+[node name="Leg02" type="MeshInstance3D" parent="NearStool03" unique_id=1866356361]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13, 0.215, -0.13)
+
+[node name="Leg03" type="MeshInstance3D" parent="NearStool03" unique_id=297742755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13, 0.215, 0.13)
+
+[node name="Leg04" type="MeshInstance3D" parent="NearStool03" unique_id=1115792731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13, 0.215, 0.13)
+
+[node name="Collision" type="CollisionShape3D" parent="NearStool03" unique_id=2048111338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24, 0)
+shape = SubResource("CylinderShape3D_v47kr")
+
+[node name="Batch23" type="MeshInstance3D" parent="NearStool03" unique_id=775843809]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, -1.95)
+mesh = ExtResource("29_4j73w")
+
+[node name="SportsBag" type="Node3D" parent="." unique_id=1375589371]
+transform = Transform3D(0.9689124, 0, 0.24740396, 0, 1, 0, -0.24740396, 0, 0.9689124, -1.8, 0.485, 1.95)
+
+[node name="14_red_sports_bag" type="Node3D" parent="SportsBag" unique_id=1440690479]
+metadata/extras = {
+"asset_id": "14_red_sports_bag",
+"reference": "references/",
+"title_ru": "Красная спортивная сумка",
+"units": "metres"
+}
+
+[node name="14_red_sports_bag__carry_handle" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1135195691]
+
+[node name="14_red_sports_bag__carry_handle_001" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1312795144]
+
+[node name="14_red_sports_bag__end_pocket" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=19286055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.155, 0)
+
+[node name="14_red_sports_bag__end_pocket_001" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1604134789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27, 0.155, 0)
+
+[node name="14_red_sports_bag__handle_anchor" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=2127612913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.238, 0.151)
+
+[node name="14_red_sports_bag__handle_anchor_001" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1375692074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.238, 0.151)
+
+[node name="14_red_sports_bag__loose_shoulder_strap" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=2085819884]
+
+[node name="14_red_sports_bag__pocket_piping" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=493583224]
+
+[node name="14_red_sports_bag__pocket_piping_001" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=826476023]
+
+[node name="14_red_sports_bag__red_handle_grip" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1105495473]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.417, 0.085)
+
+[node name="14_red_sports_bag__reinforced_bottom" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=891703750]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.035, 0)
+
+[node name="14_red_sports_bag__shoulder_pad" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=484135344]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.033, 0.22)
+
+[node name="14_red_sports_bag__soft_canvas_body" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1123636440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.157, 0)
+
+[node name="14_red_sports_bag__strap_ring" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=2065431875]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.3, 0.24, 0)
+
+[node name="14_red_sports_bag__strap_ring_001" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1195689482]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.3, 0.24, 0)
+
+[node name="14_red_sports_bag__strap_rivet" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=733780411]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.163, 0.075, 0.15)
+
+[node name="14_red_sports_bag__strap_rivet_001" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1342984279]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.163, 0.225, 0.15)
+
+[node name="14_red_sports_bag__strap_rivet_002" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1937623145]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, -0.163, 0.075, -0.15)
+
+[node name="14_red_sports_bag__strap_rivet_003" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=270712764]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, -0.163, 0.225, -0.15)
+
+[node name="14_red_sports_bag__strap_rivet_004" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1304827424]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.163, 0.075, 0.15)
+
+[node name="14_red_sports_bag__strap_rivet_005" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=946703848]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.163, 0.225, 0.15)
+
+[node name="14_red_sports_bag__strap_rivet_006" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=807221694]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0.163, 0.075, -0.15)
+
+[node name="14_red_sports_bag__strap_rivet_007" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=28875221]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0.163, 0.225, -0.15)
+
+[node name="14_red_sports_bag__top_zipper" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1682213343]
+
+[node name="14_red_sports_bag__webbing_band" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1078950116]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.163, 0.152, 0.144)
+
+[node name="14_red_sports_bag__webbing_band_001" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=533669950]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.163, 0.152, -0.144)
+
+[node name="14_red_sports_bag__webbing_band_002" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1428386545]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.163, 0.152, 0.144)
+
+[node name="14_red_sports_bag__webbing_band_003" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=654988528]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.163, 0.152, -0.144)
+
+[node name="14_red_sports_bag__zipper_pull" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=107539610]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.313, 0.009)
+
+[node name="14_red_sports_bag__zipper_teeth" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=960938556]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_001" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1340605109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2105, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_002" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1785411242]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.201, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_003" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=450445511]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1915, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_004" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1331924554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.182, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_005" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1165315400]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1725, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_006" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=809157725]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.163, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_007" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=876093600]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1535, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_008" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1661713726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.144, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_009" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1976708305]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1345, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_010" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=426396352]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.125, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_011" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1785010128]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1155, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_012" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=737113694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.106, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_013" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1578538923]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0965, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_014" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=511766446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.087, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_015" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1946681901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0775, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_016" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1702358202]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.068, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_017" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=2133559861]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0585, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_018" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=41884901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.049, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_019" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1852158000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0395, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_020" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1035379189]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.03, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_021" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=474014372]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0205, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_022" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=488177131]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.011, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_023" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1076082440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0015, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_024" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=947945307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_025" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1603477106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0175, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_026" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1373310770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.027, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_027" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1343436493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0365, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_028" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=686512964]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.046, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_029" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=345990286]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0555, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_030" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1688731019]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.065, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_031" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=625065087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0745, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_032" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1734249065]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.084, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_033" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=869481652]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0935, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_034" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=691489297]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.103, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_035" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=272802427]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1125, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_036" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=9996465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.122, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_037" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1974094133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1315, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_038" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1595373987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.141, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_039" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1486285677]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1505, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_040" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1892669152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_041" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=2006330205]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1695, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_042" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=28626406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.179, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_043" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1999232802]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1885, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_044" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=2127736039]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.198, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_045" type="MeshInstance3D" parent="SportsBag/14_red_sports_bag" unique_id=1687224034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2075, 0.307, 0)
+
+[node name="Batch24" type="MeshInstance3D" parent="SportsBag" unique_id=418359089]
+transform = Transform3D(0.9689124, 0, -0.24740396, 0, 1, 0, 0.24740396, 0, 0.9689124, 2.22648, -0.485, -1.4440521)
+mesh = ExtResource("30_bnql8")
+
+[node name="WaterBottle" type="Node3D" parent="." unique_id=158073003]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8, 0.82, -2)
+
+[node name="16_water_bottle" type="Node3D" parent="WaterBottle" unique_id=1604085234]
+metadata/extras = {
+"asset_id": "16_water_bottle",
+"reference": "references/",
+"title_ru": "Бутылка воды",
+"units": "metres"
+}
+
+[node name="16_water_bottle__base_lobe" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=719519745]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.022, 0.008, 0)
+
+[node name="16_water_bottle__base_lobe_001" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=425395361]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006798374, 0.008, -0.020923244)
+
+[node name="16_water_bottle__base_lobe_002" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=123141796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.017798373, 0.008, -0.012931275)
+
+[node name="16_water_bottle__base_lobe_003" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1330390076]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.017798373, 0.008, 0.012931275)
+
+[node name="16_water_bottle__base_lobe_004" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=2048206847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006798374, 0.008, 0.020923244)
+
+[node name="16_water_bottle__cap" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1861374406]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0.215, 0)
+
+[node name="16_water_bottle__cap_grip" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=392941166]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.016, 0.215, 0)
+
+[node name="16_water_bottle__cap_grip_001" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1499859895]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.015692564, 0.215, -0.0031214452)
+
+[node name="16_water_bottle__cap_grip_002" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=183229419]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.014782073, 0.215, -0.006122935)
+
+[node name="16_water_bottle__cap_grip_003" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1271519489]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.013303514, 0.215, -0.008889124)
+
+[node name="16_water_bottle__cap_grip_004" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1284908300]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.0113137085, 0.215, -0.0113137085)
+
+[node name="16_water_bottle__cap_grip_005" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=395712418]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.008889124, 0.215, -0.013303514)
+
+[node name="16_water_bottle__cap_grip_006" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1109827207]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.006122935, 0.215, -0.014782073)
+
+[node name="16_water_bottle__cap_grip_007" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=581230208]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.0031214452, 0.215, -0.015692564)
+
+[node name="16_water_bottle__cap_grip_008" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1002653082]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0.215, -0.016)
+
+[node name="16_water_bottle__cap_grip_009" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1545437942]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.0031214452, 0.215, -0.015692564)
+
+[node name="16_water_bottle__cap_grip_010" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=529064926]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.006122935, 0.215, -0.014782073)
+
+[node name="16_water_bottle__cap_grip_011" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1444784597]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.008889124, 0.215, -0.013303514)
+
+[node name="16_water_bottle__cap_grip_012" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=573822920]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.0113137085, 0.215, -0.0113137085)
+
+[node name="16_water_bottle__cap_grip_013" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1076244890]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.013303514, 0.215, -0.008889124)
+
+[node name="16_water_bottle__cap_grip_014" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=247315765]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.014782073, 0.215, -0.006122935)
+
+[node name="16_water_bottle__cap_grip_015" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1526486344]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.015692564, 0.215, -0.0031214452)
+
+[node name="16_water_bottle__cap_grip_016" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=970017338]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.016, 0.215, 0)
+
+[node name="16_water_bottle__cap_grip_017" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1431015441]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.015692564, 0.215, 0.0031214452)
+
+[node name="16_water_bottle__cap_grip_018" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=686698822]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.014782073, 0.215, 0.006122935)
+
+[node name="16_water_bottle__cap_grip_019" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=874196184]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.013303514, 0.215, 0.008889124)
+
+[node name="16_water_bottle__cap_grip_020" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=928962010]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.0113137085, 0.215, 0.0113137085)
+
+[node name="16_water_bottle__cap_grip_021" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=575035281]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.008889124, 0.215, 0.013303514)
+
+[node name="16_water_bottle__cap_grip_022" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=408102315]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.006122935, 0.215, 0.014782073)
+
+[node name="16_water_bottle__cap_grip_023" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1990250650]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.0031214452, 0.215, 0.015692564)
+
+[node name="16_water_bottle__cap_grip_024" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1984817526]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0.215, 0.016)
+
+[node name="16_water_bottle__cap_grip_025" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1866265928]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.0031214452, 0.215, 0.015692564)
+
+[node name="16_water_bottle__cap_grip_026" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=821163631]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.006122935, 0.215, 0.014782073)
+
+[node name="16_water_bottle__cap_grip_027" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=544321810]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.008889124, 0.215, 0.013303514)
+
+[node name="16_water_bottle__cap_grip_028" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1969889444]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.0113137085, 0.215, 0.0113137085)
+
+[node name="16_water_bottle__cap_grip_029" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=198160145]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.013303514, 0.215, 0.008889124)
+
+[node name="16_water_bottle__cap_grip_030" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1833450247]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.014782073, 0.215, 0.006122935)
+
+[node name="16_water_bottle__cap_grip_031" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=470984474]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.015692564, 0.215, 0.0031214452)
+
+[node name="16_water_bottle__clear_bottle_shell" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1422170388]
+
+[node name="16_water_bottle__printed_blue_label" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1496192371]
+
+[node name="16_water_bottle__seal_ring" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=2081393508]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0.202, 0)
+
+[node name="16_water_bottle__water_volume" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1697377471]
+
+[node name="Batch25" type="MeshInstance3D" parent="WaterBottle" unique_id=1932823364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8, -0.82, 2)
+mesh = ExtResource("31_i2kuw")
+
+[node name="Programme" type="Node3D" parent="." unique_id=278560872]
+transform = Transform3D(0.9887711, 0, -0.14943814, 0, 1, 0, 0.14943814, 0, 0.9887711, 1.6, 0.821, -1.95)
+
+[node name="17_performance_programme" type="Node3D" parent="Programme" unique_id=1712283244]
+metadata/extras = {
+"asset_id": "17_performance_programme",
+"reference": "references/",
+"title_ru": "Программа выступления",
+"units": "metres"
+}
+
+[node name="17_performance_programme__folded_lower_pages" type="MeshInstance3D" parent="Programme/17_performance_programme" unique_id=2019894800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
+
+[node name="17_performance_programme__printed_top_sheet" type="MeshInstance3D" parent="Programme/17_performance_programme" unique_id=689440362]
+
+[node name="Batch26" type="MeshInstance3D" parent="Programme" unique_id=1240511216]
+transform = Transform3D(0.9887711, 0, 0.14943814, 0, 1, 0, -0.14943814, 0, 0.9887711, -1.2906294, -0.821, 2.1672046)
+mesh = ExtResource("32_er7cl")
+
+[node name="Door" type="Node3D" parent="." unique_id=116774976]
+transform = Transform3D(7.54979e-08, 0, -1, 0, 1, 0, 1, 0, 7.54979e-08, 2.94, 0, 0)
+
+[node name="Frame" type="MeshInstance3D" parent="Door" unique_id=1100460511]
+transform = Transform3D(1.3, 0, 0, 0, 2.32, 0, 0, 0, 0.1, 0, 1.16, 0)
+layers = 8
+material_override = SubResource("Trim")
+
+[node name="Leaf" type="MeshInstance3D" parent="Door" unique_id=31274225]
+transform = Transform3D(1.1, 0, 0, 0, 2.2, 0, 0, 0, 0.045, 0, 1.1, 0.065)
+layers = 8
+material_override = ExtResource("9_n4jgn")
+
+[node name="Handle" type="MeshInstance3D" parent="Door" unique_id=393152563]
+transform = Transform3D(0.18, 0, 0, 0, 0.035, 0, 0, 0, 0.07, 0.38, 1.05, 0.13)
+layers = 8
+material_override = ExtResource("18_fjtgi")
+
+[node name="Sign" type="Label3D" parent="Door" unique_id=842848776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.53, 0.065)
+layers = 8
+pixel_size = 0.0025
+modulate = Color(0.95, 0.88, 0.69, 1)
+text = "В ЗАЛ"
+font_size = 40
+outline_size = 6
+
+[node name="Batch27" type="MeshInstance3D" parent="Door" unique_id=1659301652]
+transform = Transform3D(7.54979e-08, 0, 1, 0, 1, 0, -1, 0, 7.54979e-08, -2.2196383e-07, 0, 2.94)
+layers = 8
+mesh = ExtResource("33_ebotu")
+
+[node name="Arrival" type="Marker3D" parent="." unique_id=1689870704]
+transform = Transform3D(7.54979e-08, 0, 1, 0, 1, 0, -1, 0, 7.54979e-08, 1.25, 0.03, 0)
+
+[node name="OverviewCamera" type="Camera3D" parent="." unique_id=1694782481]
+transform = Transform3D(0.10062571, -0.33179444, 0.9379696, 0, 0.9427547, 0.3334871, -0.99492437, -0.033557374, 0.09486536, 5.6, 3.5, 0.6)
+cull_mask = 1048563
+fov = 53.0
+far = 20.0
+
+[node name="Exit" type="Area3D" parent="." unique_id=1240757061]
+transform = Transform3D(7.54979e-08, 0, 1, 0, 1, 0, -1, 0, 7.54979e-08, 2.25, 0.95, 0)
+collision_layer = 0
+script = ExtResource("34_omhsc")
+
+[node name="Reach" type="CollisionShape3D" parent="Exit" unique_id=702622453]
+shape = SubResource("Shape_reach")
+
+[node name="Prompt" type="CanvasLayer" parent="Exit" unique_id=1927067088]
+layer = 2
+
+[node name="Panel" type="PanelContainer" parent="Exit/Prompt" unique_id=543543412]
+visible = false
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -185.0
+offset_top = -112.0
+offset_right = 185.0
+offset_bottom = -63.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Style_prompt")
+
+[node name="Text" type="Label" parent="Exit/Prompt/Panel" unique_id=1493402347]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.7, 1)
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1

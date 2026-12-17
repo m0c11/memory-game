@@ -5,7 +5,7 @@
 ## Где файлы
 
 - `blender/heroine.blend` — редактируемый исходник; текстуры упакованы внутрь. Одежда, лицо, волосы и детали разделены на именованные объекты.
-- `textures/` — исходные PNG-карты цвета, нормалей и metallic/roughness, которые используются материалами.
+- `textures` — исходные PNG-карты цвета, нормалей и metallic/roughness, которые используются материалами.
 - `previews/heroine_three_quarter.png`, `heroine_face.png`, `heroine_back.png` — рендеры Blender.
 - `../../assets/characters/heroine/heroine.glb` — игровая модель со встроенными текстурами и скелетом. При экспорте детали объединены по материалам.
 - `../../scenes/characters/heroine.tscn` — отдельная сцена модели, автоматически играет `idle`.

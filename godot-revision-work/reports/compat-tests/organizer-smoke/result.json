@@ -1,0 +1,10 @@
+{
+  "name": "organizer_smoke",
+  "exit": 0,
+  "pass_lines": 60,
+  "errors": [],
+  "summaries": [
+    "ORGANIZER RESULT 60 checks; failures=[]"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/compat-tests/organizer-smoke/run.log"
+}

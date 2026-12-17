@@ -1,0 +1,12 @@
+{
+  "name": "visual_style_smoke",
+  "exit": 1,
+  "pass_lines": 3,
+  "errors": [
+    "FAIL Night keeps atmosphere without washing out nearby detail"
+  ],
+  "summaries": [
+    "VISUAL STYLE: 4 checks, 1 failures"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/style-green/visual-style-smoke/run.log"
+}

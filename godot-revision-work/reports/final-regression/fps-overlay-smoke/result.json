@@ -1,0 +1,10 @@
+{
+  "name": "fps_overlay_smoke",
+  "exit": 0,
+  "pass_lines": 10,
+  "errors": [],
+  "summaries": [
+    "FPS OVERLAY: 10 checks, 0 failures"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-regression/fps-overlay-smoke/run.log"
+}

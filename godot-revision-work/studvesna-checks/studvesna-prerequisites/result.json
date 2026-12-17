@@ -1,0 +1,10 @@
+{
+  "name": "studvesna_prerequisites",
+  "exit": 0,
+  "pass_lines": 13,
+  "errors": [],
+  "summaries": [
+    "PREREQUISITES: 13 checks, 0 failures"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/studvesna-checks/studvesna-prerequisites/run.log"
+}

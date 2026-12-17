@@ -1,0 +1,10 @@
+{
+  "name": "gift_review_smoke",
+  "exit": 124,
+  "pass_lines": 7,
+  "errors": [
+    "SCRIPT ERROR: Invalid call. Nonexistent function 'append' in base 'Dictionary'."
+  ],
+  "summaries": [],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/compat-tests/gift-review-smoke/run.log"
+}

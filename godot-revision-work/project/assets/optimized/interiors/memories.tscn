@@ -1,0 +1,535 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/memories_0.res" id="1_thbqc"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/memories_1.res" id="2_8v4a5"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/memories_2.res" id="3_yfhwx"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/memories_3.res" id="4_2jmlg"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/memories_4.res" id="5_u7xgs"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/memories_5.res" id="6_k8yto"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/memories_6.res" id="7_hx46g"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/memories_7.res" id="8_ri5n5"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/memories_8.res" id="9_10xg8"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/memories_9.res" id="10_81lpv"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/memories_10.res" id="11_lssi6"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/memories_11.res" id="12_wymd8"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/memories_12.res" id="13_5vev5"]
+
+[sub_resource type="BoxShape3D" id="Shape_bag"]
+size = Vector3(0.74, 0.43, 0.4)
+
+[node name="Memories" type="Node3D" unique_id=582070083]
+
+[node name="SportsBag" type="StaticBody3D" parent="." unique_id=1001429589]
+transform = Transform3D(0.9553365, 0, 0.29552022, 0, 1, 0, -0.29552022, 0, 0.9553365, -6.9, 0, -0.8)
+
+[node name="Model" type="Node3D" parent="SportsBag" unique_id=1017915815]
+
+[node name="14_red_sports_bag" type="Node3D" parent="SportsBag/Model" unique_id=1440690479]
+metadata/extras = {
+"asset_id": "14_red_sports_bag",
+"reference": "references/",
+"title_ru": "Красная спортивная сумка",
+"units": "metres"
+}
+
+[node name="14_red_sports_bag__carry_handle" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1135195691]
+
+[node name="14_red_sports_bag__carry_handle_001" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1312795144]
+
+[node name="14_red_sports_bag__end_pocket" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=19286055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.155, 0)
+
+[node name="14_red_sports_bag__end_pocket_001" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1604134789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27, 0.155, 0)
+
+[node name="14_red_sports_bag__handle_anchor" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=2127612913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.238, 0.151)
+
+[node name="14_red_sports_bag__handle_anchor_001" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1375692074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.238, 0.151)
+
+[node name="14_red_sports_bag__loose_shoulder_strap" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=2085819884]
+
+[node name="14_red_sports_bag__pocket_piping" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=493583224]
+
+[node name="14_red_sports_bag__pocket_piping_001" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=826476023]
+
+[node name="14_red_sports_bag__red_handle_grip" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1105495473]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.417, 0.085)
+
+[node name="14_red_sports_bag__reinforced_bottom" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=891703750]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.035, 0)
+
+[node name="14_red_sports_bag__shoulder_pad" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=484135344]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.033, 0.22)
+
+[node name="14_red_sports_bag__soft_canvas_body" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1123636440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.157, 0)
+
+[node name="14_red_sports_bag__strap_ring" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=2065431875]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.3, 0.24, 0)
+
+[node name="14_red_sports_bag__strap_ring_001" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1195689482]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.3, 0.24, 0)
+
+[node name="14_red_sports_bag__strap_rivet" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=733780411]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.163, 0.075, 0.15)
+
+[node name="14_red_sports_bag__strap_rivet_001" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1342984279]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.163, 0.225, 0.15)
+
+[node name="14_red_sports_bag__strap_rivet_002" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1937623145]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, -0.163, 0.075, -0.15)
+
+[node name="14_red_sports_bag__strap_rivet_003" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=270712764]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, -0.163, 0.225, -0.15)
+
+[node name="14_red_sports_bag__strap_rivet_004" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1304827424]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.163, 0.075, 0.15)
+
+[node name="14_red_sports_bag__strap_rivet_005" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=946703848]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.163, 0.225, 0.15)
+
+[node name="14_red_sports_bag__strap_rivet_006" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=807221694]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0.163, 0.075, -0.15)
+
+[node name="14_red_sports_bag__strap_rivet_007" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=28875221]
+transform = Transform3D(-1, -8.7422784e-08, -8.7422784e-08, 8.7422784e-08, 0, -1, 8.7422784e-08, -1, 0, 0.163, 0.225, -0.15)
+
+[node name="14_red_sports_bag__top_zipper" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1682213343]
+
+[node name="14_red_sports_bag__webbing_band" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1078950116]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.163, 0.152, 0.144)
+
+[node name="14_red_sports_bag__webbing_band_001" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=533669950]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.163, 0.152, -0.144)
+
+[node name="14_red_sports_bag__webbing_band_002" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1428386545]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.163, 0.152, 0.144)
+
+[node name="14_red_sports_bag__webbing_band_003" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=654988528]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.163, 0.152, -0.144)
+
+[node name="14_red_sports_bag__zipper_pull" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=107539610]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.313, 0.009)
+
+[node name="14_red_sports_bag__zipper_teeth" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=960938556]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_001" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1340605109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2105, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_002" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1785411242]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.201, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_003" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=450445511]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1915, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_004" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1331924554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.182, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_005" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1165315400]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1725, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_006" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=809157725]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.163, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_007" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=876093600]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1535, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_008" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1661713726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.144, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_009" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1976708305]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1345, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_010" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=426396352]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.125, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_011" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1785010128]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1155, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_012" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=737113694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.106, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_013" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1578538923]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0965, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_014" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=511766446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.087, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_015" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1946681901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0775, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_016" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1702358202]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.068, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_017" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=2133559861]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0585, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_018" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=41884901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.049, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_019" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1852158000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0395, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_020" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1035379189]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.03, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_021" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=474014372]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0205, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_022" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=488177131]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.011, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_023" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1076082440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0015, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_024" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=947945307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_025" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1603477106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0175, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_026" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1373310770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.027, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_027" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1343436493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0365, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_028" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=686512964]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.046, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_029" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=345990286]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0555, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_030" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1688731019]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.065, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_031" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=625065087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0745, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_032" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1734249065]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.084, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_033" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=869481652]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0935, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_034" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=691489297]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.103, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_035" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=272802427]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1125, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_036" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=9996465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.122, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_037" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1974094133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1315, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_038" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1595373987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.141, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_039" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1486285677]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1505, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_040" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1892669152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_041" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=2006330205]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1695, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_042" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=28626406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.179, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_043" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1999232802]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1885, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_044" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=2127736039]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.198, 0.307, 0)
+
+[node name="14_red_sports_bag__zipper_teeth_045" type="MeshInstance3D" parent="SportsBag/Model/14_red_sports_bag" unique_id=1687224034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2075, 0.307, 0)
+
+[node name="Collision" type="CollisionShape3D" parent="SportsBag" unique_id=1966598474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.215, 0)
+shape = SubResource("Shape_bag")
+
+[node name="Batch0" type="MeshInstance3D" parent="SportsBag" unique_id=1746573034]
+transform = Transform3D(0.9553364, 0, -0.2955202, 0, 1, 0, 0.2955202, 0, 0.9553364, 6.355405, 0, 2.8033583)
+mesh = ExtResource("1_thbqc")
+
+[node name="Batch1" type="MeshInstance3D" parent="SportsBag" unique_id=2141000392]
+transform = Transform3D(0.9553364, 0, -0.2955202, 0, 1, 0, 0.2955202, 0, 0.9553364, 6.355405, 0, 2.8033583)
+mesh = ExtResource("2_8v4a5")
+
+[node name="Batch2" type="MeshInstance3D" parent="SportsBag" unique_id=127491134]
+transform = Transform3D(0.9553364, 0, -0.2955202, 0, 1, 0, 0.2955202, 0, 0.9553364, 6.355405, 0, 2.8033583)
+mesh = ExtResource("3_yfhwx")
+
+[node name="Batch3" type="MeshInstance3D" parent="SportsBag" unique_id=843771310]
+transform = Transform3D(0.9553364, 0, -0.2955202, 0, 1, 0, 0.2955202, 0, 0.9553364, 6.355405, 0, 2.8033583)
+mesh = ExtResource("4_2jmlg")
+
+[node name="Batch4" type="MeshInstance3D" parent="SportsBag" unique_id=350295750]
+transform = Transform3D(0.9553364, 0, -0.2955202, 0, 1, 0, 0.2955202, 0, 0.9553364, 6.355405, 0, 2.8033583)
+mesh = ExtResource("5_u7xgs")
+
+[node name="Batch5" type="MeshInstance3D" parent="SportsBag" unique_id=526451456]
+transform = Transform3D(0.9553364, 0, -0.2955202, 0, 1, 0, 0.2955202, 0, 0.9553364, 6.355405, 0, 2.8033583)
+mesh = ExtResource("6_k8yto")
+
+[node name="Batch6" type="MeshInstance3D" parent="SportsBag" unique_id=1838463188]
+transform = Transform3D(0.9553364, 0, -0.2955202, 0, 1, 0, 0.2955202, 0, 0.9553364, 6.355405, 0, 2.8033583)
+mesh = ExtResource("7_hx46g")
+
+[node name="Batch7" type="MeshInstance3D" parent="SportsBag" unique_id=775476720]
+transform = Transform3D(0.9553364, 0, -0.2955202, 0, 1, 0, 0.2955202, 0, 0.9553364, 6.355405, 0, 2.8033583)
+mesh = ExtResource("8_ri5n5")
+
+[node name="Kneepads" type="Node3D" parent="." unique_id=675676860]
+transform = Transform3D(0.921061, 0, -0.38941833, 0, 1, 0, 0.38941833, 0, 0.921061, -6.1, 0, -0.7)
+
+[node name="15_kneepads_pair" type="Node3D" parent="Kneepads" unique_id=670368913]
+metadata/extras = {
+"asset_id": "15_kneepads_pair",
+"reference": "references/",
+"title_ru": "Парные танцевальные наколенники",
+"units": "metres"
+}
+
+[node name="15_kneepads_pair__neoprene_sleeve" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=1018048548]
+transform = Transform3D(0.9950042, 0, -0.06489166, 0, 1, 0, 0.099833325, 0, 0.6467527, -0.1, 0, 0)
+
+[node name="15_kneepads_pair__neoprene_sleeve_001" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=1316726087]
+transform = Transform3D(0.9950042, 0, 0.06489166, 0, 1, 0, -0.099833325, 0, 0.6467527, 0.1, 0, 0)
+
+[node name="15_kneepads_pair__oval_front_padding" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=2093382452]
+transform = Transform3D(0.9950042, 0, -0.099833325, 0, 1, 0, 0.099833325, 0, 0.9950042, -0.10459234, 0.105, 0.04577019)
+
+[node name="15_kneepads_pair__oval_front_padding_001" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=895736672]
+transform = Transform3D(0.9950042, 0, 0.099833325, 0, 1, 0, -0.099833325, 0, 0.9950042, 0.10459234, 0.105, 0.04577019)
+
+[node name="15_kneepads_pair__sewn_pad_outline" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=1177587851]
+transform = Transform3D(0.9950042, 0, -0.099833325, 0, 1, 0, 0.099833325, 0, 0.9950042, -0.1, 0, 0)
+
+[node name="15_kneepads_pair__sewn_pad_outline_001" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=900852273]
+transform = Transform3D(0.9950042, 0, 0.099833325, 0, 1, 0, -0.099833325, 0, 0.9950042, 0.1, 0, 0)
+
+[node name="15_kneepads_pair__velcro_tab" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=1282399259]
+transform = Transform3D(0.9950042, 0, -0.099833325, 0, 1, 0, 0.099833325, 0, 0.9950042, -0.17802298, 0.04, 0.036392517)
+
+[node name="15_kneepads_pair__velcro_tab_001" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=229045911]
+transform = Transform3D(0.9950042, 0, -0.099833325, 0, 1, 0, 0.099833325, 0, 0.9950042, -0.030762358, 0.04, 0.051167853)
+
+[node name="15_kneepads_pair__velcro_tab_002" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=12276958]
+transform = Transform3D(0.9950042, 0, -0.099833325, 0, 1, 0, 0.099833325, 0, 0.9950042, -0.17802298, 0.164, 0.036392517)
+
+[node name="15_kneepads_pair__velcro_tab_003" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=1102914344]
+transform = Transform3D(0.9950042, 0, -0.099833325, 0, 1, 0, 0.099833325, 0, 0.9950042, -0.030762358, 0.164, 0.051167853)
+
+[node name="15_kneepads_pair__velcro_tab_004" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=1070316409]
+transform = Transform3D(0.9950042, 0, 0.099833325, 0, 1, 0, -0.099833325, 0, 0.9950042, 0.030762358, 0.04, 0.051167853)
+
+[node name="15_kneepads_pair__velcro_tab_005" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=610801836]
+transform = Transform3D(0.9950042, 0, 0.099833325, 0, 1, 0, -0.099833325, 0, 0.9950042, 0.17802298, 0.04, 0.036392517)
+
+[node name="15_kneepads_pair__velcro_tab_006" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=810419100]
+transform = Transform3D(0.9950042, 0, 0.099833325, 0, 1, 0, -0.099833325, 0, 0.9950042, 0.030762358, 0.164, 0.051167853)
+
+[node name="15_kneepads_pair__velcro_tab_007" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=1705398445]
+transform = Transform3D(0.9950042, 0, 0.099833325, 0, 1, 0, -0.099833325, 0, 0.9950042, 0.17802298, 0.164, 0.036392517)
+
+[node name="15_kneepads_pair__velcro_wing" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=1239758806]
+transform = Transform3D(0.9950042, 0, -0.099833325, 0, 1, 0, 0.099833325, 0, 0.9950042, -0.16109459, 0.04, -0.0021098158)
+
+[node name="15_kneepads_pair__velcro_wing_001" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=304817664]
+transform = Transform3D(0.9950042, 0, -0.099833325, 0, 1, 0, 0.099833325, 0, 0.9950042, -0.039704077, 0.04, 0.010069849)
+
+[node name="15_kneepads_pair__velcro_wing_002" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=2052163516]
+transform = Transform3D(0.9950042, 0, -0.099833325, 0, 1, 0, 0.099833325, 0, 0.9950042, -0.16109459, 0.164, -0.0021098158)
+
+[node name="15_kneepads_pair__velcro_wing_003" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=949338632]
+transform = Transform3D(0.9950042, 0, -0.099833325, 0, 1, 0, 0.099833325, 0, 0.9950042, -0.039704077, 0.164, 0.010069849)
+
+[node name="15_kneepads_pair__velcro_wing_004" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=1697158781]
+transform = Transform3D(0.9950042, 0, 0.099833325, 0, 1, 0, -0.099833325, 0, 0.9950042, 0.039704077, 0.04, 0.010069849)
+
+[node name="15_kneepads_pair__velcro_wing_005" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=715273879]
+transform = Transform3D(0.9950042, 0, 0.099833325, 0, 1, 0, -0.099833325, 0, 0.9950042, 0.16109459, 0.04, -0.0021098158)
+
+[node name="15_kneepads_pair__velcro_wing_006" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=1122174511]
+transform = Transform3D(0.9950042, 0, 0.099833325, 0, 1, 0, -0.099833325, 0, 0.9950042, 0.039704077, 0.164, 0.010069849)
+
+[node name="15_kneepads_pair__velcro_wing_007" type="MeshInstance3D" parent="Kneepads/15_kneepads_pair" unique_id=1459105037]
+transform = Transform3D(0.9950042, 0, 0.099833325, 0, 1, 0, -0.099833325, 0, 0.9950042, 0.16109459, 0.164, -0.0021098158)
+
+[node name="Batch8" type="MeshInstance3D" parent="Kneepads" unique_id=847915215]
+transform = Transform3D(0.921061, 0, 0.38941833, 0, 1, 0, -0.38941833, 0, 0.921061, 5.891065, 0, -1.7307091)
+mesh = ExtResource("9_10xg8")
+
+[node name="Batch9" type="MeshInstance3D" parent="Kneepads" unique_id=1183337719]
+transform = Transform3D(0.921061, 0, 0.38941833, 0, 1, 0, -0.38941833, 0, 0.921061, 5.891065, 0, -1.7307091)
+mesh = ExtResource("10_81lpv")
+
+[node name="Batch10" type="MeshInstance3D" parent="Kneepads" unique_id=1650408684]
+transform = Transform3D(0.921061, 0, 0.38941833, 0, 1, 0, -0.38941833, 0, 0.921061, 5.891065, 0, -1.7307091)
+mesh = ExtResource("11_lssi6")
+
+[node name="WaterBottle" type="Node3D" parent="." unique_id=1970439443]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.45, 0, -0.9)
+
+[node name="16_water_bottle" type="Node3D" parent="WaterBottle" unique_id=1604085234]
+metadata/extras = {
+"asset_id": "16_water_bottle",
+"reference": "references/",
+"title_ru": "Бутылка воды",
+"units": "metres"
+}
+
+[node name="16_water_bottle__base_lobe" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=719519745]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.022, 0.008, 0)
+
+[node name="16_water_bottle__base_lobe_001" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=425395361]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006798374, 0.008, -0.020923244)
+
+[node name="16_water_bottle__base_lobe_002" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=123141796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.017798373, 0.008, -0.012931275)
+
+[node name="16_water_bottle__base_lobe_003" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1330390076]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.017798373, 0.008, 0.012931275)
+
+[node name="16_water_bottle__base_lobe_004" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=2048206847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006798374, 0.008, 0.020923244)
+
+[node name="16_water_bottle__cap" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1861374406]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0.215, 0)
+
+[node name="16_water_bottle__cap_grip" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=392941166]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.016, 0.215, 0)
+
+[node name="16_water_bottle__cap_grip_001" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1499859895]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.015692564, 0.215, -0.0031214452)
+
+[node name="16_water_bottle__cap_grip_002" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=183229419]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.014782073, 0.215, -0.006122935)
+
+[node name="16_water_bottle__cap_grip_003" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1271519489]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.013303514, 0.215, -0.008889124)
+
+[node name="16_water_bottle__cap_grip_004" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1284908300]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.0113137085, 0.215, -0.0113137085)
+
+[node name="16_water_bottle__cap_grip_005" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=395712418]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.008889124, 0.215, -0.013303514)
+
+[node name="16_water_bottle__cap_grip_006" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1109827207]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.006122935, 0.215, -0.014782073)
+
+[node name="16_water_bottle__cap_grip_007" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=581230208]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.0031214452, 0.215, -0.015692564)
+
+[node name="16_water_bottle__cap_grip_008" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1002653082]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0.215, -0.016)
+
+[node name="16_water_bottle__cap_grip_009" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1545437942]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.0031214452, 0.215, -0.015692564)
+
+[node name="16_water_bottle__cap_grip_010" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=529064926]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.006122935, 0.215, -0.014782073)
+
+[node name="16_water_bottle__cap_grip_011" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1444784597]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.008889124, 0.215, -0.013303514)
+
+[node name="16_water_bottle__cap_grip_012" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=573822920]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.0113137085, 0.215, -0.0113137085)
+
+[node name="16_water_bottle__cap_grip_013" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1076244890]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.013303514, 0.215, -0.008889124)
+
+[node name="16_water_bottle__cap_grip_014" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=247315765]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.014782073, 0.215, -0.006122935)
+
+[node name="16_water_bottle__cap_grip_015" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1526486344]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.015692564, 0.215, -0.0031214452)
+
+[node name="16_water_bottle__cap_grip_016" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=970017338]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.016, 0.215, 0)
+
+[node name="16_water_bottle__cap_grip_017" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1431015441]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.015692564, 0.215, 0.0031214452)
+
+[node name="16_water_bottle__cap_grip_018" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=686698822]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.014782073, 0.215, 0.006122935)
+
+[node name="16_water_bottle__cap_grip_019" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=874196184]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.013303514, 0.215, 0.008889124)
+
+[node name="16_water_bottle__cap_grip_020" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=928962010]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.0113137085, 0.215, 0.0113137085)
+
+[node name="16_water_bottle__cap_grip_021" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=575035281]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.008889124, 0.215, 0.013303514)
+
+[node name="16_water_bottle__cap_grip_022" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=408102315]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.006122935, 0.215, 0.014782073)
+
+[node name="16_water_bottle__cap_grip_023" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1990250650]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.0031214452, 0.215, 0.015692564)
+
+[node name="16_water_bottle__cap_grip_024" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1984817526]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0.215, 0.016)
+
+[node name="16_water_bottle__cap_grip_025" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1866265928]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.0031214452, 0.215, 0.015692564)
+
+[node name="16_water_bottle__cap_grip_026" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=821163631]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.006122935, 0.215, 0.014782073)
+
+[node name="16_water_bottle__cap_grip_027" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=544321810]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.008889124, 0.215, 0.013303514)
+
+[node name="16_water_bottle__cap_grip_028" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1969889444]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.0113137085, 0.215, 0.0113137085)
+
+[node name="16_water_bottle__cap_grip_029" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=198160145]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.013303514, 0.215, 0.008889124)
+
+[node name="16_water_bottle__cap_grip_030" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1833450247]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.014782073, 0.215, 0.006122935)
+
+[node name="16_water_bottle__cap_grip_031" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=470984474]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.015692564, 0.215, 0.0031214452)
+
+[node name="16_water_bottle__clear_bottle_shell" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1422170388]
+
+[node name="16_water_bottle__printed_blue_label" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1496192371]
+
+[node name="16_water_bottle__seal_ring" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=2081393508]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0.202, 0)
+
+[node name="16_water_bottle__water_volume" type="MeshInstance3D" parent="WaterBottle/16_water_bottle" unique_id=1697377471]
+
+[node name="Batch11" type="MeshInstance3D" parent="WaterBottle" unique_id=1679232662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.45, 0, 0.9)
+mesh = ExtResource("12_wymd8")
+
+[node name="ProgrammeOnStage" type="Node3D" parent="." unique_id=340819180]
+transform = Transform3D(0.921061, 0, 0.38941833, 0, 1, 0, -0.38941833, 0, 0.921061, -4.25, 0.734, -3.1)
+
+[node name="17_performance_programme" type="Node3D" parent="ProgrammeOnStage" unique_id=1712283244]
+metadata/extras = {
+"asset_id": "17_performance_programme",
+"reference": "references/",
+"title_ru": "Программа выступления",
+"units": "metres"
+}
+
+[node name="17_performance_programme__folded_lower_pages" type="MeshInstance3D" parent="ProgrammeOnStage/17_performance_programme" unique_id=2019894800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
+
+[node name="17_performance_programme__printed_top_sheet" type="MeshInstance3D" parent="ProgrammeOnStage/17_performance_programme" unique_id=689440362]
+
+[node name="Batch12" type="MeshInstance3D" parent="ProgrammeOnStage" unique_id=2022505721]
+transform = Transform3D(0.921061, 0, -0.38941833, 0, 1, 0, 0.38941833, 0, 0.921061, 2.707312, -0.734, 4.510317)
+mesh = ExtResource("13_5vev5")

@@ -1,0 +1,10 @@
+{
+  "name": "render_settings_smoke",
+  "exit": 0,
+  "pass_lines": 7,
+  "errors": [],
+  "summaries": [
+    "RENDER SETTINGS: 7 checks, 0 failures"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/render-settings-smoke/run.log"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "journey_smoke",
+  "exit": 2,
+  "pass_lines": 0,
+  "errors": [
+    "ERROR: Run with XDG_DATA_HOME=/tmp/journey-smoke/data"
+  ],
+  "summaries": [],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/full-regression/journey-smoke/run.log"
+}

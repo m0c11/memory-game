@@ -1,0 +1,10 @@
+{
+  "name": "venevitino_batch_smoke",
+  "exit": 0,
+  "pass_lines": 23,
+  "errors": [],
+  "summaries": [
+    "VENEVITINO BATCH RESULT 23 checks; failures=[]"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/full-regression/venevitino-batch-smoke/run.log"
+}

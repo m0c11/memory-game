@@ -1,0 +1,22 @@
+[
+  {
+    "name": "chapter_briefing_smoke",
+    "exit": 0,
+    "pass_lines": 34,
+    "errors": [],
+    "summaries": [
+      "CHAPTER BRIEFINGS: 34 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/briefing-layout-green/chapter-briefing-smoke/run.log"
+  },
+  {
+    "name": "briefing_flow_smoke",
+    "exit": 0,
+    "pass_lines": 5,
+    "errors": [],
+    "summaries": [
+      "AUTOMATIC BRIEFING: 5 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/briefing-layout-green/briefing-flow-smoke/run.log"
+  }
+]

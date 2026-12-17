@@ -1,0 +1,1487 @@
+[
+  {
+    "path": "docs/PERFORMANCE_REVISION.md",
+    "before_sha256": null,
+    "after_sha256": "2dcfb76d0452dba67884a1e3e05e7e83305694915a055f98522fb26e3dc977ae"
+  },
+  {
+    "path": "tests/fps_overlay_smoke.gd",
+    "before_sha256": "c2f5421ee8bcd2f70ef5a124543bea27b930479275f422ebb963c1c331b13c49",
+    "after_sha256": "16191f9a3b6968d5667ee6519da9101a12a42dd073c129fe663974a03638dde1"
+  },
+  {
+    "path": "tests/fps_overlay_smoke.gd.uid",
+    "before_sha256": null,
+    "after_sha256": "2908bed8dcb0223c96e2744f67580d4af3f2159448f994644df15d33d2e28b3b"
+  },
+  {
+    "path": "tests/mesh_lod_smoke.gd.uid",
+    "before_sha256": null,
+    "after_sha256": "afdf7c66857404772b2dc1b9f5403e52666687758ca73572f8a70a5e914899aa"
+  },
+  {
+    "path": "tests/venevitino_batch_smoke.gd",
+    "before_sha256": "5372329d67d6c68a5f2876749a96f7e45b1ac8656233069d3c2470a668347c45",
+    "after_sha256": "9f4dbed7cc6da7a1dd4e6d676b7d8bafda2fd5f9782bb1093a5effa869171875"
+  },
+  {
+    "path": "tests/static_batches_smoke.gd",
+    "before_sha256": "3a504350858980e2d617866d55ff05a397b134b83c364fdeababcc9bc4d7a4fa",
+    "after_sha256": "6208db88a844c06fca12392709323f7887e2d99cda954aa57001dd953b91e97e"
+  },
+  {
+    "path": "tests/venevitino_batch_smoke.gd.uid",
+    "before_sha256": null,
+    "after_sha256": "e164538bab076e173a71fb6e14371e8a991b364163d29459915b3a174cd1b2c9"
+  },
+  {
+    "path": "tests/render_settings_smoke.gd.uid",
+    "before_sha256": null,
+    "after_sha256": "d50037f60f41342ce269228019e1c0569688b382a00e31e5d23a933694540560"
+  },
+  {
+    "path": "tests/static_batches_smoke.gd.uid",
+    "before_sha256": null,
+    "after_sha256": "ecb647730316c7c4b751fd6bc82f58f9b87fba7775fa8002a798b3f4d1d299da"
+  },
+  {
+    "path": "tests/interior_visibility_smoke.gd.uid",
+    "before_sha256": null,
+    "after_sha256": "b560e970225ce0c72a1517b94976c53ce385cb77493fc743a604f2f59fd63d8a"
+  },
+  {
+    "path": "scripts/interior_visibility.gd.uid",
+    "before_sha256": null,
+    "after_sha256": "925dcb0d523b439f50d5302308bdd3352062fc826d9c71747616fa3b6e676ab0"
+  },
+  {
+    "path": "scripts/menu/fps_overlay.gd.uid",
+    "before_sha256": null,
+    "after_sha256": "06a284d579451745633137a91e43cfdaaac53732c312f1422b3d11bab4982685"
+  },
+  {
+    "path": "scenes/levels/auditorium.tscn",
+    "before_sha256": "8ea220c2b765e6b2884bf7d8a24b57827c98f06f6a2ecfeb6b080171ae8a4a4a",
+    "after_sha256": "0950eb33142d7fb6da7a2b89b87fb179fd12cdc34d2f60ccc3e6a0492c79e64a"
+  },
+  {
+    "path": "scenes/venevitino/west_cabins.tscn",
+    "before_sha256": "97fa2efc0290cdad73595a098b78af27c3a056f13f3f546da9dcd5e4dc71009e",
+    "after_sha256": "21344884ffd96762cadaf39cd0811ef37d9bb4bcc6c8d4425c0537e953eca530"
+  },
+  {
+    "path": "scenes/venevitino/level.tscn",
+    "before_sha256": "65154b03d9856501783d81e3404f14a609cd644955517113144b564fb4d16ddf",
+    "after_sha256": "ec59ceda72facd5fc7a36a8ad039ed6f11c5589f2d1ef4c649e6317039154ccb"
+  },
+  {
+    "path": "scenes/venevitino/east_cabins.tscn",
+    "before_sha256": "df114ca2a6cfee122b1cdc73229dbe3e71b0d15d3f46af8e08237ed8502f47c0",
+    "after_sha256": "25b8c5a8ec968fc62818e46f1e2952aa01e9017e6d337b6d2d051a71002ee6f3"
+  },
+  {
+    "path": "art/performance/batch_venevitino.gd",
+    "before_sha256": "163d59c7f54b75abdca170d79b962607f12c886439acf3d04beff5da7bde0b6c",
+    "after_sha256": "e405a80606624e2b9dc122d775cba4fdc477be4a7da01fdf5ca97f982af4809a"
+  },
+  {
+    "path": "art/performance/batch_static_details.gd",
+    "before_sha256": "5bd523fc3bb758bb4e782dd5af2a9cff976ebd35054b8d3c6e6136068cbe9bf7",
+    "after_sha256": "4ba09458fe9eba3500d2d010d54025041f8e8bfe6bf93dc2fac440f5b50fe28a"
+  },
+  {
+    "path": "art/performance/material_key.gd",
+    "before_sha256": null,
+    "after_sha256": "4394a1264d991d0d6e5b0d66c010fa5a57bafc67f87e9ab2f60050cc17aeb2fb"
+  },
+  {
+    "path": "assets/lighting/auditorium_details.lmbake",
+    "before_sha256": "6ff6fe8252613e183c82043744e1728a8b6d7fd886b810f76f02d7c3654adf04",
+    "after_sha256": "38486ed8ea724405439b48975dab0820829f191f4088c2765fc7faeb4f483dc4"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_4.res",
+    "before_sha256": null,
+    "after_sha256": "be97302cf9b95560599265bca662cfddbfa53e1488e0dbac0cdadcc3fb9b4bc2"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_45.res",
+    "before_sha256": null,
+    "after_sha256": "b931d704912ff1e3273353e636f650d47d36b346e6322cd26568c42798c8af9b"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_20.res",
+    "before_sha256": null,
+    "after_sha256": "cbb0c8c0c105de5935972fe2bb3604d92693a161c467c4ceedc2e93c79444d97"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_13.res",
+    "before_sha256": null,
+    "after_sha256": "8761b5b597642e1e391f5bbf18b1029af5f55765b81f663334e88e6665c22220"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_37.res",
+    "before_sha256": null,
+    "after_sha256": "1f9b6ff3bdda53e8f330bef102def1847da8a6b33955f9949c5446c9053500b4"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_16.res",
+    "before_sha256": null,
+    "after_sha256": "dcd4bba3c31d78ce29c91d6f34dc145ac5d856a461dcc07c72145d42fc570226"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_7.res",
+    "before_sha256": null,
+    "after_sha256": "25e9fc5dcbdd774d6dd5e2161af1a2b87ad8f5a4774e79380afc27da146eab7d"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_27.res",
+    "before_sha256": null,
+    "after_sha256": "f78100d87217a49a9ebdca872ce07256ac4f2440932bab214f8b8e8640a70817"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_3.res",
+    "before_sha256": null,
+    "after_sha256": "c582303db12689e5ffed29106f3f7faf9342df8b66fe44ff5e1b3ad6aafa9904"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_28.res",
+    "before_sha256": null,
+    "after_sha256": "9ab2c83696dc1225c4c6555db8a67495e09bc5463900e3f87597cf77dea17e25"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_24.res",
+    "before_sha256": null,
+    "after_sha256": "bacb5099d02276b7abc0ba0eeb6bae31a573a375324c11cdcf32a1ed1c31a5d5"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_3.res",
+    "before_sha256": "44f65235e6969ec194f5b4450f6bce76df48f06f279098ef0bf7a5459e36fbc8",
+    "after_sha256": "bf6aa791c9d2e6ecde3cc537f31c4b621183671defec6b87d6b19a39ee9e72f4"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_34.res",
+    "before_sha256": null,
+    "after_sha256": "60d9a685805df05167d98c9c24cf311b164ec5bda26e22201533f4ad883dae87"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_15.res",
+    "before_sha256": null,
+    "after_sha256": "36f3a1ed147d683937dea36c2e572edf6d433e7e5f1d29dfa58081720341c603"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_0.res",
+    "before_sha256": "b99624cf87ff4a102637e48ae25f84e67c7435ab6bcff02be12fcdb7e7820fe0",
+    "after_sha256": "29567066d1be75c6589a67a22ce1f4180c238d6cf58c2a2f026790e0e9a5c172"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_11.res",
+    "before_sha256": null,
+    "after_sha256": "333a2cf07e5169fa3768d3b6b31be2b32da51b3247c899c14e490358f75b121e"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_19.res",
+    "before_sha256": null,
+    "after_sha256": "687453b5e3d56cb0da2bee61201763e3f1879197e5d2bb8c6fecd43a3de34b13"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_22.res",
+    "before_sha256": null,
+    "after_sha256": "150e9aae81a2e6b033e80f6d16e996047a8c49df0c11391d4d50f5e8e83f521e"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_7.res",
+    "before_sha256": null,
+    "after_sha256": "e294985b36932fd604ad31432d57ed1a4b5eb23be79f8b08c674b6861a54a982"
+  },
+  {
+    "path": "assets/optimized/interiors/memories_11.res",
+    "before_sha256": null,
+    "after_sha256": "9bb8f3c6a63d428e97d1ecb4e2915f46d6d82c9911717b850f84e99627f8b2f0"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_2.res",
+    "before_sha256": null,
+    "after_sha256": "f2379e30dc7239efda353511ab15a840288f6fe8ce3414791b76be50eccf9026"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_37.res",
+    "before_sha256": null,
+    "after_sha256": "30a773ea2496caf16eebb78a83b91afee7f637962d5b0d3cdad96ad5d6f2b989"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_33.res",
+    "before_sha256": null,
+    "after_sha256": "66e7e1ef8341f0306817eef53a1d3413f7d229ee0ff0a8fc631fb3c162bd6d39"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_20.res",
+    "before_sha256": null,
+    "after_sha256": "935439a956ebba933ef286e29d9b92ed09e2c5162d6dd9d8ce82eb13f9c834fc"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_19.res",
+    "before_sha256": null,
+    "after_sha256": "f48b23edfbe121d0a758d711cd0a888dd285ab0ed4e1df4fff67f007031a1dd0"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_6.res",
+    "before_sha256": null,
+    "after_sha256": "b27197e00f2ededa97be828256d75381bf5dafddf1549315013d46a2240029e1"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_24.res",
+    "before_sha256": null,
+    "after_sha256": "ddc8b6b1670f1e53a87eef6b626da1f83dbe8a470639a5db13903ba9cd713d8c"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_0.res",
+    "before_sha256": null,
+    "after_sha256": "6121a0ab18289d9fb5ca96ba15014116db688ab0aab8830e3c383a04dcc21616"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_18.res",
+    "before_sha256": null,
+    "after_sha256": "5f96ae30c5b841d5918cbd67f0bfe8e6e07d60efc906edb27280314ba0ae6361"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_9.res",
+    "before_sha256": null,
+    "after_sha256": "add3c3875a90b8c59add53d001e6f6efacb5d2f1ba4e4f8c8150be3692acbe50"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_25.res",
+    "before_sha256": null,
+    "after_sha256": "14110b23e87633d25022c04f346f182b96c51b53bc182c7f4a42df3ffbf4326e"
+  },
+  {
+    "path": "assets/optimized/interiors/memories_6.res",
+    "before_sha256": null,
+    "after_sha256": "e7d3821e98dbbcb4eaaf0e38627f319e16dfd835e8b18012f52dddd1315fb804"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_14.res",
+    "before_sha256": null,
+    "after_sha256": "5c92cc8211a63a8bb9f02c3f529eed68ed781a81235cfd2161e4b83d173b1be9"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_41.res",
+    "before_sha256": null,
+    "after_sha256": "ea2a9cfed6f9933e298b7587ec90c852da73119f79b66c8d2cda7f94140d5d8c"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_28.res",
+    "before_sha256": null,
+    "after_sha256": "04a9ed1e8c7b26c8233ad72b3c417c084947a924f5c7ad5e4d7e15647ebaa06f"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_35.res",
+    "before_sha256": null,
+    "after_sha256": "cf1216878d5e83d436bf1a21f4db843f20cb93b6607e3e2e3e473b9d7355c5e4"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_1.res",
+    "before_sha256": "20d27c6c0d68cbe8af8dee75b4fb23c648e5706c30e97f3fd95af5d26c10469a",
+    "after_sha256": "18b1552c52686bf2e194331dab83f82d027ba9a40026ce9ada4009afe48a745b"
+  },
+  {
+    "path": "assets/optimized/interiors/stage_props_3.res",
+    "before_sha256": null,
+    "after_sha256": "d1732d9ee03f384f90e14d8efed2df9b7e7201a42e2c83c86e104bd3e29ef88a"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_47.res",
+    "before_sha256": null,
+    "after_sha256": "4621d0f849dcd7ef3b38e7d3a009c17416bfbf495031aac63461cd932b16923d"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_21.res",
+    "before_sha256": null,
+    "after_sha256": "1698847d73930493a74ca7ed78d29c3a8a0f9d4aff0a3670343f3a0d188c3188"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_0.res",
+    "before_sha256": null,
+    "after_sha256": "4484981e03ec1cf5362eadff7267a36b61f312045c8a00ca1d3ce47ea44c6c6e"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_18.res",
+    "before_sha256": null,
+    "after_sha256": "8905c793ff73dba1ba2b3dd5568fcbb1ad553f691febd3f4774d9ddb0a222f8e"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_13.res",
+    "before_sha256": null,
+    "after_sha256": "3fb030b5e03e807420820893815a0a14df5edd5f8ae914e8e634b4e8f78aa7a1"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_5.res",
+    "before_sha256": null,
+    "after_sha256": "5f65bdff471c41e28956ff5674efef3e4d8e38c1b4abb25508d26899c5873d65"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_8.res",
+    "before_sha256": null,
+    "after_sha256": "5de920de55022523a46ad65e862446b00b58d3581d215ba961eb6e89a13112a2"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_4.res",
+    "before_sha256": "00c927a0ad30c01a4211be1ad0db08e9df5999cb05baa49ab594c32cc138e0f1",
+    "after_sha256": "b748e6827cd927d9b28751946e05052bc4daf10284d197ac3389b3100651ec3a"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_22.res",
+    "before_sha256": null,
+    "after_sha256": "70f085357eaee5999c60baef68a73c7efdb65c700269e26b4396b06aab28e1b9"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_44.res",
+    "before_sha256": null,
+    "after_sha256": "ad6421972511ed84ac60fe983699b3fce53b9de14d0b2ce5c25dab71ff630397"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_10.res",
+    "before_sha256": null,
+    "after_sha256": "e0df9b76de465e853089aa213a30ead1db6e95c0d1609db93a592d21921bb6e0"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_14.res",
+    "before_sha256": null,
+    "after_sha256": "5476520c107e83e48fe9b96675bbb042af9487faf82326e8044b10a4a8b333f3"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_13.res",
+    "before_sha256": null,
+    "after_sha256": "9baf165de12c49a87051250901b80bfc7ca7987fd2076c4a010c669276ef9ae0"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_10.res",
+    "before_sha256": null,
+    "after_sha256": "74efbb2dd1ea3fa33686d99aebf177ad1ee3578f83e664531722f9b7a57302ae"
+  },
+  {
+    "path": "assets/optimized/interiors/memories_10.res",
+    "before_sha256": null,
+    "after_sha256": "4aaf1323a25f5dd8f30935028e21c2fb488ed9840951a37e86d395bf276245ac"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_21.res",
+    "before_sha256": null,
+    "after_sha256": "b0e464c01eff9f7051b400ebed8c30730d07db5d12e74b677d1856b282ca9145"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_41.res",
+    "before_sha256": null,
+    "after_sha256": "849d10f2e503fc62ab53c30cf5a025435fee92bb207a08fa6cc5ee9a7adf41c0"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right.tscn",
+    "before_sha256": "bf06e492fea396f14d35df63e3c15ead9631917a2ca70fb38c8685a1dbb48f40",
+    "after_sha256": "54fd0d0ed0d4cbe6412d67a36d67cbf4e45f90a90de4292fadf97b303a986cb5"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_15.res",
+    "before_sha256": null,
+    "after_sha256": "659891be30aecc02baab08ebaa85d66fbad82cd06d4d61b23599c24fd229eae6"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_38.res",
+    "before_sha256": null,
+    "after_sha256": "61f9df3eb5e6c841d0bca4cd54010f6e9c70170820bcd27e41bd3b50dbd469ed"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_9.res",
+    "before_sha256": null,
+    "after_sha256": "54862fe3f11ca2ace7ce9b25c78b096f69e170db030d65657ec7303602fbd1ca"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_15.res",
+    "before_sha256": null,
+    "after_sha256": "6c5ce0e8d62064a961b4352edc57f761b507c9cc713fe134aa4bd4193ef71ed0"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_27.res",
+    "before_sha256": null,
+    "after_sha256": "3a82e62defcecc84d75e334dacdf7bffc2ae51f3fc20e587180f7aeeb6db1444"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_16.res",
+    "before_sha256": null,
+    "after_sha256": "4762071e4e1f718d0e9d0f479525e6c30e9b6c202a91d152cd1ed3a613d04423"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_7.res",
+    "before_sha256": null,
+    "after_sha256": "0a5d022af1281ae9b980840abf5976758e2377dc55f13971813707ab5a72b7ff"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_39.res",
+    "before_sha256": null,
+    "after_sha256": "c6b0aeadbed01509d3698363f621f12e13f4f3d326064cb122a193c2d3a5fc0e"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_29.res",
+    "before_sha256": null,
+    "after_sha256": "50c377a788e1ace3623a817b139d3a0e82c23193a65bdeb94bf9f1939c23e45f"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_36.res",
+    "before_sha256": null,
+    "after_sha256": "a73b73b35a88f7fc96e82379e30c2d86988893a81f2005fe14b82f59a810e248"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_11.res",
+    "before_sha256": null,
+    "after_sha256": "b4229b2f860af3e82632fc560e972eaeed790ae71a4161d1a39d74a8102e98ab"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_20.res",
+    "before_sha256": null,
+    "after_sha256": "f096289e192b34776662986da6386f04a944399b2d5fa1c53e9e9e85127d0504"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_31.res",
+    "before_sha256": null,
+    "after_sha256": "95a3a7d8c4253644c769a97fde656f00df709a9aeb9c5907e1344bdd4cfa00cb"
+  },
+  {
+    "path": "assets/optimized/interiors/stage_props_7.res",
+    "before_sha256": null,
+    "after_sha256": "afc72e86a36f3bc4df65ba80b42ee14ae54705d7a8f76e4db6ed408fb8946feb"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_4.res",
+    "before_sha256": null,
+    "after_sha256": "d03cb8814e3411d89a7cb88345ea4c04e949a26cfdcf1fc42f1cf4af03a31254"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_19.res",
+    "before_sha256": null,
+    "after_sha256": "b0f022c3d7ecdb00282f647be4e84bdf49759add1ff9763cc1f83835b8e1470b"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_12.res",
+    "before_sha256": null,
+    "after_sha256": "a478d4a64263fc6db2ed92633213331019bfdde64d6034f2cf2c6a2798e57620"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_6.res",
+    "before_sha256": null,
+    "after_sha256": "d904eb43e6b541b0cac19a04321d299926165a85b11a82e1f3419fe1cc2c4798"
+  },
+  {
+    "path": "assets/optimized/interiors/stage_props_4.res",
+    "before_sha256": null,
+    "after_sha256": "5c436eb198775622a31e2794a5f9d7d0743b486f865b51ffbd579bc8e0ffb081"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_10.res",
+    "before_sha256": null,
+    "after_sha256": "184d5d0adba54a2838b98843c470782f390d42043b33fd500bb50a6cd242e52c"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_13.res",
+    "before_sha256": null,
+    "after_sha256": "d0fd065daaad7e8d6279ed82629e5312b90340ebdbe8168f1eb77065f09d6fd4"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_17.res",
+    "before_sha256": null,
+    "after_sha256": "ad8a361f08a484656fca29a1b846ed86c62c4bea7e02b2033958b255e47b1e64"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_40.res",
+    "before_sha256": null,
+    "after_sha256": "fe804dfaf04d286ed343718c500ffffef1c71a0e63b4b62314529e24715e0ad3"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_23.res",
+    "before_sha256": null,
+    "after_sha256": "c132d02d9d67ebf89cbdb2147143e0e1b4bf1a5d486bed12e809959164b637b2"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_30.res",
+    "before_sha256": null,
+    "after_sha256": "49e939747888d7044c7b874889c020aa413f1683aaf5e8cb3c6403235ad638dd"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_35.res",
+    "before_sha256": null,
+    "after_sha256": "6a10ab00e1f6bd920dc208260a8378f1c347eb47228344191fa6c86d4746b028"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures.tscn",
+    "before_sha256": "31c96ca675102f079c0335a5a25f43cb25e54a536c04aa38de2394b2efd7b7f8",
+    "after_sha256": "13273dd1e238e86ba237201a663a55f859170c85c5c58eed82d9deedb21d6845"
+  },
+  {
+    "path": "assets/optimized/interiors/memories_2.res",
+    "before_sha256": null,
+    "after_sha256": "afd5de5220cdccf8175efa9cfbfeb2a8fd4be8f57d21c5c0d85b74b853214ba9"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_8.res",
+    "before_sha256": null,
+    "after_sha256": "90440d366439758a6eabb6983ea7e9fa2993ac619f51da501504ac37c1936794"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_32.res",
+    "before_sha256": null,
+    "after_sha256": "0842f1c94f561a1bff6965f9a67dae23b5a1f09c5a544866e5c96e4364fd9d72"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_14.res",
+    "before_sha256": null,
+    "after_sha256": "8ddcf998729f22da05c8ba743b8e0d267d98cb934571d1e5d4d1e7a50d2296b7"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_17.res",
+    "before_sha256": null,
+    "after_sha256": "5d2e013e93d8ddb4d0390e79291fa63b4d24271ca30aac92521af600a68af07f"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_26.res",
+    "before_sha256": null,
+    "after_sha256": "590ac064b42ed0a0ed1e83fa307d6a9048fb9a519f61cf33068e06473bd95650"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_19.res",
+    "before_sha256": null,
+    "after_sha256": "59bc6fe64579b2a2be401bef1a3494b462180505049e6bb3bb3404c8349e4f1a"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_21.res",
+    "before_sha256": null,
+    "after_sha256": "f45108f5c71ae63695faaad80215e9a5f3f3d097b69c136e70685afab59b1f65"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_5.res",
+    "before_sha256": null,
+    "after_sha256": "2d9b5ec53e013eebd159009f63144cbae94b5bd5a8098b23cd08ecd20ed2c1c2"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_24.res",
+    "before_sha256": null,
+    "after_sha256": "7e3a265d8d9603cb60cd3851a98e736ea5c5e7d5945f27191afc9dbc3a9e3e05"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_27.res",
+    "before_sha256": null,
+    "after_sha256": "28fbf5b21ce1d082a76f9ad07d872d2d739e7ae41a1118ceb6a8cde7f2d829e9"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_11.res",
+    "before_sha256": null,
+    "after_sha256": "5a4dfa241c7fff828d46bf2f007586fb553548f85f85a44e570c1e728512712a"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_9.res",
+    "before_sha256": null,
+    "after_sha256": "1acbf09e9a6902d421ed4c95a2868c347a52656c8734edff0d11b24abe5621e4"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_24.res",
+    "before_sha256": null,
+    "after_sha256": "d2c01bb8ac92eb1516c942b64e81e1e0ac8552ca72427ee20dbf9573080e1461"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_3.res",
+    "before_sha256": null,
+    "after_sha256": "a8c0b5e142601918cf7fcb51a17ba890ab69415b2e9db8a5e20d0c387dccba24"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_14.res",
+    "before_sha256": null,
+    "after_sha256": "d7aa733aa25f75f83b94c0bf4576f9baffce91aa2d6c8c0db9e98c44139feaff"
+  },
+  {
+    "path": "assets/optimized/interiors/memories_0.res",
+    "before_sha256": null,
+    "after_sha256": "937d568dfa81e985504fa6a4fd0ae23cfacf0bdd96d5c9e79083b07a4ac21084"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_16.res",
+    "before_sha256": null,
+    "after_sha256": "6f66578669074476599386c2f0b1fc1828471380b81a3c8bad0d5745b5c0679c"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_12.res",
+    "before_sha256": null,
+    "after_sha256": "9ea0cb91d9d5c31abe7ca500d0951347bdf52c97eb934dc5965dd49b347b38a1"
+  },
+  {
+    "path": "assets/optimized/interiors/memories_5.res",
+    "before_sha256": null,
+    "after_sha256": "dc5f8ba05d5da4e554aca3b9ac382e8e26e5e4801c21683606cbd01b60a656df"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_22.res",
+    "before_sha256": null,
+    "after_sha256": "6e2318fe35165b41ef55951d93528f7bee4a8978bc44922143c2ba8598f70f88"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_15.res",
+    "before_sha256": null,
+    "after_sha256": "dc984314b58b5d47f2b055fab3d97b5a24af19d92cef9dcf3df3df4000378cbb"
+  },
+  {
+    "path": "assets/optimized/interiors/stage_props_6.res",
+    "before_sha256": null,
+    "after_sha256": "01df4b7f190447176248e21feef826dbb0110cbc273a9c7ae59170837b4b5b98"
+  },
+  {
+    "path": "assets/optimized/interiors/memories_3.res",
+    "before_sha256": null,
+    "after_sha256": "85843d183e3134c295278e7624dfce49b93cde6324cfa891ae56ecacc1af5749"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_8.res",
+    "before_sha256": null,
+    "after_sha256": "b24c5ea3264f67721c52d397dbb917ad7aedcaec7d6f095c366b3fd700aba5bd"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_40.res",
+    "before_sha256": null,
+    "after_sha256": "d2cb63f50ae6771af631ff975d4376f273f97d9b2ef2e5219baaa611043e8e29"
+  },
+  {
+    "path": "assets/optimized/interiors/stage_props_0.res",
+    "before_sha256": null,
+    "after_sha256": "a965d852c20435b03a870c450620c29a3544c9329c589e29f81a9c376c58fa86"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_2.res",
+    "before_sha256": "41f51988b4df7be8f27e8bab9954add8c0b43ea9028322e2bb91215343860a2f",
+    "after_sha256": "baff51b721a11e428cd81f39cac88f2ac81d5642a3f58be80218b3da109566cd"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_18.res",
+    "before_sha256": null,
+    "after_sha256": "23b37a8ee6431b9c002d0ab697170761dd2529c7ee340ff62b3c515f31aa23f3"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_33.res",
+    "before_sha256": null,
+    "after_sha256": "644708724c16f7f8ee44c98a6696ba4bdbdcddcb2dbb3406edcb9dc8427573d3"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_43.res",
+    "before_sha256": null,
+    "after_sha256": "23181b8a19b91db46632ce0149dfb060ffbef97662205a193f43a0c7074f38cc"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_6.res",
+    "before_sha256": null,
+    "after_sha256": "0133a1dd508a8a9ee488127a5cb780db6e6f5fb3dbf31ea7fb8e783ecd8b3057"
+  },
+  {
+    "path": "assets/optimized/interiors/stage_props_2.res",
+    "before_sha256": null,
+    "after_sha256": "4343606c0146728b95c10dc994ef65990116f7fe4aac279eeeb67badbdd62b50"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_32.res",
+    "before_sha256": null,
+    "after_sha256": "b4562d901635fd37e93c2123ee22e2679b8911f8c5d45e55cdc26f908422ed69"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_4.res",
+    "before_sha256": "9fcea922e4229cb1e2524f6c6a69b97ae1d7db992fdff4f9d08e00244565f53e",
+    "after_sha256": "e25fd3a0a4ab3a1d4b71d6c811c57d409cd4e9685712c0d72a11c99fd2b9bb19"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_2.res",
+    "before_sha256": "99c83152ba116feca6355ee7d2d92e1f214a0e3c741fe77cef9354eab99554f4",
+    "after_sha256": "d84ac822c1b18505682f2fc2348bb61383b8674c8791b24052ef8b83e7aa0b7d"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_23.res",
+    "before_sha256": null,
+    "after_sha256": "5e80cdbc7fffbc60889d2055209b95013bc8e1ead540d8bfe7569389ae00368f"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment.tscn",
+    "before_sha256": "dba3ef8ee3ce5494f6f13668eacedcb3856cd6c7fe6e8cfdd0da676a8bf66273",
+    "after_sha256": "d080dabfac5d5b63a140f3602b425fb930c80cfee6955622e096608976636955"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_38.res",
+    "before_sha256": null,
+    "after_sha256": "3657860e117b5ef59fa80d82eeb54a38b261beb2c798d00d0c3eb4410f60979f"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_10.res",
+    "before_sha256": null,
+    "after_sha256": "8b48e77fd9417cc1e061aa7dcb1a6dd4129a44fbe19ef82ef9b38071e14eb49e"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_20.res",
+    "before_sha256": null,
+    "after_sha256": "2793ec4e974f185a88df4fd2991b59a4e7919caff15147e4409142a00f6cefac"
+  },
+  {
+    "path": "assets/optimized/interiors/memories_9.res",
+    "before_sha256": null,
+    "after_sha256": "ee368d5d60803258ec04b924e27ed8830bda9f84ca5a53f19efc0e817609ba02"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_21.res",
+    "before_sha256": null,
+    "after_sha256": "d0fe3430b9f64b90d28313988edc96e9188cdfb848f46b9ba52a67b3e62f56c4"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_5.res",
+    "before_sha256": null,
+    "after_sha256": "146748ff0220a8786deff8428a3d0c20eecc69a6fd2c87e7b57720334b7cf666"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_26.res",
+    "before_sha256": null,
+    "after_sha256": "1eb1af2240077872986d919f60fe6e2f56c575347c34e18643945ed995b372f4"
+  },
+  {
+    "path": "assets/optimized/interiors/stage_props.tscn",
+    "before_sha256": "3039700fd541eacdc30eca3fb08e7cc46e37671957362443f6bbf46fde14f44b",
+    "after_sha256": "8d2048ea764fb54eb210ff34a7269a2b28818e2db3121615b0369e6e485e4bdb"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_25.res",
+    "before_sha256": null,
+    "after_sha256": "500f1c69b58dd1285a11a0f61a7fd9dc19233cc82d46ea1f7a8bb442ccff4d63"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_5.res",
+    "before_sha256": null,
+    "after_sha256": "0704456486637f74d81f64c0828d30c5c743a8e4ad649282caa774af7a3605eb"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left.tscn",
+    "before_sha256": "cc60ff53e18e8ef0a9203526d7bf253205b2acff3dbd4eb4c535471c4c6e89e1",
+    "after_sha256": "15d124cda8edb17c884368d0efcede2940b240098aa0c5cfbc15bbf15c87cfe9"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_8.res",
+    "before_sha256": null,
+    "after_sha256": "dcdfd2618d957d0d14cc229a0179b5b75debd34d3e0e838be15608e17d67b75c"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_44.res",
+    "before_sha256": null,
+    "after_sha256": "7a3de8b0942c5fc42320f1e869df3ac981efd68f78daca55646f493376400210"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_12.res",
+    "before_sha256": null,
+    "after_sha256": "f07815ec75900690a65b03200f9dbbe65249c2a69611a9a854724b169b3a442b"
+  },
+  {
+    "path": "assets/optimized/interiors/memories_1.res",
+    "before_sha256": null,
+    "after_sha256": "bee22ca710f722cc42d97fc5111a505c20626b3af8e1d45cb8e7d79a501f7c01"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_1.res",
+    "before_sha256": "3709ecc27d84185548033bd7d2d941bae8d279cad90bd0e28e20e1668d0dd181",
+    "after_sha256": "2c329f5e7d6eab96bae2f45bdc73173df95c0cb71313c72efcc1bb9b3720cade"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_30.res",
+    "before_sha256": null,
+    "after_sha256": "66e3a59bf8a7c6c37e7022ed40e7a44a698e380428807b16b28eaa85a21c2287"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_1.res",
+    "before_sha256": null,
+    "after_sha256": "c10a667fe0db6e163df3938ba1503b141bc028d5dc7d976afa6ec4d2653a329c"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_16.res",
+    "before_sha256": null,
+    "after_sha256": "b46ff66da763dd98daec9891065f9ba226896b22d4d90c1af10732eab8e55b09"
+  },
+  {
+    "path": "assets/optimized/interiors/memories_4.res",
+    "before_sha256": null,
+    "after_sha256": "d8e12c28501942f7667c52484ffffba5b3b5643ac36973d3741b393cdedc5100"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_34.res",
+    "before_sha256": null,
+    "after_sha256": "9eaa87572bf413ee370271ed4f28c3de34f6e873063e29f10ce0bcbce6551407"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_7.res",
+    "before_sha256": null,
+    "after_sha256": "ab89677af392904eb2dc841bfc442c8c8075eb2289f42a8376bd25dcdebb9a52"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_31.res",
+    "before_sha256": null,
+    "after_sha256": "aa183033c13dd28750a459055269eaf779553788f3c77ecfe8c94687d69fe9af"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_29.res",
+    "before_sha256": null,
+    "after_sha256": "396220d195fc7fed75d14d36a09d8d65bec44e3684771828426ac8bb567dd3dd"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_17.res",
+    "before_sha256": null,
+    "after_sha256": "f0886a09b7d0a04560be280b8f0e2f6499390f948ab3a56e1466aac5fd484105"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_18.res",
+    "before_sha256": null,
+    "after_sha256": "de47dbb2245e031314d1606477b6c119ce316aa001fba5624bc96d1fb2f9ec92"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_2.res",
+    "before_sha256": null,
+    "after_sha256": "49d587133e03b696a6e880c7ae9b1b975b26c53d1372206ff9c143c5ff91d9cf"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_1.res",
+    "before_sha256": null,
+    "after_sha256": "784df0e80fe7022aada529bcdaa44cd39e6ca28a2b6c4b010c68d8a36bf32018"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_3.res",
+    "before_sha256": "78a2365e6125b2c5449b5ddd66158d6ea1e51990ffe7aa419736b0024eb006ff",
+    "after_sha256": "36e4608ef2bfd823c20718308deebd0c34ba798adb46b1d01e8d92b378a704ab"
+  },
+  {
+    "path": "assets/optimized/interiors/stage_props_5.res",
+    "before_sha256": null,
+    "after_sha256": "42867c4854e90262d71d036599cb4fe6180a351daa42991332694cb715eea147"
+  },
+  {
+    "path": "assets/optimized/interiors/memories_8.res",
+    "before_sha256": null,
+    "after_sha256": "8502996efe7798510c5df7207d164e994a4f565a8c29b7523f2ce785452d874b"
+  },
+  {
+    "path": "assets/optimized/interiors/memories.tscn",
+    "before_sha256": "81eb22a12fda80184e2fc5f28f49dae6bd741a9a8f7c223b3b83bcd5364e5ca0",
+    "after_sha256": "a8f2b2cb2d3473a59ed127f898b4d4f813c8ce1c25c6d87c92554159a12d80f3"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_23.res",
+    "before_sha256": null,
+    "after_sha256": "6e5a2e1ff96d35fbc35eb51d3d8d2c83c3c3825f678f1a774ed76204a35ffa60"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_39.res",
+    "before_sha256": null,
+    "after_sha256": "11d508137dff17d16c8d1d38663495374ccd4672a42200f580640e5c699aa3cf"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_26.res",
+    "before_sha256": null,
+    "after_sha256": "dcd00d11f7768635e903ac8fabf01f1a7c1ea356146d3b1a96166a8a4db50c94"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_6.res",
+    "before_sha256": null,
+    "after_sha256": "6aa61aaa6c43e4f9e9b2be85928cecb90918b294a4d6924c953aa8c220d0d4a8"
+  },
+  {
+    "path": "assets/optimized/interiors/stage_props_1.res",
+    "before_sha256": null,
+    "after_sha256": "0a3c878cea9165ebe97e2d6aeff0dd7f9f604cab050d3d17920784e7c1e1a7f6"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_25.res",
+    "before_sha256": null,
+    "after_sha256": "862311db137e9a90e9ad5033bdf8bffb53d103823d5c92ee6f35849430354c55"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_22.res",
+    "before_sha256": null,
+    "after_sha256": "602bf53a376d1c4b0ed628dfdce9230529b854e00d188c9bd0fca3302cb834a3"
+  },
+  {
+    "path": "assets/optimized/interiors/memories_12.res",
+    "before_sha256": null,
+    "after_sha256": "6c0a9060bf22ba6f4e5b1c01e4090b00b6d85da2ee41b1999704d0e66c45c3ee"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_12.res",
+    "before_sha256": null,
+    "after_sha256": "fccab7a67b68ae7fde2731afb74fa018c313eefd9fcb8b23b9bfb9c7585180b1"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_17.res",
+    "before_sha256": null,
+    "after_sha256": "e3d0b596dab563d672befee8dc42c57902dcd157e2dc7c1dbfb0f2219ce44b47"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_42.res",
+    "before_sha256": null,
+    "after_sha256": "6f9d85de38ac73340d06ca3d123e41b484d95124ea00277cf0186a8d58b4ce78"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_11.res",
+    "before_sha256": null,
+    "after_sha256": "28f6360ea04bcd7c37dfb80a46ae8d5c1963cc09c1864cf2632ff8833c2a1daf"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_46.res",
+    "before_sha256": null,
+    "after_sha256": "3f5b00e10619bbfb9f1f9260d0e0c02cfe7b120082f3f6bfc538c9e1b35a8060"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_36.res",
+    "before_sha256": null,
+    "after_sha256": "3026a0e23c70a19c04af1c0091de3d4c600073848ac2eef70c8b558c6418bea0"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_left_9.res",
+    "before_sha256": null,
+    "after_sha256": "34c34dbb29b791a6b837ca8545cb5c58f1d8e0fc4d68538d41c97ca11fb03eb8"
+  },
+  {
+    "path": "assets/optimized/interiors/equipment_23.res",
+    "before_sha256": null,
+    "after_sha256": "af13b4378e364e81ac2ae26da8a0eb32059c60d24a9d5c4e23fd6fe8d6cf5f31"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_43.res",
+    "before_sha256": null,
+    "after_sha256": "730d8c4cc1d1344a17c3485e42fc39a11dd1ec211f826a834523fdce27762a8a"
+  },
+  {
+    "path": "assets/optimized/interiors/memories_7.res",
+    "before_sha256": null,
+    "after_sha256": "beabb0dc53f6a0848d2d2925714e5faef0da9709f0c56397f60ec81a1d528137"
+  },
+  {
+    "path": "assets/optimized/interiors/fixtures_42.res",
+    "before_sha256": null,
+    "after_sha256": "9d71b9df1bf5b9c89c04aeec68173c2ee511bdee05ebd025d46a602337e197e8"
+  },
+  {
+    "path": "assets/optimized/interiors/backstage_right_0.res",
+    "before_sha256": "8b8fa6bb364186ef9ee14b0bc6ae306f742294e154a2402e8e82d6ba2d4dd187",
+    "after_sha256": "bd50641352430bc89d31edda7ef45215304e02399cc13cbfe6809d5150a5ef26"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_067.tres",
+    "before_sha256": null,
+    "after_sha256": "716ab7211830db29ee489abc8c0f2330177314d061019e012e1683da71cce9c5"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_071.tres",
+    "before_sha256": null,
+    "after_sha256": "b378af624f9eef42a4b32124b4455d9490b77f6a13f6243ffb050048b5349b7b"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_088.tres",
+    "before_sha256": null,
+    "after_sha256": "9338a4f8897ade3e42339fe20de700d02376dafac9a9f1e516ab9ea76b35c8fa"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_045.tres",
+    "before_sha256": null,
+    "after_sha256": "7bd931a762915a38dff41fcd3cf1eeed9eeeeebb3320b4eab06ff18b5a0efce6"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_074.tres",
+    "before_sha256": null,
+    "after_sha256": "9df2795da8ba71e6b3e0e63b681074de1c3216ffd66832118c1e53cc888142c0"
+  },
+  {
+    "path": "assets/optimized/venevitino/cabin_c.tscn",
+    "before_sha256": "4b07c486a07911f0e8548f6054d807dc535961457b4c6f733807a216ff508980",
+    "after_sha256": "be8cd12e3da942c064fa5cf589186fb7f33795181c4996e53799cd9a15e7c765"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_082.tres",
+    "before_sha256": null,
+    "after_sha256": "1203e67e57dfa73fd48ec439fdfa7fb80055d5bd7efd122794631b62edd87f3a"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_062.tres",
+    "before_sha256": null,
+    "after_sha256": "f75df324eaa8f11c189ba40f7c17b2e4f21509f694d629113248504c8eb86e07"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_032.tres",
+    "before_sha256": null,
+    "after_sha256": "ee90e4326cbc2b341abcebe6f7b36a30944b227c3e2e8353e9993ca5c3cb5822"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_072.tres",
+    "before_sha256": null,
+    "after_sha256": "c1943d310ad53a8ca5aa0e63a3ca7aeb349e8b52337b889373266536cf57f0ab"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_056.tres",
+    "before_sha256": null,
+    "after_sha256": "07fcba91136dae524e595ed4dd69088f6872d99dc3eee351c2845c98978787e7"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_046.tres",
+    "before_sha256": null,
+    "after_sha256": "efab25246d360dd52753de59242764af09d5995feb00e0161f77d427cde62ba2"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_002.tres",
+    "before_sha256": null,
+    "after_sha256": "0b26be2c903da27c8106e26364d5aff71fa8293f39e0f4ad13df646bc8dd5932"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_021.tres",
+    "before_sha256": null,
+    "after_sha256": "be981967d61e2ce439dfc3da8cc242a180e90a4b79be90fe49d5f5fdf3792ecf"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_037.tres",
+    "before_sha256": null,
+    "after_sha256": "5dfe528682b8229c23bf9ee9211d9b788ed1e6f5d45aeca5eb8459d883c88a65"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_065.tres",
+    "before_sha256": null,
+    "after_sha256": "7a2e9978507a42c0c027a84ef1f30837aa225e9c2cb20cfa3d2a3651321bddda"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_057.tres",
+    "before_sha256": null,
+    "after_sha256": "07fcba91136dae524e595ed4dd69088f6872d99dc3eee351c2845c98978787e7"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_013.tres",
+    "before_sha256": null,
+    "after_sha256": "db5ac158875e19af6260dda0bee84510e7de8bd7d2d5183f01a53697f8cecfc9"
+  },
+  {
+    "path": "assets/optimized/venevitino/cabin_b.tscn",
+    "before_sha256": "73d11eee09511b81e1cadd13f9ab48603f57042929b26d0308e3cc5ffdc33d1a",
+    "after_sha256": "975ec8d0eac4e219fda87da3cc64156a155e02710d8c199c7e44b7f02ae501f2"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_048.tres",
+    "before_sha256": null,
+    "after_sha256": "2825b3ed89586c73e34f049d2e9504d9df898608036ddf0aa0ca8017bbf3d209"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_041.tres",
+    "before_sha256": null,
+    "after_sha256": "ed83e3a1687528be21e165e4ad0c329b38e83e3d88300db56f006a50815a7114"
+  },
+  {
+    "path": "assets/optimized/venevitino/cabin_a_batch_0.res",
+    "before_sha256": "2e3cc7439f99287b3ddd2daf7dcd6c0ea5860e9f44a5014cc31ff257814e8c01",
+    "after_sha256": "5524e9250bb7e2376f71ed2275cb3bcebe74bbc1f3fe00de72bedeaf73b2d60f"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_027.tres",
+    "before_sha256": null,
+    "after_sha256": "8981655defa01f1eebc702d1bb7b9f397fb1ee22fa84597041df48a5f5a07203"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_086.tres",
+    "before_sha256": null,
+    "after_sha256": "3f64268135b163d462188df838c6485b4b38d0202d2b3597ed19f51a9caf1efb"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_083.tres",
+    "before_sha256": null,
+    "after_sha256": "b757092b65efd180c289ed81e687c226c8389e24de51b663db3344c1d7e04b79"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_063.tres",
+    "before_sha256": null,
+    "after_sha256": "2de38f928848fe2cf37b1dd6b2ad096dcae85e0f2c2f4b1ce096962a78aa8e97"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_004.tres",
+    "before_sha256": null,
+    "after_sha256": "7699df70a58c835f61b0bdff0dc3a283dd11be3741fca12f43d5c0a06d3abfe2"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_061.tres",
+    "before_sha256": null,
+    "after_sha256": "50f3566e18ef667dd9ef07f7b4f1fe6860b5123440d86ba0871c79ea863e2b5f"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_023.tres",
+    "before_sha256": null,
+    "after_sha256": "6675cfabb2b46c59377a90a81633bdbfb45492068d9a6ee2dee35e52bf7ce4fe"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_059.tres",
+    "before_sha256": null,
+    "after_sha256": "24c014545d235f60b169bc6a1fc1814fec999182f3f78a0495356c1e4ea25dd8"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_087.tres",
+    "before_sha256": null,
+    "after_sha256": "b75d65f50ea59961604e0ba6123596353e2a3e065734a59d35345c58b5ef8697"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_069.tres",
+    "before_sha256": null,
+    "after_sha256": "e37ce2c48c24838a6f4b69a2ff13a2ef185c58fef7ff0d29da6a75903d659ad7"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_047.tres",
+    "before_sha256": null,
+    "after_sha256": "ba59451af578b5c4bca661e9b6b7e77f8f9ad55c927c264ac8ff7286825252db"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_007.tres",
+    "before_sha256": null,
+    "after_sha256": "c9888a0a50ac8ab76471df1240a6e6c9934d8f5f630740ad1bb1e8f0c7f904a6"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_068.tres",
+    "before_sha256": null,
+    "after_sha256": "ab8d570cc401c5c5753d05f187909a4f36ad71bdf3d9291a91f48582e88d17ad"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_024.tres",
+    "before_sha256": null,
+    "after_sha256": "5f53b7b2dc5a21e28f26d6fea044ce91fe9631853288bf19f29ec22ee093336a"
+  },
+  {
+    "path": "assets/optimized/venevitino/cabin_c_batch_2.res",
+    "before_sha256": null,
+    "after_sha256": "91478520fb809492b6eca7fc5aa7787886553ea940646d756f49ee1a22d5f693"
+  },
+  {
+    "path": "assets/optimized/venevitino/paths.tscn",
+    "before_sha256": "add1b0ea2367744b0ebab0624afc8443f6ddb59042a333a68db0e6e3b2e791fd",
+    "after_sha256": "ec87c3a516b29f99f5fcfa9834268334cd5839cc6ba652d3a7816d00c348cf85"
+  },
+  {
+    "path": "assets/optimized/venevitino/cabin_a.tscn",
+    "before_sha256": "1b1ed99868ecdcef1ebfd512aa31493697897a351ecbee13430c5e2f40890627",
+    "after_sha256": "a6b16c9578a998b0010773b4b7b3a6c1f36a9f4df595d6f9c6f4b40230e321c0"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_077.tres",
+    "before_sha256": null,
+    "after_sha256": "e0f82b54803a2d2d269bfc4eccecc911bbb6c1d299548d61d657e62022cb99e7"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_052.tres",
+    "before_sha256": null,
+    "after_sha256": "9009e94446ad6baa3cf4ea6c3b1763b5265251aba755e83b11b3bed473235a9d"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_050.tres",
+    "before_sha256": null,
+    "after_sha256": "2825b3ed89586c73e34f049d2e9504d9df898608036ddf0aa0ca8017bbf3d209"
+  },
+  {
+    "path": "assets/optimized/venevitino/cabin_c_batch_0.res",
+    "before_sha256": "99e235032b9a3ef804a57818e7fdbb4c2675880a6cf4096f96d0d6810ee13d75",
+    "after_sha256": "eb7120031bd455ee4110d16a9fc9d89e90b528a830de4da5f32b514048d3566e"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_064.tres",
+    "before_sha256": null,
+    "after_sha256": "61618d78d3d6e26b273f9dfc02fc63fc2f7b372f2307a95150f9c13b71a5ec44"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_060.tres",
+    "before_sha256": null,
+    "after_sha256": "82c194f8bb340d3a73f8e30fcf16ab523ad9efb28619c24d07230ddbc301e602"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_043.tres",
+    "before_sha256": null,
+    "after_sha256": "47bebe0586a3acafdb0bbc9a7157fb43a40d470fe8bd0dc93963137d801e7c4b"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_012.tres",
+    "before_sha256": null,
+    "after_sha256": "257839076f84365be2b972b0bc9d590c21de039f57fab91cf8107bb08dbaf344"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_078.tres",
+    "before_sha256": null,
+    "after_sha256": "e0f82b54803a2d2d269bfc4eccecc911bbb6c1d299548d61d657e62022cb99e7"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_053.tres",
+    "before_sha256": null,
+    "after_sha256": "8a55fb5d453e71de0394698669595ec8925b6ab2dc609e5d81a17f70e628f95f"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_044.tres",
+    "before_sha256": null,
+    "after_sha256": "55d0203dca4c67f45e44fb32e0037c4c996ab41a450d0f7cd78ab00dbac5970d"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_010.tres",
+    "before_sha256": null,
+    "after_sha256": "2221a7ff5fd0c834bb5b3818c2c8e9f5c0cc55c37c12344eef89d02c52f33f79"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_033.tres",
+    "before_sha256": null,
+    "after_sha256": "a9faafcd13b51b3acc5baa0a85ae67b4647f26a81209d8c33262bce22bbf7156"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_049.tres",
+    "before_sha256": null,
+    "after_sha256": "8faa5dff03818cb6a401093a4247b6f354fb2cf9f42fcb3781fc3292f274aa4b"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_084.tres",
+    "before_sha256": null,
+    "after_sha256": "559c622927c49d5753fa4220798a607324760e1e4fdf761bd04f421d7937cc18"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_054.tres",
+    "before_sha256": null,
+    "after_sha256": "9340210ab3d6cd32aa00851b5c689205d0d6c0682be67bac5a4f9c7b7fd1186e"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_080.tres",
+    "before_sha256": null,
+    "after_sha256": "72fe7aa5c49e4f712986e2fc9b6d5e07081ab649afc48ab0284d744fdefad8c6"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_016.tres",
+    "before_sha256": null,
+    "after_sha256": "27aec54aa5942b6c32b2f450132c13613c0cf29fcddbf315beb92f9fee4895bf"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_040.tres",
+    "before_sha256": null,
+    "after_sha256": "ed83e3a1687528be21e165e4ad0c329b38e83e3d88300db56f006a50815a7114"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_009.tres",
+    "before_sha256": null,
+    "after_sha256": "638f96392e8de5ed1444721b7a61eaa894d6840b382e7cdafba7051b92d332ca"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_018.tres",
+    "before_sha256": null,
+    "after_sha256": "a69bc5c9a59a230b81ddd4a1620a3aafa7785e8a25a8bfaa2810ce7a72680063"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_076.tres",
+    "before_sha256": null,
+    "after_sha256": "b378af624f9eef42a4b32124b4455d9490b77f6a13f6243ffb050048b5349b7b"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_017.tres",
+    "before_sha256": null,
+    "after_sha256": "a69bc5c9a59a230b81ddd4a1620a3aafa7785e8a25a8bfaa2810ce7a72680063"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_075.tres",
+    "before_sha256": null,
+    "after_sha256": "7d4e4a7ed739f501e3866297e9b39c064a5cd1d732e92fb3b2eef988bd2633c9"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_011.tres",
+    "before_sha256": null,
+    "after_sha256": "d890fdfd1af4b6590a0d47817a2091ae83b4017a7d6c60b4c382797cca088d15"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_079.tres",
+    "before_sha256": null,
+    "after_sha256": "2ec5f5ae7324ae493a5a39074b9e42c7d3dd5c8b123ae2daff0c2cd44aa17ec4"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_036.tres",
+    "before_sha256": null,
+    "after_sha256": "e83b46f3de837b9ed1b413f73c8e05ed780982cb604d578ec65add5c0d06c317"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_039.tres",
+    "before_sha256": null,
+    "after_sha256": "ed83e3a1687528be21e165e4ad0c329b38e83e3d88300db56f006a50815a7114"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_025.tres",
+    "before_sha256": null,
+    "after_sha256": "5f53b7b2dc5a21e28f26d6fea044ce91fe9631853288bf19f29ec22ee093336a"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_006.tres",
+    "before_sha256": null,
+    "after_sha256": "f9bd665093cca2b509ac64c1db67f7b14c60db62ba2220c449a080f0c754e9ab"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_066.tres",
+    "before_sha256": null,
+    "after_sha256": "742e58bd0931348b432e823e03c8a8c773294ec7cbb4486bb142499d056189b9"
+  },
+  {
+    "path": "assets/optimized/venevitino/cabin_c_batch_1.res",
+    "before_sha256": "78da572ac53499048ce9f7c26c26b3c42f9cb1a8c681015f71a8e19c1c98da73",
+    "after_sha256": "0a708a08e8b1d00353ac76358c998b6797a6daba6e35473ac83d4ae56bd5e7e5"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_003.tres",
+    "before_sha256": null,
+    "after_sha256": "4a13858c74845dfd45765b37e22e48558fc5f19cc2b3a2b74b8fa4c9db29e9c2"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_035.tres",
+    "before_sha256": null,
+    "after_sha256": "4534740bc0e825e03aa43d8dcb82f707baebcfe88b9b2877ef55e8de22be0776"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_038.tres",
+    "before_sha256": null,
+    "after_sha256": "04194c3abb2a967a228d28f5c1e085ffe994a2b6b8678a9f7a057d90da2f518f"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_028.tres",
+    "before_sha256": null,
+    "after_sha256": "bfb412466674437422c60445b5f6c201cc2854c490b6b00e76fa0fe956658707"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_015.tres",
+    "before_sha256": null,
+    "after_sha256": "e57d920632139143474348ff09e1bdbca7ab9ea8782973a3cfbd10ad2b21fc0b"
+  },
+  {
+    "path": "assets/optimized/venevitino/cabin_b_batch_0.res",
+    "before_sha256": "9c8e4efa4dd96eabc96798a3b2e84862de83ff277160b280f933d24ff726776e",
+    "after_sha256": "ca8f513cbcb8af3c911b75e8dac73c3825920adc093c92a8a51355ceb20af644"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_005.tres",
+    "before_sha256": null,
+    "after_sha256": "0b26be2c903da27c8106e26364d5aff71fa8293f39e0f4ad13df646bc8dd5932"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_000.tres",
+    "before_sha256": null,
+    "after_sha256": "8e0d84f2c05fa06a6906d49591a352df383d5e1d440d07a265ee628faf442c83"
+  },
+  {
+    "path": "assets/optimized/venevitino/cabin_b_batch_1.res",
+    "before_sha256": "65f42ddf483b1272d697a7b45f0974a34872d6d62523c6d006fc904fbe7e60ca",
+    "after_sha256": "473810a085247db0e90d90287acac3e20b710cee8793ab0591a022f81ad49528"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_070.tres",
+    "before_sha256": null,
+    "after_sha256": "ab8d570cc401c5c5753d05f187909a4f36ad71bdf3d9291a91f48582e88d17ad"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_031.tres",
+    "before_sha256": null,
+    "after_sha256": "76742294a39ee73523cffa0713e14185621a8c81af2803f073a2d3badad24f9a"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_073.tres",
+    "before_sha256": null,
+    "after_sha256": "c1943d310ad53a8ca5aa0e63a3ca7aeb349e8b52337b889373266536cf57f0ab"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_001.tres",
+    "before_sha256": null,
+    "after_sha256": "e82326eb978f1749bdaf439d3540f80c04d6b677d9412cc576d45b5294a21af0"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_085.tres",
+    "before_sha256": null,
+    "after_sha256": "6e41df032f853a610e32c54052c1c103984c6d12c0cbe92dc0809517b54b748c"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_055.tres",
+    "before_sha256": null,
+    "after_sha256": "914a9a7f7abe8ef82cfd31a7ab04a42754e9b9ecf3da9a2211cce01d4c7692b1"
+  },
+  {
+    "path": "assets/optimized/venevitino/cabin_a_batch_2.res",
+    "before_sha256": null,
+    "after_sha256": "5ea4b4655ebe1a17b92f4d3ada029d69a75dbdd64cf9480f51238bd41e004154"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_019.tres",
+    "before_sha256": null,
+    "after_sha256": "a69bc5c9a59a230b81ddd4a1620a3aafa7785e8a25a8bfaa2810ce7a72680063"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_034.tres",
+    "before_sha256": null,
+    "after_sha256": "031146916cd82c926d82b14a3da6e4bbbb39379a2ccd21a693628db5d5c1c194"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_026.tres",
+    "before_sha256": null,
+    "after_sha256": "ec3dec751b615e28af1b45225b72b09f1cb8d20366ac2cf2eb4ee4c5b626e7c6"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_042.tres",
+    "before_sha256": null,
+    "after_sha256": "35fe4bec864d98ba2bcf4ff33aeef5eb6cf2dbe6d3a13c6a96886803c8dd5e64"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_020.tres",
+    "before_sha256": null,
+    "after_sha256": "36323e1cc8f866f1055118cba24cfbc18119591ebf731b39f41dd3f1bd83952c"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_081.tres",
+    "before_sha256": null,
+    "after_sha256": "f8e076639293681a3bf60791494cc58c96e70827bb179683cb7e918ab4938dc2"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_022.tres",
+    "before_sha256": null,
+    "after_sha256": "cf96760e04f989abe1140303520965a50e0f66fd9330962e70a51dcf35a0bf82"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_014.tres",
+    "before_sha256": null,
+    "after_sha256": "fc8442596eb8f1f629c41a430e39de42eb939b8e32c5b8cc1e9d6a371cb2d22e"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_051.tres",
+    "before_sha256": null,
+    "after_sha256": "d0bb80e0bb7c9de2ed9aa558b92e2afb2a12f50a9ec4b5f73665771a7d106f9c"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_030.tres",
+    "before_sha256": null,
+    "after_sha256": "a7d245bbfe47850e403b2ca29fb6289edb93e52f3b87f6450e53949c6c73ec36"
+  },
+  {
+    "path": "assets/optimized/venevitino/cabin_a_batch_1.res",
+    "before_sha256": "a8fd749569e0488c2144b050173d220142262c638c17643f9ffae68c43325a12",
+    "after_sha256": "5152221e9ae5bede4f113e04816127642a60c2775529c2c186b6cad74bcd5e05"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_058.tres",
+    "before_sha256": null,
+    "after_sha256": "7ad2f4809edb96fbf2273618de102d81b9d3dde661090cdcf9ee7f9c2ec961c4"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_008.tres",
+    "before_sha256": null,
+    "after_sha256": "9beee52fbb980f068707a9d1729def1b62d63e67e9101ea4b772b186b3ba2954"
+  },
+  {
+    "path": "assets/optimized/venevitino/path_cell_029.tres",
+    "before_sha256": null,
+    "after_sha256": "6c7f292bc848a0051d135af70dc53068acb357ff860feaaca5dd2934c7be7386"
+  },
+  {
+    "path": "assets/optimized/venevitino/cabin_b_batch_2.res",
+    "before_sha256": null,
+    "after_sha256": "e41c059289a69485050b5de318e97eb6561d355c2673f9023423c64818a236a7"
+  },
+  {
+    "path": "docs/performance/visual-comparison.jpg",
+    "before_sha256": null,
+    "after_sha256": "95f75fd54161f0d63e690547ea3079f9fae189262010a905969f1fe9ae824861"
+  },
+  {
+    "path": "docs/performance/validation.json",
+    "before_sha256": null,
+    "after_sha256": "34f092d8be3fab70bd3eef1eebf8a644d5d314068432f0ea5416e7848b1578a3"
+  }
+]

@@ -1,0 +1,344 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_portal.gd" id="1_xn1bt"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_right_0.res" id="2_lh8xn"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_right_1.res" id="3_a2cvq"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_right_2.res" id="4_4yyna"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_right_3.res" id="5_42ls3"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/backstage_right_4.res" id="6_l1iv4"]
+
+[sub_resource type="BoxShape3D" id="Floor"]
+size = Vector3(6.2, 0.2, 5.2)
+
+[sub_resource type="BoxShape3D" id="EndWall"]
+size = Vector3(6, 3.2, 0.2)
+
+[sub_resource type="BoxShape3D" id="SideWall"]
+size = Vector3(0.2, 3.2, 5.2)
+
+[sub_resource type="BoxShape3D" id="Ceiling"]
+size = Vector3(6.2, 0.2, 5.2)
+
+[sub_resource type="BoxShape3D" id="Shape"]
+size = Vector3(1.95, 0.82, 0.7)
+
+[sub_resource type="BoxShape3D" id="MirrorShape"]
+size = Vector3(1.86, 1.4, 0.12)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_i3amh"]
+size = Vector3(0.48, 0.88, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="PinkPaint"]
+albedo_color = Color(0.77, 0.32, 0.46, 1)
+roughness = 0.68
+
+[sub_resource type="StandardMaterial3D" id="PinkLid"]
+albedo_color = Color(0.85, 0.41, 0.54, 1)
+roughness = 0.62
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8xh61"]
+size = Vector3(1.45, 1.02, 1.95)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_26jr5"]
+size = Vector3(1, 0.46, 0.42)
+
+[sub_resource type="BoxShape3D" id="Shape_reach"]
+size = Vector3(1.15, 1.9, 1.1)
+
+[sub_resource type="StyleBoxFlat" id="Style_prompt"]
+content_margin_left = 22.0
+content_margin_top = 12.0
+content_margin_right = 22.0
+content_margin_bottom = 12.0
+bg_color = Color(0.025, 0.04, 0.065, 0.94)
+border_width_left = 3
+border_color = Color(0.93, 0.73, 0.42, 1)
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+
+[node name="BackstageRight" type="Node3D" unique_id=174556249]
+
+[node name="Shell" type="StaticBody3D" parent="." unique_id=1497755165]
+
+[node name="FloorCollision" type="CollisionShape3D" parent="Shell" unique_id=324210474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+shape = SubResource("Floor")
+
+[node name="BackCollision" type="CollisionShape3D" parent="Shell" unique_id=883769605]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, -2.6)
+shape = SubResource("EndWall")
+
+[node name="LeftCollision" type="CollisionShape3D" parent="Shell" unique_id=354210011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1, 1.6, 0)
+shape = SubResource("SideWall")
+
+[node name="RightCollision" type="CollisionShape3D" parent="Shell" unique_id=514196829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.1, 1.6, 0)
+shape = SubResource("SideWall")
+
+[node name="FrontCollision" type="CollisionShape3D" parent="Shell" unique_id=1740276224]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 2.6)
+shape = SubResource("EndWall")
+
+[node name="CeilingCollision" type="CollisionShape3D" parent="Shell" unique_id=2016186508]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.3, 0)
+shape = SubResource("Ceiling")
+
+[node name="Lighting" type="Node3D" parent="." unique_id=988360097]
+
+[node name="CeilingFixture" type="Node3D" parent="Lighting" unique_id=764020517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.05, 0)
+
+[node name="32_ceiling_strip_light" type="Node3D" parent="Lighting/CeilingFixture" unique_id=1446035744]
+metadata/extras = {
+"asset_id": "32_ceiling_strip_light",
+"reference": "references/",
+"title_ru": "Линейный потолочный светильник",
+"units": "metres"
+}
+
+[node name="CeilingKey" type="OmniLight3D" parent="Lighting" unique_id=1218655611]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.85, 0)
+light_color = Color(1, 0.88, 0.73, 1)
+light_energy = 1.15
+light_bake_mode = 0
+shadow_enabled = true
+shadow_bias = 0.04
+shadow_normal_bias = 0.35
+omni_range = 6.0
+omni_attenuation = 0.8
+
+[node name="RoomFill" type="OmniLight3D" parent="Lighting" unique_id=619988138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 1.8, 1.3)
+light_color = Color(0.92, 0.95, 1, 1)
+light_bake_mode = 0
+
+[node name="RoomReflections" type="ReflectionProbe" parent="Lighting" unique_id=1838069978]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+intensity = 0.7
+max_distance = 8.0
+size = Vector3(6.2, 3.2, 5.2)
+box_projection = true
+interior = true
+
+[node name="VanityFar" type="Node3D" parent="." unique_id=1424766929]
+transform = Transform3D(7.54979e-08, 0, 1, 0, 1, 0, -1, 0, 7.54979e-08, -2.55, 0, -1.2)
+
+[node name="Table" type="StaticBody3D" parent="VanityFar" unique_id=167230587]
+
+[node name="Collision" type="CollisionShape3D" parent="VanityFar/Table" unique_id=1076112652]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.41, 0)
+shape = SubResource("Shape")
+
+[node name="MirrorFrame" type="StaticBody3D" parent="VanityFar" unique_id=532713114]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, -0.3)
+
+[node name="Collision" type="CollisionShape3D" parent="VanityFar/MirrorFrame" unique_id=615931431]
+shape = SubResource("MirrorShape")
+
+[node name="MirrorFill" type="OmniLight3D" parent="VanityFar" unique_id=2117349299]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0.35)
+light_color = Color(1, 0.83, 0.62, 1)
+light_energy = 0.35
+light_bake_mode = 0
+omni_range = 2.7
+
+[node name="VanityNear" type="Node3D" parent="." unique_id=148147838]
+transform = Transform3D(7.54979e-08, 0, 1, 0, 1, 0, -1, 0, 7.54979e-08, -2.55, 0, 1)
+
+[node name="Table" type="StaticBody3D" parent="VanityNear" unique_id=1359274872]
+
+[node name="Collision" type="CollisionShape3D" parent="VanityNear/Table" unique_id=2083244813]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.41, 0)
+shape = SubResource("Shape")
+
+[node name="MirrorFrame" type="StaticBody3D" parent="VanityNear" unique_id=2112488132]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, -0.3)
+
+[node name="Collision" type="CollisionShape3D" parent="VanityNear/MirrorFrame" unique_id=136099098]
+shape = SubResource("MirrorShape")
+
+[node name="MirrorFill" type="OmniLight3D" parent="VanityNear" unique_id=297651993]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0.35)
+light_color = Color(1, 0.83, 0.62, 1)
+light_energy = 0.35
+light_bake_mode = 0
+omni_range = 2.7
+
+[node name="ChairFar" type="StaticBody3D" parent="." unique_id=65288413]
+transform = Transform3D(7.54979e-08, 0, -1, 0, 1, 0, 1, 0, 7.54979e-08, -1.5, 0, -1.2)
+
+[node name="Model" type="Node3D" parent="ChairFar" unique_id=128981487]
+
+[node name="02_folding_chair_open" type="Node3D" parent="ChairFar/Model" unique_id=675382938]
+metadata/extras = {
+"asset_id": "02_folding_chair_open",
+"reference": "references/",
+"title_ru": "Складной стул — раскрыт",
+"units": "metres"
+}
+
+[node name="Collision" type="CollisionShape3D" parent="ChairFar" unique_id=1642654783]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0)
+shape = SubResource("BoxShape3D_i3amh")
+
+[node name="ChairNear" type="StaticBody3D" parent="." unique_id=189101701]
+transform = Transform3D(7.54979e-08, 0, -1, 0, 1, 0, 1, 0, 7.54979e-08, -1.5, 0, 1)
+
+[node name="Model" type="Node3D" parent="ChairNear" unique_id=1651435976]
+
+[node name="02_folding_chair_open" type="Node3D" parent="ChairNear/Model" unique_id=155447574]
+metadata/extras = {
+"asset_id": "02_folding_chair_open",
+"reference": "references/",
+"title_ru": "Складной стул — раскрыт",
+"units": "metres"
+}
+
+[node name="Collision" type="CollisionShape3D" parent="ChairNear" unique_id=421708416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0)
+shape = SubResource("BoxShape3D_i3amh")
+
+[node name="PinkGrandPiano" type="StaticBody3D" parent="." unique_id=1948617074]
+transform = Transform3D(-1, 0, -3.2584137e-07, 0, 1, 0, 3.2584137e-07, 0, -1, 1.45, 0, 1.35)
+
+[node name="Body" type="CSGPolygon3D" parent="PinkGrandPiano" unique_id=1739306074]
+transform = Transform3D(1, 0, 0, 0, 7.54979e-08, -1, 0, 1, 7.54979e-08, 0, 0.73, 0)
+polygon = PackedVector2Array(-0.7, 0.58, -0.7, -0.72, -0.66, -0.91, -0.53, -1.02, -0.32, -1.04, -0.12, -0.99, 0.02, -0.88, 0.1, -0.68, 0.15, -0.44, 0.26, -0.23, 0.43, -0.09, 0.61, 0.03, 0.7, 0.19, 0.7, 0.58)
+depth = 0.2
+material = SubResource("PinkPaint")
+
+[node name="Lid" type="CSGPolygon3D" parent="PinkGrandPiano" unique_id=729720672]
+transform = Transform3D(1, 0, 0, 0, 7.54979e-08, -1, 0, 1, 7.54979e-08, 0, 0.94, 0)
+polygon = PackedVector2Array(-0.71, 0.59, -0.71, -0.72, -0.67, -0.92, -0.54, -1.03, -0.32, -1.05, -0.11, -1, 0.03, -0.89, 0.11, -0.69, 0.16, -0.45, 0.27, -0.24, 0.44, -0.1, 0.62, 0.02, 0.71, 0.18, 0.71, 0.59)
+depth = 0.025
+material = SubResource("PinkLid")
+
+[node name="Keys01" type="Node3D" parent="PinkGrandPiano" unique_id=784537174]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.532, 0.813, 0.725)
+
+[node name="Keys02" type="Node3D" parent="PinkGrandPiano" unique_id=1848027506]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.266, 0.813, 0.725)
+
+[node name="Keys03" type="Node3D" parent="PinkGrandPiano" unique_id=571855995]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.813, 0.725)
+
+[node name="Keys04" type="Node3D" parent="PinkGrandPiano" unique_id=1588761342]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.266, 0.813, 0.725)
+
+[node name="Collision" type="CollisionShape3D" parent="PinkGrandPiano" unique_id=1687017589]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.51, -0.08)
+shape = SubResource("BoxShape3D_8xh61")
+
+[node name="PianoBench" type="StaticBody3D" parent="." unique_id=1194055017]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.45, 0, 0.05)
+
+[node name="Collision" type="CollisionShape3D" parent="PianoBench" unique_id=1453870682]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
+shape = SubResource("BoxShape3D_26jr5")
+
+[node name="Programme" type="Node3D" parent="." unique_id=1922746898]
+transform = Transform3D(0.26749888, 0, 0.9635582, 0, 1, 0, -0.9635582, 0, 0.26749888, -2.5, 0.821, -1.45)
+
+[node name="17_performance_programme" type="Node3D" parent="Programme" unique_id=1712283244]
+metadata/extras = {
+"asset_id": "17_performance_programme",
+"reference": "references/",
+"title_ru": "Программа выступления",
+"units": "metres"
+}
+
+[node name="WaterBottle" type="Node3D" parent="." unique_id=1701537577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0.82, 1.55)
+
+[node name="16_water_bottle" type="Node3D" parent="WaterBottle" unique_id=1604085234]
+metadata/extras = {
+"asset_id": "16_water_bottle",
+"reference": "references/",
+"title_ru": "Бутылка воды",
+"units": "metres"
+}
+
+[node name="Kneepads" type="Node3D" parent="." unique_id=349579811]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6, 0.82, 0.6)
+
+[node name="15_kneepads_pair" type="Node3D" parent="Kneepads" unique_id=670368913]
+metadata/extras = {
+"asset_id": "15_kneepads_pair",
+"reference": "references/",
+"title_ru": "Парные танцевальные наколенники",
+"units": "metres"
+}
+
+[node name="Door" type="Node3D" parent="." unique_id=785991985]
+transform = Transform3D(-1, 0, -3.2584137e-07, 0, 1, 0, 3.2584137e-07, 0, -1, -0.7, 0, 2.44)
+
+[node name="Sign" type="Label3D" parent="Door" unique_id=1977625052]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.53, 0.065)
+layers = 2
+pixel_size = 0.0025
+modulate = Color(0.95, 0.88, 0.69, 1)
+text = "В ЗАЛ"
+font_size = 40
+outline_size = 6
+
+[node name="Arrival" type="Marker3D" parent="." unique_id=1841768342]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.03, 0.65)
+
+[node name="OverviewCamera" type="Camera3D" parent="." unique_id=741066776]
+transform = Transform3D(0.9950042, -0.043424096, 0.08989472, 0, 0.90044713, 0.43496552, -0.09983342, -0.4327925, 0.89594865, 0.8, 4.4, 6.7)
+cull_mask = 1048569
+fov = 49.0
+far = 20.0
+
+[node name="Exit" type="Area3D" parent="." unique_id=1792328624]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.95, 1.75)
+collision_layer = 0
+script = ExtResource("1_xn1bt")
+
+[node name="Reach" type="CollisionShape3D" parent="Exit" unique_id=1640668658]
+shape = SubResource("Shape_reach")
+
+[node name="Prompt" type="CanvasLayer" parent="Exit" unique_id=2036549510]
+layer = 2
+
+[node name="Panel" type="PanelContainer" parent="Exit/Prompt" unique_id=1947189500]
+visible = false
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -185.0
+offset_top = -112.0
+offset_right = 185.0
+offset_bottom = -63.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Style_prompt")
+
+[node name="Text" type="Label" parent="Exit/Prompt/Panel" unique_id=48798100]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.7, 1)
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+
+[node name="Batch0" type="MeshInstance3D" parent="." unique_id=826709581]
+mesh = ExtResource("2_lh8xn")
+
+[node name="Batch1" type="MeshInstance3D" parent="." unique_id=1697464395]
+layers = 8
+mesh = ExtResource("3_a2cvq")
+
+[node name="Batch2" type="MeshInstance3D" parent="." unique_id=365237785]
+layers = 2
+mesh = ExtResource("4_4yyna")
+
+[node name="Batch3" type="MeshInstance3D" parent="." unique_id=352675266]
+layers = 4
+mesh = ExtResource("5_42ls3")
+
+[node name="Batch4" type="MeshInstance3D" parent="." unique_id=667889238]
+cast_shadow = 0
+mesh = ExtResource("6_l1iv4")

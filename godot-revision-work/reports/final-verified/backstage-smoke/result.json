@@ -1,0 +1,10 @@
+{
+  "name": "backstage_smoke",
+  "exit": 0,
+  "pass_lines": 27,
+  "errors": [],
+  "summaries": [
+    "BACKSTAGE RESULT: 27 checks, 0 failures: []"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-verified/backstage-smoke/run.log"
+}

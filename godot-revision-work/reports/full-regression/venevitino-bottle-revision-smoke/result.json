@@ -1,0 +1,10 @@
+{
+  "name": "venevitino_bottle_revision_smoke",
+  "exit": 0,
+  "pass_lines": 61,
+  "errors": [],
+  "summaries": [
+    "BOTTLE HUNT RESULT 61 checks; failures=[]"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/full-regression/venevitino-bottle-revision-smoke/run.log"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "gift_review_smoke",
+  "exit": 1,
+  "pass_lines": 45,
+  "errors": [
+    "FAIL Escape pauses ride instead of leaving",
+    "FAIL Escape resumes same ride",
+    "FAIL Return trip retains distance, energy and basket across pause",
+    "FAIL Low energy locks sprint instead of flickering every frame"
+  ],
+  "summaries": [
+    "GIFT REVIEW: 49 checks, 4 failures"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/full-regression/gift-review-smoke/run.log"
+}

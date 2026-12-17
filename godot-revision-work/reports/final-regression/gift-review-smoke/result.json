@@ -1,0 +1,10 @@
+{
+  "name": "gift_review_smoke",
+  "exit": 0,
+  "pass_lines": 49,
+  "errors": [],
+  "summaries": [
+    "GIFT REVIEW: 49 checks, 0 failures"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/final-regression/gift-review-smoke/run.log"
+}

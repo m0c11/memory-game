@@ -1,0 +1,16 @@
+{
+  "name": "bottle_hunt_smoke",
+  "exit": 1,
+  "pass_lines": 56,
+  "errors": [
+    "FAIL 20 bottles, empty counter",
+    "FAIL E collects, hides bottle and updates counter",
+    "FAIL all 20 collected",
+    "FAIL completed state survives further input",
+    "FAIL completion banner clears but objective stays complete"
+  ],
+  "summaries": [
+    "BOTTLE HUNT RESULT 61 checks; failures=[\"20 bottles, empty counter\", \"E collects, hides bottle and updates counter\", \"all 20 collected\", \"completed state survives further input\", \"completion banner clears but objective stays complete\"]"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/full-regression/bottle-hunt-smoke/run.log"
+}

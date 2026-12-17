@@ -1,0 +1,1055 @@
+[gd_scene format=3]
+
+[sub_resource type="StyleBoxFlat" id="back"]
+bg_color = Color(0.025,0.028,0.055,1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_left = 10
+corner_radius_bottom_right = 10
+
+border_width_bottom = 3
+border_color = Color(0.55,0.39,0.23,1)
+
+[sub_resource type="StyleBoxFlat" id="note"]
+bg_color = Color(1,1,1,1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_left = 10
+corner_radius_bottom_right = 10
+
+border_width_bottom = 3
+border_color = Color(0.12,0.12,0.2,1)
+
+[sub_resource type="StyleBoxFlat" id="result"]
+bg_color = Color(0.055,0.065,0.12,1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_left = 10
+corner_radius_bottom_right = 10
+
+border_width_bottom = 3
+border_color = Color(1,0.76,0.37,1)
+
+[sub_resource type="StyleBoxFlat" id="energy"]
+bg_color = Color(0.42,1,0.55,1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_left = 10
+corner_radius_bottom_right = 10
+
+[sub_resource type="StyleBoxFlat" id="track"]
+bg_color = Color(0.12,0.14,0.22,1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_left = 10
+corner_radius_bottom_right = 10
+
+[node name="Rhythm" type="Panel"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 360.0
+offset_right = 1280.0
+offset_bottom = 720.0
+theme_override_styles/panel = SubResource("back")
+mouse_filter = 2
+
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 12.0
+offset_right = 330.0
+offset_bottom = 48.0
+text = "ВМЕСТЕ В РИТМЕ"
+theme_override_font_sizes/font_size = 24
+mouse_filter = 2
+
+
+[node name="Score" type="Label" parent="."]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 66.0
+offset_right = 320.0
+offset_bottom = 113.0
+text = "000000"
+theme_override_font_sizes/font_size = 38
+mouse_filter = 2
+
+
+[node name="Combo" type="Label" parent="."]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 116.0
+offset_right = 330.0
+offset_bottom = 150.0
+text = "КОМБО  ×0"
+theme_override_font_sizes/font_size = 24
+mouse_filter = 2
+
+
+[node name="Feedback" type="Label" parent="."]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 161.0
+offset_right = 340.0
+offset_bottom = 201.0
+text = "Приготовься…"
+theme_override_font_sizes/font_size = 30
+mouse_filter = 2
+
+
+[node name="EnergyLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 221.0
+offset_right = 320.0
+offset_bottom = 247.0
+text = "СИЛЫ"
+theme_override_font_sizes/font_size = 17
+mouse_filter = 2
+
+
+[node name="Energy" type="ProgressBar" parent="."]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 255.0
+offset_right = 320.0
+offset_bottom = 271.0
+show_percentage = false
+value = 100.0
+theme_override_styles/fill = SubResource("energy")
+theme_override_styles/background = SubResource("track")
+
+
+[node name="Misses" type="Label" parent="."]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 283.0
+offset_right = 350.0
+offset_bottom = 313.0
+text = "МИМО  0   ·   ЛУЧШЕЕ  0"
+theme_override_font_sizes/font_size = 17
+mouse_filter = 2
+
+
+[node name="Hint" type="Label" parent="."]
+layout_mode = 0
+offset_left = 930.0
+offset_top = 82.0
+offset_right = 1260.0
+offset_bottom = 244.0
+text = "Нажимай у золотой линии\n← / A   ↓ / S   ↑ / W   → / D\n\nPerfect  ±75 мс\nGood  ±140 мс\nOK  ±240 мс"
+theme_override_font_sizes/font_size = 18
+mouse_filter = 2
+autowrap_mode = 2
+
+
+[node name="Mode" type="Label" parent="."]
+layout_mode = 0
+offset_left = 930.0
+offset_top = 250.0
+offset_right = 1260.0
+offset_bottom = 314.0
+text = "Танцуй. Держи ритм."
+theme_override_font_sizes/font_size = 19
+mouse_filter = 2
+autowrap_mode = 2
+
+
+[node name="Watch" type="Button" parent="."]
+layout_mode = 0
+offset_left = 960.0
+offset_top = 14.0
+offset_right = 1248.0
+offset_bottom = 54.0
+text = "Просто смотреть"
+focus_mode = 0
+mouse_default_cursor_shape = 2
+
+
+[node name="Timing" type="ProgressBar" parent="."]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 335.0
+offset_right = 1240.0
+offset_bottom = 341.0
+max_value = 1.0
+show_percentage = false
+
+
+[node name="Lanes" type="Control" parent="."]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1280.0
+offset_bottom = 360.0
+mouse_filter = 2
+
+
+[node name="Lane0" type="ColorRect" parent="Lanes"]
+layout_mode = 0
+offset_left = 380.0
+offset_top = 54.0
+offset_right = 496.0
+offset_bottom = 311.0
+color = Color(0.349,0.851,1,0.09)
+mouse_filter = 2
+
+
+[node name="Flash" type="ColorRect" parent="Lanes/Lane0"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 116.0
+offset_bottom = 257.0
+color = Color(0.349,0.851,1,0.0)
+mouse_filter = 2
+
+
+[node name="Receptor" type="Label" parent="Lanes/Lane0"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 202.0
+offset_right = 116.0
+offset_bottom = 250.0
+text = "←"
+theme_override_font_sizes/font_size = 34
+mouse_filter = 2
+horizontal_alignment = 1
+theme_override_colors/font_color = Color(0.349,0.851,1,0.65)
+
+
+[node name="Key0" type="Label" parent="."]
+layout_mode = 0
+offset_left = 380.0
+offset_top = 310.0
+offset_right = 496.0
+offset_bottom = 336.0
+text = "← / A"
+theme_override_font_sizes/font_size = 19
+mouse_filter = 2
+horizontal_alignment = 1
+
+
+[node name="Lane1" type="ColorRect" parent="Lanes"]
+layout_mode = 0
+offset_left = 508.0
+offset_top = 54.0
+offset_right = 624.0
+offset_bottom = 311.0
+color = Color(0.42,1,0.549,0.09)
+mouse_filter = 2
+
+
+[node name="Flash" type="ColorRect" parent="Lanes/Lane1"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 116.0
+offset_bottom = 257.0
+color = Color(0.42,1,0.549,0.0)
+mouse_filter = 2
+
+
+[node name="Receptor" type="Label" parent="Lanes/Lane1"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 202.0
+offset_right = 116.0
+offset_bottom = 250.0
+text = "↓"
+theme_override_font_sizes/font_size = 34
+mouse_filter = 2
+horizontal_alignment = 1
+theme_override_colors/font_color = Color(0.42,1,0.549,0.65)
+
+
+[node name="Key1" type="Label" parent="."]
+layout_mode = 0
+offset_left = 508.0
+offset_top = 310.0
+offset_right = 624.0
+offset_bottom = 336.0
+text = "↓ / S"
+theme_override_font_sizes/font_size = 19
+mouse_filter = 2
+horizontal_alignment = 1
+
+
+[node name="Lane2" type="ColorRect" parent="Lanes"]
+layout_mode = 0
+offset_left = 636.0
+offset_top = 54.0
+offset_right = 752.0
+offset_bottom = 311.0
+color = Color(1,0.549,0.851,0.09)
+mouse_filter = 2
+
+
+[node name="Flash" type="ColorRect" parent="Lanes/Lane2"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 116.0
+offset_bottom = 257.0
+color = Color(1,0.549,0.851,0.0)
+mouse_filter = 2
+
+
+[node name="Receptor" type="Label" parent="Lanes/Lane2"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 202.0
+offset_right = 116.0
+offset_bottom = 250.0
+text = "↑"
+theme_override_font_sizes/font_size = 34
+mouse_filter = 2
+horizontal_alignment = 1
+theme_override_colors/font_color = Color(1,0.549,0.851,0.65)
+
+
+[node name="Key2" type="Label" parent="."]
+layout_mode = 0
+offset_left = 636.0
+offset_top = 310.0
+offset_right = 752.0
+offset_bottom = 336.0
+text = "↑ / W"
+theme_override_font_sizes/font_size = 19
+mouse_filter = 2
+horizontal_alignment = 1
+
+
+[node name="Lane3" type="ColorRect" parent="Lanes"]
+layout_mode = 0
+offset_left = 764.0
+offset_top = 54.0
+offset_right = 880.0
+offset_bottom = 311.0
+color = Color(1,0.722,0.302,0.09)
+mouse_filter = 2
+
+
+[node name="Flash" type="ColorRect" parent="Lanes/Lane3"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 116.0
+offset_bottom = 257.0
+color = Color(1,0.722,0.302,0.0)
+mouse_filter = 2
+
+
+[node name="Receptor" type="Label" parent="Lanes/Lane3"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 202.0
+offset_right = 116.0
+offset_bottom = 250.0
+text = "→"
+theme_override_font_sizes/font_size = 34
+mouse_filter = 2
+horizontal_alignment = 1
+theme_override_colors/font_color = Color(1,0.722,0.302,0.65)
+
+
+[node name="Key3" type="Label" parent="."]
+layout_mode = 0
+offset_left = 764.0
+offset_top = 310.0
+offset_right = 880.0
+offset_bottom = 336.0
+text = "→ / D"
+theme_override_font_sizes/font_size = 19
+mouse_filter = 2
+horizontal_alignment = 1
+
+
+[node name="HitLine" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 370.0
+offset_top = 280.0
+offset_right = 890.0
+offset_bottom = 284.0
+color = Color(1,0.81,0.39,1)
+mouse_filter = 2
+
+
+[node name="NotePool" type="Control" parent="."]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 48.0
+offset_right = 1280.0
+offset_bottom = 310.0
+mouse_filter = 2
+clip_contents = true
+
+
+[node name="Note00" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note00"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note01" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note01"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note02" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note02"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note03" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note03"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note04" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note04"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note05" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note05"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note06" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note06"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note07" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note07"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note08" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note08"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note09" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note09"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note10" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note10"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note11" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note11"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note12" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note12"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note13" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note13"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note14" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note14"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note15" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note15"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note16" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note16"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note17" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note17"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note18" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note18"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note19" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note19"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note20" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note20"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note21" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note21"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note22" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note22"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Note23" type="Panel" parent="NotePool"]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 0.0
+offset_right = 488.0
+offset_bottom = 44.0
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("note")
+
+
+[node name="Glyph" type="Label" parent="NotePool/Note23"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 45.0
+text = "←"
+theme_override_font_sizes/font_size = 36
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_colors/font_color = Color(0.025,0.035,0.06,1)
+
+
+[node name="Result" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 270.0
+offset_top = 30.0
+offset_right = 1010.0
+offset_bottom = 320.0
+visible = false
+mouse_filter = 0
+theme_override_styles/panel = SubResource("result")
+
+
+[node name="Heading" type="Label" parent="Result"]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 18.0
+offset_right = 715.0
+offset_bottom = 62.0
+text = "Танец получился!"
+theme_override_font_sizes/font_size = 30
+mouse_filter = 2
+horizontal_alignment = 1
+
+
+[node name="Summary" type="Label" parent="Result"]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 76.0
+offset_right = 710.0
+offset_bottom = 181.0
+text = ""
+theme_override_font_sizes/font_size = 21
+mouse_filter = 2
+horizontal_alignment = 1
+
+
+[node name="Retry" type="Button" parent="Result"]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 213.0
+offset_right = 242.0
+offset_bottom = 266.0
+text = "Ещё раз"
+focus_mode = 0
+mouse_default_cursor_shape = 2
+
+
+[node name="Continue" type="Button" parent="Result"]
+layout_mode = 0
+offset_left = 264.0
+offset_top = 213.0
+offset_right = 710.0
+offset_bottom = 266.0
+text = "К нашим · дальше"
+focus_mode = 0
+mouse_default_cursor_shape = 2
+
+
+[node name="Watch" type="Button" parent="Result"]
+layout_mode = 0
+offset_left = 264.0
+offset_top = 213.0
+offset_right = 710.0
+offset_bottom = 266.0
+text = "Смотреть без оценок"
+focus_mode = 0
+mouse_default_cursor_shape = 2
+

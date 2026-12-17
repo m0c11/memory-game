@@ -1,0 +1,17 @@
+[
+  {
+    "name": "visual_style_smoke",
+    "exit": 1,
+    "pass_lines": 0,
+    "errors": [
+      "FAIL Polet increases tonal separation without blurring pixels",
+      "FAIL Polet retains distinct warm and green colors",
+      "FAIL Night keeps atmosphere without washing out nearby detail",
+      "FAIL December background loses excessive dark overlay"
+    ],
+    "summaries": [
+      "VISUAL STYLE: 4 checks, 4 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/style-red/visual-style-smoke/run.log"
+  }
+]

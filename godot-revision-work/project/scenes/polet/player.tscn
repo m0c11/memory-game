@@ -1,0 +1,33 @@
+[gd_scene load_steps=6 format=3]
+[ext_resource type="Script" path="res://scripts/polet/player.gd" id="1"]
+[ext_resource type="SpriteFrames" path="res://assets/polet/characters/heroine.tres" id="2"]
+[ext_resource type="Material" path="res://resources/polet/coat.tres" id="3"]
+[ext_resource type="AudioStream" path="res://assets/polet/audio/step.wav" id="4"]
+[sub_resource type="CircleShape2D" id="Feet"]
+radius = 8.0
+[node name="Player" type="CharacterBody2D" groups=["polet_player"]]
+script = ExtResource("1")
+texture_filter = 1
+collision_layer = 2
+collision_mask = 1
+motion_mode = 1
+
+[node name="Shadow" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-10,0,-7,-3,0,-4,7,-3,10,0,7,3,0,4,-7,3)
+color = Color(0.03,0.05,0.06,0.25)
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+position = Vector2(0,-23)
+sprite_frames = ExtResource("2")
+animation = &"idle_down"
+autoplay = "idle_down"
+material = ExtResource("3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("Feet")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(2,2)
+[node name="Step" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4")
+volume_db = -20.0

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "bottle_hunt_smoke",
+    "exit": 0,
+    "pass_lines": 61,
+    "errors": [],
+    "summaries": [
+      "BOTTLE HUNT RESULT 61 checks; failures=[]"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/compat-tests/bottle-hunt-smoke/run.log"
+  },
+  {
+    "name": "organizer_smoke",
+    "exit": 0,
+    "pass_lines": 60,
+    "errors": [],
+    "summaries": [
+      "ORGANIZER RESULT 60 checks; failures=[]"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/compat-tests/organizer-smoke/run.log"
+  },
+  {
+    "name": "gift_review_smoke",
+    "exit": 124,
+    "pass_lines": 7,
+    "errors": [
+      "SCRIPT ERROR: Invalid call. Nonexistent function 'append' in base 'Dictionary'."
+    ],
+    "summaries": [],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/compat-tests/gift-review-smoke/run.log"
+  },
+  {
+    "name": "journey_smoke",
+    "exit": 0,
+    "pass_lines": 83,
+    "errors": [],
+    "summaries": [
+      "JOURNEY MAP: 83 checks, 0 failures"
+    ],
+    "log": "/home/w0rn/Изображения/godot-revision-work/reports/compat-tests/journey-smoke/run.log"
+  }
+]

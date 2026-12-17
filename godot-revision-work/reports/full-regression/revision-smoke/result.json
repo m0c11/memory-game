@@ -1,0 +1,10 @@
+{
+  "name": "revision_smoke",
+  "exit": 0,
+  "pass_lines": 0,
+  "errors": [],
+  "summaries": [
+    "REVISION: 350 checks, 0 failures"
+  ],
+  "log": "/home/w0rn/Изображения/godot-revision-work/reports/full-regression/revision-smoke/run.log"
+}
