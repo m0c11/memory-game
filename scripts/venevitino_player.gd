@@ -2,6 +2,8 @@ extends "res://scripts/capsule_player.gd"
 ## Only player controls. All terrain, furniture, lights and cameras are saved scenes.
 
 @onready var flashlight: SpotLight3D = $Head/FirstPersonCamera/Flashlight
+@onready var beam_probe: RayCast3D = $Head/FirstPersonCamera/BeamProbe
+@onready var normal_energy := flashlight.light_energy
 var night_environment: Environment
 var night_ambient_color: Color
 var night_ambient_energy: float
@@ -10,6 +12,7 @@ var interaction_enabled: bool = true
 
 func _ready() -> void:
 	super._ready()
+	beam_probe.add_exception(self)
 	first_person = true
 	visual.hide()
 	first_person_camera.make_current()
@@ -26,6 +29,13 @@ func _physics_process(delta: float) -> void:
 		velocity = Vector3.ZERO
 		return
 	super._physics_process(delta)
+	if flashlight.visible:
+		# Protect highlights on nearby walls without reducing the outdoor beam.
+		var strength := 1.0
+		if beam_probe.is_colliding():
+			var distance := beam_probe.global_position.distance_to(beam_probe.get_collision_point())
+			strength = lerpf(0.07, 1.0, smoothstep(0.4, 5.0, distance))
+		flashlight.light_energy = lerpf(flashlight.light_energy, normal_energy * strength, 1.0-exp(-14.0*delta))
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("toggle_flashlight") and not event.is_echo():

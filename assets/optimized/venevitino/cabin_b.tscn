@@ -1,5 +1,9 @@
 [gd_scene format=4]
 
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/shadow_shell.res" id="shadow"]
+
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/cabin_far.res" id="far"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/room_accents.res" id="rug"]
 [ext_resource type="Texture2D" path="res://assets/venevitino/models/window_120x140_trim_basecolor.png" id="1_s42vf"]
 [ext_resource type="Texture2D" path="res://assets/venevitino/models/window_120x140_trim_orm.png" id="2_m1sdw"]
 [ext_resource type="Texture2D" path="res://assets/venevitino/models/window_120x140_trim_normal.png" id="3_kujcv"]
@@ -345,6 +349,7 @@ visibility_range_end_margin = 5.0
 metadata/render_distance = 90.0
 
 [node name="Window_frame_glazing" type="MeshInstance3D" parent="Structure/Window00/window_120x140" unique_id=1898771090 groups=["distance_culled"]]
+visibility_parent = NodePath("../../../../DistantCabin")
 visibility_range_end = 90.0
 visibility_range_end_margin = 5.0
 mesh = SubResource("ArrayMesh_owmu3")
@@ -382,6 +387,7 @@ visibility_range_end_margin = 5.0
 metadata/render_distance = 90.0
 
 [node name="Window_frame_glazing" type="MeshInstance3D" parent="Structure/Window01/window_120x140" unique_id=1722493337 groups=["distance_culled"]]
+visibility_parent = NodePath("../../../../DistantCabin")
 visibility_range_end = 90.0
 visibility_range_end_margin = 5.0
 mesh = SubResource("ArrayMesh_owmu3")
@@ -419,6 +425,7 @@ visibility_range_end_margin = 5.0
 metadata/render_distance = 90.0
 
 [node name="Window_frame_glazing" type="MeshInstance3D" parent="Structure/Window02/window_120x140" unique_id=282771091 groups=["distance_culled"]]
+visibility_parent = NodePath("../../../../DistantCabin")
 visibility_range_end = 90.0
 visibility_range_end_margin = 5.0
 mesh = SubResource("ArrayMesh_owmu3")
@@ -456,6 +463,7 @@ visibility_range_end_margin = 5.0
 metadata/render_distance = 90.0
 
 [node name="Window_frame_glazing" type="MeshInstance3D" parent="Structure/Window03/window_120x140" unique_id=2144383093 groups=["distance_culled"]]
+visibility_parent = NodePath("../../../../DistantCabin")
 visibility_range_end = 90.0
 visibility_range_end_margin = 5.0
 mesh = SubResource("ArrayMesh_owmu3")
@@ -493,6 +501,7 @@ visibility_range_end_margin = 5.0
 metadata/render_distance = 90.0
 
 [node name="Window_frame_glazing" type="MeshInstance3D" parent="Structure/Window04/window_120x140" unique_id=2004121448 groups=["distance_culled"]]
+visibility_parent = NodePath("../../../../DistantCabin")
 visibility_range_end = 90.0
 visibility_range_end_margin = 5.0
 mesh = SubResource("ArrayMesh_owmu3")
@@ -530,6 +539,7 @@ visibility_range_end_margin = 5.0
 metadata/render_distance = 90.0
 
 [node name="Window_frame_glazing" type="MeshInstance3D" parent="Structure/Window05/window_120x140" unique_id=565183845 groups=["distance_culled"]]
+visibility_parent = NodePath("../../../../DistantCabin")
 visibility_range_end = 90.0
 visibility_range_end_margin = 5.0
 mesh = SubResource("ArrayMesh_owmu3")
@@ -567,6 +577,7 @@ visibility_range_end_margin = 5.0
 metadata/render_distance = 90.0
 
 [node name="Window_frame_glazing" type="MeshInstance3D" parent="Structure/Window06/window_120x140" unique_id=754960261 groups=["distance_culled"]]
+visibility_parent = NodePath("../../../../DistantCabin")
 visibility_range_end = 90.0
 visibility_range_end_margin = 5.0
 mesh = SubResource("ArrayMesh_owmu3")
@@ -604,6 +615,7 @@ visibility_range_end_margin = 5.0
 metadata/render_distance = 90.0
 
 [node name="Window_frame_glazing" type="MeshInstance3D" parent="Structure/Window07/window_120x140" unique_id=1367195512 groups=["distance_culled"]]
+visibility_parent = NodePath("../../../../DistantCabin")
 visibility_range_end = 90.0
 visibility_range_end_margin = 5.0
 mesh = SubResource("ArrayMesh_owmu3")
@@ -667,10 +679,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, 0.18)
 [node name="PorchLight" type="OmniLight3D" parent="Structure" unique_id=2044958409]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 2.7, 3.9)
 light_color = Color(1, 0.64, 0.32, 1)
-light_energy = 1.8
+light_energy = 0.91
 light_bake_mode = 0
 distance_fade_enabled = true
-distance_fade_begin = 22.0
+distance_fade_begin = 10.0
+distance_fade_length = 5.0
 distance_fade_shadow = 16.0
 omni_range = 7.0
 omni_attenuation = 1.3
@@ -678,10 +691,11 @@ omni_attenuation = 1.3
 [node name="InteriorLight" type="OmniLight3D" parent="Structure" unique_id=1860908865]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.75, -0.2)
 light_color = Color(1, 0.64, 0.32, 1)
-light_energy = 1.5
+light_energy = 0.57
 light_bake_mode = 0
 distance_fade_enabled = true
-distance_fade_begin = 22.0
+distance_fade_begin = 10.0
+distance_fade_length = 5.0
 distance_fade_shadow = 16.0
 omni_range = 5.2
 omni_attenuation = 1.3
@@ -1080,6 +1094,7 @@ visibility_range_end_margin = 5.0
 metadata/render_distance = 90.0
 
 [node name="StaticBatch0" type="MeshInstance3D" parent="." unique_id=1552293064 groups=["distance_culled"]]
+visibility_parent = NodePath("../DistantCabin")
 visibility_range_end = 90.0
 visibility_range_end_margin = 5.0
 mesh = ExtResource("11_hh0je")
@@ -1424,6 +1439,7 @@ metadata/batch_parts = [{
 }]
 
 [node name="StaticBatch2" type="MeshInstance3D" parent="." unique_id=698247737 groups=["distance_culled", "overview_detail"]]
+visibility_parent = NodePath("../DistantCabin")
 visibility_range_end = 28.0
 visibility_range_end_margin = 5.0
 mesh = ExtResource("13_mqrgw")
@@ -1589,3 +1605,20 @@ metadata/batch_parts = [{
 "surface": 4,
 "target": 8
 }]
+
+[node name="DistantCabin" type="MeshInstance3D" parent="."]
+mesh = ExtResource("far")
+visibility_range_begin = 16.0
+visibility_range_begin_margin = 1.5
+cast_shadow = 0
+
+[node name="RoomAccents" type="MeshInstance3D" parent="."]
+mesh = ExtResource("rug")
+visibility_parent = NodePath("../DistantCabin")
+cast_shadow = 0
+
+[node name="WallShadow" type="MeshInstance3D" parent="."]
+visible = false
+mesh = ExtResource("shadow")
+cast_shadow = 3
+visibility_range_end = 29.0

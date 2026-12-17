@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
-[ext_resource type="ArrayMesh" path="res://assets/optimized/bush_small.res" id="1_kk30k"]
-[ext_resource type="ArrayMesh" path="res://assets/optimized/bush_large.res" id="2_cyg2a"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/bush_small.res" id="1_kk30k"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/bush_large.res" id="2_cyg2a"]
 
 [sub_resource type="MultiMesh" id="MultiMesh_hg7sg"]
 transform_format = 1

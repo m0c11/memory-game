@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
-[ext_resource type="ArrayMesh" path="res://assets/optimized/grass_clump.res" id="1_pale6"]
-[ext_resource type="ArrayMesh" path="res://assets/optimized/wildflowers.res" id="2_56sb6"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/grass_clump.res" id="1_pale6"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/wildflowers.res" id="2_56sb6"]
 
 [sub_resource type="MultiMesh" id="MultiMesh_akt4u"]
 transform_format = 1

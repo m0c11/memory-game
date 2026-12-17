@@ -35,10 +35,17 @@ func run() -> void:
 	await process_frame
 	var camera = current_scene.get_node("Player/Head/FirstPersonCamera")
 	var flashlight = camera.get_node("Flashlight")
+	var cabin = current_scene.get_node("WestCabins/Cabin01")
+	var shadow = cabin.get_node("WallShadow")
+	var shell = cabin.get_node("DistantCabin")
+	var near_mesh = cabin.get_node("StaticBatch0")
+	check(not shadow.visible and near_mesh.get_node(near_mesh.visibility_parent) == shell, "Fast preset skips shadow shells and uses linked building LOD")
 	check(camera.far == 43.0 and not flashlight.shadow_enabled, "New chapter inherits fast mode")
 	menu.item_selected.emit(flow.Graphics.BALANCED)
+	check(shadow.visible and shadow.cast_shadow == GeometryInstance3D.SHADOW_CASTING_SETTING_SHADOWS_ONLY and near_mesh.cast_shadow == GeometryInstance3D.SHADOW_CASTING_SETTING_OFF, "Balanced uses a lightweight shadow shell")
 	check(camera.far == 60.0 and flashlight.shadow_enabled and root.scaling_3d_scale == 1.0, "Restores native resolution and shadows")
 	menu.item_selected.emit(flow.Graphics.DETAIL)
+	check(not shadow.visible and near_mesh.cast_shadow == GeometryInstance3D.SHADOW_CASTING_SETTING_ON and shell.visibility_range_begin > 20.0, "Detail keeps full cabins and original shadows farther away")
 	check(camera.far == 98.0 and current_scene.get_node("MapCamera").far == 500.0, "Map camera keeps the whole camp")
 	flow.test_mode = false
 	check(flow.persist(), "Save graphics with journey")

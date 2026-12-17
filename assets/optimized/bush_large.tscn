@@ -1,6 +1,6 @@
 [gd_scene format=3]
 
-[ext_resource type="ArrayMesh" path="res://assets/optimized/bush_large_4.res" id="1_cb43y"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/bush_large.res" id="1_cb43y"]
 
 [node name="ASSET_LIBRARY" type="Node3D" unique_id=1743541942]
 

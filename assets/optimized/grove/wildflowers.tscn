@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/wildflowers.res" id="mesh"]
+
+[node name="Plant" type="Node3D"]
+
+[node name="wildflowers" type="Node3D" parent="."]
+
+[node name="wildflowers_Mesh" type="MeshInstance3D" parent="wildflowers"]
+mesh = ExtResource("mesh")

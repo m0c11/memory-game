@@ -103,6 +103,13 @@ func apply_scene_graphics() -> void:
 		camera.far = [43.0, 60.0, 98.0][graphics]
 		scene.get_node("Environment").environment.fog_depth_end = camera.far - 4.0
 		camera.get_node("Flashlight").shadow_enabled = graphics != Graphics.FAST
+		for wing in ["WestCabins","EastCabins"]:
+			for cabin in scene.get_node(wing).get_children():
+				cabin.get_node("DistantCabin").visibility_range_begin = [9.0,10.5,22.0][graphics]
+				cabin.get_node("WallShadow").visible = graphics == Graphics.BALANCED
+				cabin.get_node("StaticBatch0").cast_shadow = (
+					GeometryInstance3D.SHADOW_CASTING_SETTING_ON if graphics == Graphics.DETAIL
+					else GeometryInstance3D.SHADOW_CASTING_SETTING_OFF)
 
 func set_fullscreen(enabled: bool) -> void:
 	fullscreen = enabled

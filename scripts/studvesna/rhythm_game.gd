@@ -3,7 +3,7 @@ extends RefCounted
 const PERFECT := 0.075
 const GOOD := 0.14
 const OK := 0.24
-const LEAD := 1.35
+const LEAD := 2.0
 const COLORS := [Color("59d9ff"), Color("6bff8c"), Color("ff8cd9"), Color("ffb84d")]
 const GLYPHS := ["←", "↓", "↑", "→"]
 var notes: Array = []

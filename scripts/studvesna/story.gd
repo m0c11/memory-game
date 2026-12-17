@@ -15,6 +15,7 @@ var dance_time := 0.0
 const RhythmGame = preload("res://scripts/studvesna/rhythm_game.gd")
 var rhythm_game = RhythmGame.new()
 var chart_notes: Array = []
+var sections: Array = []
 var dance_result := false
 var dance_completed := false
 var action_epoch := 0
@@ -44,6 +45,7 @@ var save_failed := false
 func _ready() -> void:
  var chart = JSON.parse_string(FileAccess.get_file_as_string("res://resources/studvesna/rhythm.json"))
  if chart is Dictionary:
+  sections = chart["sections"]
   chart_notes = chart.get("notes",[])
   cues = chart.get("cues",[])
  for i in range(3): dialog.get_node("Option%d"%i).pressed.connect(choose.bind(i))
@@ -81,6 +83,8 @@ func fit_ui() -> void:
  var factor := minf(size.x/1280.0,size.y/720.0)
  ui.scale = Vector2.ONE*factor
  ui.position = (size-Vector2(1280,720)*factor)*0.5
+ # Preserve the show framing relative to the note field on taller monitors.
+ $Performance/ShowCamera.fov = rad_to_deg(2.0 * atan(tan(deg_to_rad(25.0)) * size.y / (720.0 * factor)))
 
 func snapshot() -> Dictionary:
  return {"version":1,"stage":int(stage),"rehearsal":rehearsal,"costume":costume_ready,"makeup":makeup_ready,"marina":spoke_marina,"gleb":spoke_gleb,"watch":watch_only}
@@ -347,7 +351,8 @@ func start_dance(watch: bool) -> void:
  rhythm.get_node("Watch").text = "Играть в ритм" if watch_only else "Просто смотреть"
  refresh()
  ui.get_node("Prompt").text = ""
- ui.get_node("Subtitle").text = "Даша · гулька и чёрный платок на бедре"
+ ui.get_node("Subtitle").text = ""
+ render_rhythm()
  save_progress()
  # Render the new materials before starting the recording's audio clock.
  if DisplayServer.get_name() == "headless": await get_tree().process_frame
@@ -357,10 +362,9 @@ func start_dance(watch: bool) -> void:
 
 func update_dance() -> void:
  if stage != Stage.DANCE or dance_result: return
- $Performance/AnimationPlayer.seek(minf(dance_time,131.74),true)
+ $Performance/AnimationPlayer.seek(dance_time,true)
  backdrop.set_shader_parameter("song_time", dance_time if flow.motion else 0.0)
  if not flow.motion: $Performance/ShowCamera.position = Vector3(0,4.1,7.6)
- ui.get_node("Subtitle").text = "Даша · гулька и чёрный платок на бедре" if dance_time < 6 else ""
  rhythm_game.advance(dance_time,watch_only)
  render_rhythm()
  if rhythm_game.failed and not watch_only: show_dance_result(false)
@@ -370,9 +374,15 @@ func render_rhythm() -> void:
  rhythm.get_node("Combo").text = "КОМБО  ×%d" % rhythm_game.combo
  rhythm.get_node("Energy").value = rhythm_game.energy
  rhythm.get_node("Misses").text = "МИМО  %d   ·   ЛУЧШЕЕ  %d" % [rhythm_game.misses,rhythm_game.max_combo]
- rhythm.get_node("Timing").value = clampf(dance_time/$DanceAudio.stream.get_length(),0,1)
+ var duration: float = $DanceAudio.stream.get_length()
+ rhythm.get_node("Timing").value = clampf(dance_time/duration,0,1)
+ var section := 0
+ while section + 1 < sections.size() and dance_time >= float(sections[section+1].time):
+  section += 1
+ rhythm.get_node("Title").text = "%02d / %02d   %s" % [section+1,sections.size(),str(sections[section].title).to_upper()]
+ rhythm.get_node("Clock").text = "%d:%02d  /  %d:%02d" % [int(dance_time/60),int(dance_time)%60,int(duration/60),roundi(duration)%60]
  rhythm.get_node("Feedback").text = "Смотрим вместе" if watch_only else (rhythm_game.feedback if dance_time-rhythm_game.feedback_time < 0.8 else "Лови стрелки!")
- rhythm.get_node("Mode").text = "Без оценок и штрафов.\nМожно вернуться к игре." if watch_only else "Танцуй. Держи ритм."
+ rhythm.get_node("Mode").text = "Без оценок и штрафов.\nМожно вернуться к игре." if watch_only else ("Даша · гулька и чёрный платок на бедре" if dance_time < 6.0 else ["Поймай ритм", "Чередуй руки", "Держи серию!"][section])
  rhythm.get_node("Watch").text = "Играть в ритм" if watch_only else "Просто смотреть"
  for lane in range(4):
   var color: Color = RhythmGame.COLORS[lane]
@@ -388,8 +398,12 @@ func render_rhythm() -> void:
   if slot >= note_panels.size(): break
   var panel: Control = note_panels[slot]
   var lane := int(note.lane)
-  # Pool starts at y=48. Note centre reaches y=282 exactly at its timestamp.
-  panel.position = Vector2(388+128*lane,212.0-remaining/RhythmGame.LEAD*234.0)
+  # Derive travel from the authored field so changes never shift the hit time.
+  var track: Control = rhythm.get_node("Lanes/Lane%d" % lane)
+  var target: ColorRect = rhythm.get_node("HitLine")
+  var line := target.position.y + target.size.y * 0.5 - track.position.y
+  var centre := Vector2(track.position.x + track.size.x * 0.5, line * (1.0 - remaining / RhythmGame.LEAD))
+  panel.position = centre - panel.size * 0.5
   panel.modulate = RhythmGame.COLORS[lane]
   panel.get_node("Glyph").text = RhythmGame.GLYPHS[lane]
   panel.show()

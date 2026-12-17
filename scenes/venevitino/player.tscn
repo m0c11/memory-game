@@ -18,13 +18,17 @@ fov = 74.0
 [node name="Flashlight" type="SpotLight3D" parent="Head/FirstPersonCamera"]
 position = Vector3(0.18, -0.14, -0.2)
 light_color = Color(1, 0.88, 0.67, 1)
-light_energy = 4.0
+light_energy = 1.65
 light_bake_mode = 0
 spot_range = 24.0
 spot_angle = 34.0
-spot_angle_attenuation = 1.35
+spot_angle_attenuation = 2.2
 shadow_enabled = true
 shadow_bias = 0.03
+
+[node name="BeamProbe" type="RayCast3D" parent="Head/FirstPersonCamera"]
+target_position = Vector3(0,0,-5)
+collision_mask = 1
 
 [node name="TorchModel" parent="Head/FirstPersonCamera" instance=ExtResource("e3")]
 position = Vector3(0.28000, -0.23000, -0.42000)

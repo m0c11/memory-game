@@ -1,6 +1,6 @@
 [gd_scene format=3]
 
-[ext_resource type="ArrayMesh" path="res://assets/optimized/birch_b_2.res" id="1_halc2"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/birch_b.res" id="1_halc2"]
 
 [node name="ASSET_LIBRARY" type="Node3D" unique_id=1295067278]
 

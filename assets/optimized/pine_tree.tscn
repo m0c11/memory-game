@@ -1,6 +1,6 @@
 [gd_scene format=3]
 
-[ext_resource type="ArrayMesh" path="res://assets/optimized/pine_tree_0.res" id="1_r53gm"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/pine_tree.res" id="1_r53gm"]
 
 [node name="ASSET_LIBRARY" type="Node3D" unique_id=1917579112]
 

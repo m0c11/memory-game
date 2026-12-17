@@ -1,6 +1,6 @@
 [gd_scene format=3]
 
-[ext_resource type="ArrayMesh" path="res://assets/optimized/broadleaf_tree_3.res" id="1_005b6"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/broadleaf_tree.res" id="1_005b6"]
 
 [node name="ASSET_LIBRARY" type="Node3D" unique_id=358126304]
 

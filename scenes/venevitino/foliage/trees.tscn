@@ -1,9 +1,9 @@
 [gd_scene format=3]
 
-[ext_resource type="ArrayMesh" path="res://assets/optimized/broadleaf_tree.res" id="1_rh2fy"]
-[ext_resource type="ArrayMesh" path="res://assets/optimized/pine_tree.res" id="2_bp768"]
-[ext_resource type="ArrayMesh" path="res://assets/optimized/birch_b.res" id="3_e0rnk"]
-[ext_resource type="ArrayMesh" path="res://assets/optimized/birch_a.res" id="4_bqqxd"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/broadleaf_tree.res" id="1_rh2fy"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/pine_tree.res" id="2_bp768"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/birch_b.res" id="3_e0rnk"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/grove/birch_a.res" id="4_bqqxd"]
 
 [sub_resource type="MultiMesh" id="MultiMesh_hx733"]
 transform_format = 1
