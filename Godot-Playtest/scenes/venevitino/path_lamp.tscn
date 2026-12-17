@@ -1,0 +1,61 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/venevitino/models/street_lamp.glb" id="e1"]
+
+[sub_resource type="BoxShape3D" id="r1"]
+size = Vector3(0.25000, 3.90000, 0.25000)
+
+[sub_resource type="Gradient" id="Amber"]
+offsets = PackedFloat32Array(0, 0.08, 0.24, 0.56, 1)
+colors = PackedColorArray(1, 0.98, 0.8, 1, 1, 0.8, 0.48, 0.82, 1, 0.64, 0.23, 0.33, 1, 0.53, 0.17, 0.09, 1, 0.46, 0.08, 0)
+
+[sub_resource type="GradientTexture2D" id="Glow"]
+gradient = SubResource("Amber")
+width = 128
+height = 128
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[node name="PathLamp" type="Node3D"]
+
+
+[node name="Model" parent="." instance=ExtResource("e1")]
+position = Vector3(0.00000, 0.00000, 0.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+
+[node name="Lamp_geometry" parent="Model/street_lamp" groups=["distance_culled"]]
+visibility_range_end = 90.0
+visibility_range_end_margin = 5.0
+metadata/render_distance = 90.0
+
+[node name="Lantern" type="OmniLight3D" parent="."]
+position = Vector3(0.00000, 3.65000, 0.00000)
+light_color = Color(1, 0.64, 0.32, 1)
+light_energy = 3.2
+light_bake_mode = 0
+omni_range = 12
+omni_attenuation = 1.3
+shadow_enabled = false
+distance_fade_enabled = true
+distance_fade_begin = 22.0
+distance_fade_length = 10.0
+distance_fade_shadow = 16.0
+
+[node name="WarmGlow" type="Sprite3D" parent="."]
+position = Vector3(0, 3.66, 0)
+billboard = 1
+cast_shadow = 0
+texture = SubResource("Glow")
+pixel_size = 0.019
+visibility_range_end = 56.0
+visibility_range_end_margin = 2.0
+
+[node name="PostCollision" type="StaticBody3D" parent="."]
+
+
+[node name="Shape" type="CollisionShape3D" parent="PostCollision"]
+position = Vector3(0.00000, 1.95000, 0.00000)
+shape = SubResource("r1")
+
+[editable path="Model"]

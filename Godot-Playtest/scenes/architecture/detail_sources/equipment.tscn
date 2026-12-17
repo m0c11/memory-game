@@ -1,0 +1,46 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/props/tech_desk.tscn" id="5_desk"]
+[ext_resource type="PackedScene" path="res://scenes/props/floor_monitor.tscn" id="6_monitor"]
+[ext_resource type="PackedScene" path="res://scenes/props/microphone.tscn" id="7_microphone"]
+[ext_resource type="PackedScene" path="res://scenes/props/wall_display.tscn" id="8_display"]
+[ext_resource type="PackedScene" path="res://assets/models/11_column_speaker.glb" id="14_speaker"]
+[ext_resource type="PackedScene" path="res://assets/models/13_audio_cable_coil.glb" id="18_cable"]
+[node name="Equipment" type="Node3D"]
+
+[node name="SoundDesk" parent="." instance=ExtResource("5_desk")]
+position = Vector3(-4.1, 0.966, 8.1)
+
+[node name="StageMonitorLeft" parent="." instance=ExtResource("6_monitor")]
+position = Vector3(-2.7, 0.734, -2.94)
+rotation = Vector3(0, 3.141593, 0)
+
+[node name="StageMonitorRight" parent="." instance=ExtResource("6_monitor")]
+position = Vector3(2.7, 0.734, -2.94)
+rotation = Vector3(0, 3.141593, 0)
+
+[node name="Microphone" parent="." instance=ExtResource("7_microphone")]
+position = Vector3(1.7, 0.734, -2.85)
+rotation = Vector3(0, -0.35, 0)
+
+[node name="MicrophoneCable" parent="." instance=ExtResource("18_cable")]
+position = Vector3(4.75, 0.734, -2.95)
+
+[node name="WallDisplayLeft" parent="." instance=ExtResource("8_display")]
+position = Vector3(-7.8, 3.2, -0.65)
+rotation = Vector3(0, 1.570796, 0)
+scale = Vector3(1.6, 1.6, 1.6)
+
+[node name="WallDisplayRight" parent="." instance=ExtResource("8_display")]
+position = Vector3(7.8, 3.2, -0.65)
+rotation = Vector3(0, -1.570796, 0)
+scale = Vector3(1.6, 1.6, 1.6)
+
+[node name="ColumnSpeakerLeft" parent="." instance=ExtResource("14_speaker")]
+position = Vector3(-6.5, 3.25, -2.45)
+scale = Vector3(1.5, 1.5, 1.5)
+
+[node name="ColumnSpeakerRight" parent="." instance=ExtResource("14_speaker")]
+position = Vector3(6.5, 3.25, -2.45)
+scale = Vector3(1.5, 1.5, 1.5)
+
