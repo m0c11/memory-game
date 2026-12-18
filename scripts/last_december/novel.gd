@@ -160,10 +160,8 @@ func _show_beat(id: String, restoring := false) -> void:
 	current = candidate
 	if current.get("kind", "") == "done":
 		completed = true
-		$Page/Backgrounds.hide()
-		$Page/Blackout.show()
-		$Page/Blackout/Retry.show()
-		$Page/Blackout/Retry.grab_focus()
+		# A validated completed save replays the screening without editing the journal.
+		_begin_screening()
 		return
 	var bg: String = current.background
 	if bg != background_name:
@@ -286,6 +284,9 @@ func set_story_paused(value: bool) -> void:
 
 func start_film() -> void:
 	if beat_id != "film" or current.get("kind", "") != "film" or film_active: return
+	_begin_screening()
+
+func _begin_screening() -> void:
 	film_active = true
 	film_elapsed = 0.0; film_index = 0; film_opening = 0.0
 	$Page/Backgrounds.hide()
@@ -304,6 +305,8 @@ func start_film() -> void:
 
 func show_memory(index: int) -> void:
 	if film.memories.is_empty(): return
+	$Page/Film/PreviousMemory.visible = index > 0
+	if index > 0: $Page/Film/PreviousMemory.texture = film.memories[index-1]
 	$Page/Film/Memory.texture = film.memories[index]
 	$Page/Film/Caption.text = film.captions[index] if index < film.captions.size() else ""
 	$Page/Film/Memory.modulate.a = 0.0
@@ -328,7 +331,12 @@ func _process(delta: float) -> void:
 	if film.memories.is_empty():
 		finish_film(); return
 	var seconds: float = film.seconds_per_memory
-	$Page/Film/Memory.modulate.a = clampf(minf(film_elapsed, seconds - film_elapsed), 0.0, 1.0)
+	var fade := minf(0.85, seconds * 0.35)
+	var entering := smoothstep(0.0, fade, film_elapsed)
+	var leaving := smoothstep(0.0, fade, seconds - film_elapsed)
+	$Page/Film/Caption.modulate.a = minf(entering, leaving)
+	$Page/Film/Memory.modulate.a = entering * (leaving if film_index == film.memories.size()-1 else 1.0)
+	if entering >= 1.0: $Page/Film/PreviousMemory.hide()
 	if film_elapsed >= seconds:
 		film_elapsed = 0.0
 		film_index += 1

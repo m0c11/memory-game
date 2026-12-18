@@ -1,9 +1,10 @@
-[gd_scene load_steps=7 format=3]
+[gd_scene load_steps=8 format=3]
 [ext_resource type="PackedScene" path="res://scenes/menu/playtest.tscn" id="playtest"]
 [ext_resource type="Script" path="res://scripts/menu/journey.gd" id="script"]
 [ext_resource type="Theme" path="res://resources/menu/theme.tres" id="theme"]
 [ext_resource type="PackedScene" path="res://scenes/menu/fps_overlay.tscn" id="fps"]
 [ext_resource type="PackedScene" path="res://scenes/menu/chapter_briefing.tscn" id="briefing"]
+[ext_resource type="PackedScene" path="res://scenes/menu/curtain.tscn" id="curtain"]
 
 [ext_resource type="AudioStream" path="res://assets/polet/audio/last_evening.wav" id="music"]
 
@@ -184,7 +185,7 @@ offset_left = 40.0
 offset_top = 298.0
 offset_right = 600.0
 offset_bottom = 348.0
-text = "Снег в меню и эффекты сцены"
+text = "Анимация меню, переходов и сцены"
 button_pressed = true
 
 [node name="Antialiasing" type="CheckButton" parent="UI/Modal/Page/SettingsPanel"]
@@ -225,68 +226,7 @@ offset_right = 600.0
 offset_bottom = 560.0
 text = "Готово"
 
-[node name="Curtain" type="Control" parent="UI"]
-visible = false
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-
-[node name="Black" type="ColorRect" parent="UI/Curtain"]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-color = Color(0.025,0.045,0.06,1)
-
-[node name="Page" type="Control" parent="UI/Curtain"]
-offset_left = 0.0
-offset_top = 0.0
-offset_right = 1280.0
-offset_bottom = 720.0
-
-[node name="Number" type="Label" parent="UI/Curtain/Page"]
-horizontal_alignment = 1
-offset_left = 200.0
-offset_top = 210.0
-offset_right = 1080.0
-offset_bottom = 248.0
-text = "ГЛАВА 01"
-theme_override_font_sizes/font_size = 18
-autowrap_mode = 3
-mouse_filter = 2
-theme_override_colors/font_color = Color(0.93,0.75,0.46,1)
-
-[node name="Title" type="Label" parent="UI/Curtain/Page"]
-horizontal_alignment = 1
-offset_left = 200.0
-offset_top = 276.0
-offset_right = 1080.0
-offset_bottom = 361.0
-text = "Студвесна"
-theme_override_font_sizes/font_size = 48
-autowrap_mode = 3
-mouse_filter = 2
-
-[node name="Quote" type="Label" parent="UI/Curtain/Page"]
-horizontal_alignment = 1
-offset_left = 200.0
-offset_top = 379.0
-offset_right = 1080.0
-offset_bottom = 449.0
-text = ""
-theme_override_font_sizes/font_size = 23
-autowrap_mode = 3
-mouse_filter = 2
-
-[node name="Loading" type="Label" parent="UI/Curtain/Page"]
-horizontal_alignment = 1
-offset_left = 200.0
-offset_top = 550.0
-offset_right = 1080.0
-offset_bottom = 585.0
-text = "Открываем воспоминание…"
-theme_override_font_sizes/font_size = 16
-autowrap_mode = 3
-mouse_filter = 2
+[node name="Curtain" parent="UI" instance=ExtResource("curtain")]
 
 [node name="Music" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("music")

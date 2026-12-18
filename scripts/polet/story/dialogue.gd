@@ -20,10 +20,18 @@ func show_page(speaker: String, message: String, choices: Array) -> void:
 	$Card/Portrait.texture = PORTRAITS[role]
 	$Card/Speaker.text = speaker
 	$Card/Message.text = message
+	# Keep short exchanges compact and reserve space for the actual reply count.
+	$Card/Message.size.y = 0
+	var top := maxf(246.0, $Card/Message.position.y + $Card/Message.get_combined_minimum_size().y + 20.0)
 	for i in range(3):
 		var button: Button = get_node("Card/Choice" + str(i + 1))
 		button.visible = i < choices.size()
 		if button.visible:
 			button.text = str(choices[i])
+			button.position.y = top
+			top += button.size.y + 10.0
+	$Card/Keys.position.y = top
+	$Card.size.y = top + 38.0
+	$Card.position.y = (size.y - $Card.size.y) * 0.5
 	show()
 	$Card/Choice1.grab_focus()

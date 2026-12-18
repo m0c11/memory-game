@@ -100,6 +100,10 @@ func run() -> void:
 	flow.set_process(false)
 	flow.get_node("Music").stop()
 	current_scene.queue_free()
-	await create_timer(0.3).timeout
+	# The audio mixer runs on real time even when --fixed-fps advances the game faster.
+	var drain_until := Time.get_ticks_msec() + 300
+	while Time.get_ticks_msec() < drain_until:
+		OS.delay_msec(5)
+		await process_frame
 	print("PLAYTEST: %d checks, %d failures" % [checks, failures])
 	quit(1 if failures else 0)

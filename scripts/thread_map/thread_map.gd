@@ -3,6 +3,10 @@ extends Node2D
 @export var preview_finale := false
 @export var roll_speed := 650.0
 var rolling := false
+var travel_from := 0.0
+var travel_time := 0.0
+var travel_duration := 0.0
+var fast_forward := false
 var revealing := false
 var target_stop := 0
 var reveal_tween: Tween
@@ -39,7 +43,13 @@ func _ready() -> void:
 			journey.map_stop = target_stop
 			journey.map_advance = false
 		rolling = absf(ball.progress_ratio - stop_fraction(target_stop)) > 0.0001
-	refresh()
+	sync_thread()
+	if rolling: begin_roll()
+	else:
+		set_process(false)
+		refresh()
+		if target_stop < stops.size()-1:
+			ui.get_node("Card/Enter").grab_focus()
 	if target_stop == 4 and not rolling and journey.can_reveal(): call_deferred("reveal_word")
 
 func fit_ui() -> void:
@@ -51,14 +61,29 @@ func fit_ui() -> void:
 func stop_fraction(index: int) -> float:
 	return float(stops[index].get_meta("fraction"))
 
+func begin_roll() -> void:
+	rolling = true
+	set_process(true)
+	travel_from = ball.progress_ratio
+	travel_time = 0.0
+	fast_forward = false
+	var distance: float = absf(stop_fraction(target_stop) - travel_from) * $Route.curve.get_baked_length()
+	travel_duration = clampf(distance / roll_speed, 0.35, 3.8) if journey.motion else 0.0
+	refresh()
+
 func _process(delta: float) -> void:
 	if journey.transitioning or revealing: return
 	if rolling:
 		var before := ball.progress
 		var target := stop_fraction(target_stop)
-		ball.progress = move_toward(before, target*$Route.curve.get_baked_length(), roll_speed*delta)
-		var arrived := absf(ball.progress_ratio - target) < 0.0001
-		if arrived: ball.progress_ratio = target
+		travel_time += delta
+		var arrived := travel_time >= travel_duration
+		var fraction := 1.0 if arrived else travel_time / travel_duration
+		# Ease both ends, keeping the ball and the visible thread on the same curve.
+		ball.progress_ratio = lerpf(travel_from, target, smoothstep(0.0, 1.0, fraction))
+		if arrived:
+			ball.progress_ratio = target
+			if fast_forward or not journey.motion: camera.position = ball.position + Vector2(0,90)
 		$Route/Ball/Yarn.rotation += (ball.progress-before)/34.0
 		if not preview_finale:
 			journey.map_progress = target if arrived else ball.progress_ratio
@@ -75,28 +100,39 @@ func _process(delta: float) -> void:
 				refresh()
 				if ui.get_node("Card/Enter").disabled: ui.get_node("Card/Previous").grab_focus()
 				else: ui.get_node("Card/Enter").grab_focus()
-	camera.position = camera.position.lerp(ball.position + Vector2(0,90), 1.0-exp(-delta*5.0))
+		sync_thread()
+	var follow := 1.0 - exp(-delta * 10.0) if journey.motion else 1.0
+	camera.position = camera.position.lerp(ball.position + Vector2(0,90), follow)
+	if not rolling and camera.position.distance_squared_to(ball.position + Vector2(0,90)) < 0.01:
+		camera.position = ball.position + Vector2(0,90)
+		set_process(false)
+
+func sync_thread() -> void:
 	var visible_fraction: float = ball.progress_ratio if preview_finale else journey.map_revealed
 	$Thread.material.set_shader_parameter("revealed", visible_fraction)
 	for i in range(stops.size()):
-		stops[i].visible = i <= target_stop and absf(stops[i].position.x-ball.position.x)<750 and stops[i].position.distance_to(ball.position)<600
+		stops[i].visible = i == target_stop and stops[i].position.distance_squared_to(ball.position) < 300.0 * 300.0
+		stops[i].get_node("Name").visible = not rolling
 
 func refresh() -> void:
 	var album := ui.get_node("Album")
 	album.visible = target_stop < journey.CHAPTERS.size()
-	if album.visible:
-		ui.get_node("Hint").text = "Глава %02d   /   04" % (target_stop+1)
-		album.get_node("Print/Caption").text = ["День выступления","Последний день смены","После заката","Вечер вдвоём"][target_stop]
-		for i in journey.CHAPTERS.size():
-			album.get_node("Print/Print%d" % i).visible = i == target_stop
-			var button: Button = album.get_node("Chapters").get_child(i)
-			button.disabled = rolling or i > journey.map_unlocked or i == target_stop
-			var symbol := "✓" if i in journey.map_completed else "%02d" % (i+1)
-			button.text = "%s     %s" % [symbol, stops[i].get_meta("title")]
-			button.add_theme_color_override("font_disabled_color", Color("ffd086") if i == target_stop else Color("94a6aa"))
+	ui.get_node("Card").visible = album.visible
+	ui.get_node("Heading").visible = album.visible
+	ui.get_node("Hint").visible = album.visible
+	if not album.visible: return
+	ui.get_node("Hint").text = "Глава %02d   /   04" % (target_stop+1)
+	album.get_node("Print/Caption").text = ["День выступления","Последний день смены","После заката","Вечер вдвоём"][target_stop]
+	for i in journey.CHAPTERS.size():
+		album.get_node("Print/Print%d" % i).visible = i == target_stop
+		var button: Button = album.get_node("Chapters").get_child(i)
+		button.disabled = rolling or i > journey.map_unlocked or i == target_stop
+		var symbol := "✓" if i in journey.map_completed else "%02d" % (i+1)
+		button.text = "%s     %s" % [symbol, stops[i].get_meta("title")]
+		button.add_theme_color_override("font_disabled_color", Color("ffd086") if i == target_stop else Color("94a6aa"))
 
 	ui.get_node("Card/Title").text = str(stops[target_stop].get_meta("title"))
-	ui.get_node("Card/Description").text = "Нить ведёт к следующему воспоминанию…" if rolling else "Клубок на месте. Можно войти и прожить этот момент."
+	ui.get_node("Card/Description").text = "Пробел — перемотать путь до выбранной главы" if rolling else "Клубок на месте. Можно войти и прожить этот момент."
 	var enter: Button = ui.get_node("Card/Enter")
 	enter.disabled = rolling or target_stop > journey.map_unlocked or target_stop >= journey.CHAPTERS.size()
 	enter.text = "Клубок катится…" if rolling else "Войти в воспоминание"
@@ -108,9 +144,6 @@ func refresh() -> void:
 			ui.get_node("Card/Description").text += "\nУже пройдено. Можно ещё побыть здесь."
 		elif has_checkpoint():
 			enter.text = "Продолжить воспоминание"
-	if not rolling and target_stop >= journey.CHAPTERS.size():
-		ui.get_node("Card/Description").text = "Эта глава ещё создаётся. Можно вернуться к уже открытым воспоминаниям."
-		enter.text = "Продолжение впереди"
 	ui.get_node("Card/Previous").disabled = rolling or target_stop == 0
 	ui.get_node("Card/Next").disabled = rolling or target_stop >= journey.map_unlocked
 
@@ -127,8 +160,7 @@ func go_to(index: int) -> void:
 	if rolling or revealing or index < 0 or index > journey.map_unlocked or index >= stops.size(): return
 	target_stop = index
 	journey.map_stop = index
-	rolling = true
-	refresh()
+	begin_roll()
 
 func enter_chapter() -> void:
 	if rolling or revealing or target_stop > journey.map_unlocked or target_stop >= journey.CHAPTERS.size(): return
@@ -136,6 +168,7 @@ func enter_chapter() -> void:
 
 func reveal_word() -> void:
 	revealing = true
+	set_process(false)
 	for stop in stops: stop.hide()
 	ui.get_node("Album").hide()
 	ui.get_node("Card").hide()
@@ -147,6 +180,7 @@ func reveal_word() -> void:
 	$Underline/Ball.show()
 	# Same ball continues along an authored underline; no geometry is built at runtime.
 	reveal_tween = create_tween().set_parallel(true)
+	if not journey.motion: reveal_tween.set_speed_scale(60.0)
 	reveal_tween.tween_property($Underline/Ball, "progress_ratio", 1.0, 3.0)
 	reveal_tween.tween_property($Underline/Line.material, "shader_parameter/revealed", 1.0, 3.0)
 	reveal_tween.tween_property($Underline/Ball/Yarn, "rotation", -24.0, 3.0)
@@ -169,6 +203,13 @@ func reveal_word() -> void:
 		# Hold indefinitely for the physical gift. Only an explicit press shows navigation.
 		ui.get_node("Ending/Continue").show()
 		ui.get_node("Ending/Continue").grab_focus())
+
+func _input(event: InputEvent) -> void:
+	if not rolling or journey.transitioning or journey.modal.visible or journey.playtest.visible: return
+	if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_SPACE:
+		fast_forward = true
+		travel_time = travel_duration
+		get_viewport().set_input_as_handled()
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_cancel") and not event.is_echo():

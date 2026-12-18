@@ -1,5 +1,10 @@
-[gd_scene load_steps=39 format=3]
+[gd_scene load_steps=44 format=3]
 
+[ext_resource type="Script" path="res://scripts/studvesna/hall_detail.gd" id="hall_detail"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/low_Stage.res" id="low_Stage"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/low_Terraces.res" id="low_Terraces"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/low_Fixtures.res" id="low_Fixtures"]
+[ext_resource type="ArrayMesh" path="res://assets/optimized/interiors/low_SoundDesk.res" id="low_SoundDesk"]
 [ext_resource type="PackedScene" path="res://scenes/architecture/hall_shell_batched.tscn" id="1_shell"]
 [ext_resource type="PackedScene" path="res://scenes/architecture/stage.tscn" id="2_stage"]
 [ext_resource type="PackedScene" path="res://scenes/architecture/seating.tscn" id="3_seating"]
@@ -107,6 +112,26 @@ enable_shadows = false
 [node name="Stage" parent="Architecture" instance=ExtResource("2_stage")]
 
 [node name="Seating" parent="Architecture" instance=ExtResource("3_seating")]
+
+[node name="Lightweight" type="Node3D" parent="Architecture"]
+visible = false
+script = ExtResource("hall_detail")
+
+[node name="Stage" type="MeshInstance3D" parent="Architecture/Lightweight"]
+mesh = ExtResource("low_Stage")
+cast_shadow = 0
+
+[node name="Terraces" type="MeshInstance3D" parent="Architecture/Lightweight"]
+mesh = ExtResource("low_Terraces")
+cast_shadow = 0
+
+[node name="Fixtures" type="MeshInstance3D" parent="Architecture/Lightweight"]
+mesh = ExtResource("low_Fixtures")
+cast_shadow = 0
+
+[node name="SoundDesk" type="MeshInstance3D" parent="Architecture/Lightweight"]
+mesh = ExtResource("low_SoundDesk")
+cast_shadow = 0
 
 [node name="Equipment" parent="." instance=ExtResource("detail_equipment")]
 

@@ -38,6 +38,21 @@ func run() -> void:
 	flow.close_settings()
 	# Only the complete planned story enables the final segment.
 	check(not flow.can_reveal(),"Three chapters still do not expose the surprise")
+	var event := InputEventKey.new()
+	event.keycode = KEY_SPACE
+	event.pressed = true
+	Input.parse_input_event(event)
+	await frames()
+	event.pressed = false
+	Input.parse_input_event(event)
+	await frames()
+	check(not map.rolling and is_equal_approx(map.ball.progress_ratio, map.stop_fraction(2)) and flow.chapter == -1, "Space reaches the selected stop without entering it")
+	check(not map.is_processing(), "Stationary map stops updating the scene")
+	flow.motion = false
+	map.go_to(3)
+	await frames()
+	check(not map.rolling and not map.is_processing() and is_equal_approx(map.ball.progress_ratio, map.stop_fraction(3)), "Reduced motion reaches the next stop immediately")
+	flow.motion = true
 	flow.mark_finished(3);check(flow.can_reveal() and flow.map_unlocked==4,"Four chapters unlock final knot")
 	flow.map_stop=3;flow.map_progress=0.80;flow.map_revealed=0.80;flow.map_advance=true
 	change_scene_to_file(flow.MAP);await scene_changed;await frames()

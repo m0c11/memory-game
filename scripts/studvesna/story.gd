@@ -71,7 +71,7 @@ func startup() -> void:
  restore(flow.hall_state)
  refresh()
  if stage == Stage.ARRIVAL:
-  show_dialog("Даша · раннее утро","Вещи в руках, музыка за дверью, впереди целый день. Сначала оставлю сумку в левой кулисе, потом — на прогон. Вход за синим занавесом: поднимусь по боковым ступеням и обойду штору со стороны сцены.",["Начать этот день"],func(_choice): pass)
+  show_dialog("Даша · раннее утро","За дверью уже слышна музыка. Сначала оставлю сумку в левой кулисе. Поднимусь по боковым ступеням на сцену и зайду за синий занавес.",["Начать этот день"],func(_choice): pass)
  elif stage == Stage.CELEBRATION: begin_celebration()
  elif stage == Stage.DONE:
   show_final_group()
@@ -303,6 +303,16 @@ func show_dialog(speaker: String,text: String,options: Array,callback: Callable)
   var button: Button = dialog.get_node("Option%d"%i)
   button.visible = i < options.size()
   if i < options.size(): button.text = options[i]
+ # Anchor the last option above the HUD. Allow extra lines in long replies.
+ var message: Label = dialog.get_node("Text")
+ message.size.y = 0
+ var top := message.position.y + message.get_combined_minimum_size().y + 18.0
+ for i in options.size():
+  var button: Button = dialog.get_node("Option%d"%i)
+  button.position.y = top
+  top += button.size.y + 8.0
+ dialog.size.y = top + 12.0
+ dialog.position.y = 672.0 - dialog.size.y
  dialog.show()
  dialog.get_node("Option0").grab_focus()
 

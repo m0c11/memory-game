@@ -32,7 +32,9 @@ var sample_time := 0.0
 var sampled_frames := 0
 var slow_windows := 0
 var reduced_3d := false
+var low_power := false
 var transitioning := false
+var scene_reader := Thread.new()
 var test_mode := false
 var previous_mouse := Input.MOUSE_MODE_VISIBLE
 var transition_mouse := Input.MOUSE_MODE_VISIBLE
@@ -45,7 +47,7 @@ var music_delay := 0.3
 @onready var modal: Control = $UI/Modal
 @onready var card: Control = $UI/Modal/Page/Card
 @onready var settings: Control = $UI/Modal/Page/SettingsPanel
-@onready var curtain: Control = $UI/Curtain
+@onready var curtain = $UI/Curtain
 @onready var briefing: Control = $UI/Modal/Page/Briefing
 
 func _ready() -> void:
@@ -83,7 +85,6 @@ func _ready() -> void:
 func set_graphics(index: int) -> void:
 	graphics = clampi(index, Graphics.FAST, Graphics.DETAIL) as Graphics
 	settings.get_node("Graphics").select(graphics)
-	get_viewport().mesh_lod_threshold = [6.0, 4.0, 2.0][graphics]
 	reset_scale()
 	apply_scene_graphics()
 
@@ -92,25 +93,36 @@ func reset_scale() -> void:
 	sampled_frames = 0
 	slow_windows = 0
 	reduced_3d = false
+	low_power = false
+	get_viewport().mesh_lod_threshold = [6.0, 4.0, 2.0][graphics]
 	get_viewport().scaling_3d_scale = 0.75 if graphics == Graphics.FAST else 1.0
 
-# A single downshift per visit prevents repeated framebuffer allocations on a slow GPU.
+# Two sustained slow windows per step. Never oscillate between render sizes.
 # Keep the interface, 2D chapters and high-detail preset at their original resolution.
 func sample_3d(delta: float) -> void:
 	sample_time += minf(delta,0.12)
 	sampled_frames += 1
 	if sample_time < 1.0: return
-	slow_windows = slow_windows + 1 if sampled_frames/sample_time < 46.0 else 0
+	var threshold := 28.0 if reduced_3d else 46.0
+	slow_windows = slow_windows + 1 if sampled_frames/sample_time < threshold else 0
 	sample_time = 0.0
 	sampled_frames = 0
 	if slow_windows < 2: return
-	reduced_3d = true
-	get_viewport().scaling_3d_scale = 0.60 if graphics == Graphics.FAST else 0.80
+	slow_windows = 0
+	if not reduced_3d:
+		reduced_3d = true
+		get_viewport().scaling_3d_scale = 0.60 if graphics == Graphics.FAST else 0.80
+	else:
+		low_power = true
+		get_viewport().scaling_3d_scale = 0.50 if graphics == Graphics.FAST else 0.60
+		get_viewport().mesh_lod_threshold = 8.0
+	apply_scene_graphics()
 
 func apply_scene_graphics() -> void:
 	var scene := get_tree().current_scene
 	if not is_instance_valid(scene): return
 	if scene.scene_file_path == CHAPTERS[0]:
+		scene.get_node("Architecture/Lightweight").set_lightweight(reduced_3d or graphics == Graphics.FAST)
 		var baked: LightmapGI = scene.get_node("BakedLighting")
 		# Keep the atlas on this scene only. Hiding the node still leaves meshes
 		# sampling all four directional lightmap layers in Compatibility.
@@ -124,13 +136,22 @@ func apply_scene_graphics() -> void:
 	elif scene.scene_file_path == CHAPTERS[2]:
 		# Only clip the walking camera, never the full-site plan.
 		var camera: Camera3D = scene.get_node("Player/Head/FirstPersonCamera")
-		camera.far = [43.0, 60.0, 98.0][graphics]
+		camera.far = 43.0 if low_power else [43.0, 60.0, 98.0][graphics]
 		scene.get_node("Environment").environment.fog_depth_end = camera.far - 4.0
-		camera.get_node("Flashlight").shadow_enabled = graphics != Graphics.FAST
+		camera.get_node("Flashlight").shadow_enabled = graphics != Graphics.FAST and not low_power
+		# Keep grass around the path. On very slow machines skip distant patches,
+		# especially those behind the walls of the occupied cabins.
+		for layer in ["Groundcover", "Shrubs"]:
+			var limit := 12.0 if layer == "Groundcover" else 26.0
+			for patch in scene.get_node("LushVegetation/" + layer).get_children():
+				var distance := float(patch.get_meta("render_distance", patch.visibility_range_end))
+				patch.visibility_range_end = minf(limit, distance) if low_power else distance
 		for wing in ["WestCabins","EastCabins"]:
+			scene.get_node(wing).set_lightweight(reduced_3d or graphics == Graphics.FAST)
 			for cabin in scene.get_node(wing).get_children():
-				cabin.get_node("DistantCabin").visibility_range_begin = [9.0,10.5,22.0][graphics]
-				cabin.get_node("WallShadow").visible = graphics == Graphics.BALANCED
+				cabin.get_node("DistantCabin").visibility_range_begin = 9.0 if low_power else [9.0,10.5,22.0][graphics]
+				cabin.get_node("DistantCabin").visibility_range_begin_margin = 0.6 if low_power else 1.5
+				cabin.get_node("WallShadow").visible = graphics == Graphics.BALANCED and not low_power
 				cabin.get_node("StaticBatch0").cast_shadow = (
 					GeometryInstance3D.SHADOW_CASTING_SETTING_ON if graphics == Graphics.DETAIL
 					else GeometryInstance3D.SHADOW_CASTING_SETTING_OFF)
@@ -163,7 +184,7 @@ func restore_window_rect() -> void:
 	window.position = area.position + (area.size - window.size) / 2
 
 func _process(delta: float) -> void:
-	if not reduced_3d and graphics != Graphics.DETAIL and chapter in [0,2] and not transitioning and not get_tree().paused and not get_viewport().disable_3d:
+	if not low_power and graphics != Graphics.DETAIL and chapter in [0,2] and not transitioning and not get_tree().paused and not get_viewport().disable_3d:
 		sample_3d(delta)
 	music_delay = maxf(0.0, music_delay - delta)
 	var scene := get_tree().current_scene
@@ -173,6 +194,7 @@ func _process(delta: float) -> void:
 	if not in_menu_or_map and $Music.volume_db <= -59.0: $Music.stop()
 
 func _exit_tree() -> void:
+	if scene_reader.is_started(): scene_reader.wait_to_finish()
 	$Music.stop()
 
 func fit_pages() -> void:
@@ -310,6 +332,9 @@ func on_scene_changed() -> void:
 func show_chapter_briefing(force := false) -> void:
 	if (test_mode and not force) or transitioning or chapter < 0 or modal.visible: return
 	if not is_instance_valid(get_tree().current_scene): return
+	present_briefing()
+
+func present_briefing() -> void:
 	begin_modal()
 	modal_kind = "briefing"
 	card.hide()
@@ -434,7 +459,9 @@ func open_pause() -> void:
 	card.get_node("Next").visible = (chapter == 0 and get_tree().current_scene.get_node("Story").stage == 6) or (chapter == 2 and get_tree().current_scene.get_node("BottleHunt").completed)
 	card.get_node("Next").text = "Дальше по нити"
 	card.get_node("Home").text = "Вернуться на карту" if chapter >= 0 else "Главное меню"
-	if chapter == 3:
+	if chapter == 2:
+		card.get_node("Status").text = "E — подобрать · F — фонарик · Shift — бег\nTab — план · H — подсказка · R — ко въезду"
+	elif chapter == 3:
 		card.get_node("Text").text = "Разговор подождёт. Реплика, вещи в сумке и выбранные ответы сохранятся."
 		card.get_node("Status").text = "Мышь / Enter / Пробел — дальше · Tab — выбрать ответ"
 		card.get_node("Next").visible = get_tree().current_scene.completed
@@ -529,36 +556,33 @@ func travel(target: int, checkpoint := "") -> void:
 	get_tree().paused = true
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	$UI/Shortcut.hide()
-	curtain.show()
-	curtain.modulate.a = 0.0
-	$UI/Curtain/Page/Number.text = "НИТЬ ВОСПОМИНАНИЙ" if target < 0 else "ГЛАВА %02d" % (target + 1)
-	$UI/Curtain/Page/Title.text = ("Нить воспоминаний" if target == -2 else "Наши воспоминания") if target < 0 else TITLES[target]
-	$UI/Curtain/Page/Quote.text = "Некоторые моменты хочется прожить ещё раз." if target < 0 else QUOTES[target]
-	$UI/Curtain/Page.visible = not (chapter == 3 and target == -2 and can_reveal())
-	$UI/Curtain/Page/Loading.text = "Открываем страницу…"
-	var fade := create_tween().set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
-	fade.tween_property(curtain, "modulate:a", 1.0, 0.4)
-	await fade.finished
-	modal.hide()
+	curtain.present(target, self)
 	var path: String = (MAP if target == -2 else MENU) if target < 0 else CHAPTERS[target]
-	var error := ResourceLoader.load_threaded_request(path)
+	# One joinable reader for the whole chapter. Only the main thread touches nodes.
+	# In 4.7.2 load_threaded_request leaves RefCounteds behind for these packed scenes.
+	var error := scene_reader.start(ResourceLoader.load.bind(path, "PackedScene"))
+	await curtain.fade(1.0, 0.34 if motion else 0.16)
+	modal.hide()
 	if error != OK:
 		transition_failed("Не удалось начать загрузку главы.")
 		return
 	var started := Time.get_ticks_msec()
-	while true:
-		var progress: Array = []
-		var status := ResourceLoader.load_threaded_get_status(path, progress)
-		if status == ResourceLoader.THREAD_LOAD_FAILED or status == ResourceLoader.THREAD_LOAD_INVALID_RESOURCE:
-			transition_failed("Файлы главы не удалось загрузить. Текущий уровень сохранён.")
-			return
-		if status == ResourceLoader.THREAD_LOAD_LOADED: break
-		$UI/Curtain/Page/Loading.text = "Открываем воспоминание · %d%%" % int(float(progress[0]) * 100) if not progress.is_empty() else "Открываем воспоминание…"
+	var view := get_viewport()
+	var was_disabled := view.disable_3d
+	view.disable_3d = true
+	curtain.target_progress = 0.35
+	while scene_reader.is_alive():
 		await get_tree().process_frame
-	var packed := ResourceLoader.load_threaded_get(path) as PackedScene
-	# Let the chapter title breathe, including on a fast SSD.
-	var remaining := maxf(0.0, 0.75 - float(Time.get_ticks_msec() - started) / 1000.0)
-	await get_tree().create_timer(remaining, true).timeout
+	var packed := scene_reader.wait_to_finish() as PackedScene
+	curtain.target_progress = 0.9
+	var hold := 0.76 if target >= 0 else 0.44
+	if not motion or jumping: hold = 0.18
+	var remaining := hold - float(Time.get_ticks_msec() - started) / 1000.0
+	if remaining > 0.0: await get_tree().create_timer(remaining, true).timeout
+	view.disable_3d = was_disabled
+	if packed == null:
+		transition_failed("Не удалось прочитать сцену главы.")
+		return
 	error = get_tree().change_scene_to_packed(packed)
 	if error != OK:
 		transition_failed("Не удалось открыть сцену главы.")
@@ -567,25 +591,27 @@ func travel(target: int, checkpoint := "") -> void:
 	playtest.prepare(target, checkpoint)
 	await get_tree().scene_changed
 	apply_volume()
-	$UI/Curtain/Page/Loading.text = ""
-	# New scene must remain frozen until it is fully visible.
+	# Lay out the briefing under the opaque curtain. Never expose a live frame
+	# between the incoming fade and the instructions.
+	curtain.target_progress = 1.0
+	var jump_inside := jumping and checkpoint not in ["Hall", "Camp", "Night", "December"]
+	var replaying: bool = chapter == 3 and get_tree().current_scene.completed
+	if not jump_inside and not replaying and not test_mode and chapter >= 0 and not modal.visible:
+		present_briefing()
+		previous_mouse = Input.MOUSE_MODE_CAPTURED if chapter == 2 else Input.MOUSE_MODE_VISIBLE
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
-	fade = create_tween().set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
-	fade.tween_property(curtain, "modulate:a", 0.0, 0.55)
-	await fade.finished
-	curtain.hide()
+	await get_tree().process_frame
+	await curtain.fade(0.0, 0.46 if motion else 0.18)
+	curtain.dismiss()
 	transitioning = false
 	apply_volume()
 	if not modal.visible: get_tree().paused = false
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED if chapter == 2 and not modal.visible else Input.MOUSE_MODE_VISIBLE
 	$UI/Shortcut.visible = chapter in [0,2] and not modal.visible
-	if jumping and checkpoint not in ["Hall", "Camp", "Night", "December"]:
-		playtest.launch(checkpoint)
-	else:
-		show_chapter_briefing()
+	if jump_inside: playtest.launch(checkpoint)
 
 func transition_failed(message: String) -> void:
-	curtain.hide()
+	curtain.dismiss()
 	transitioning = false
 	show_error(message)
 	previous_mouse = transition_mouse

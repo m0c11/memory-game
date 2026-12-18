@@ -1,11 +1,13 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene load_steps=5 format=3]
 
+[ext_resource type="Script" path="res://scripts/cabin_detail.gd" id="detail"]
 [ext_resource type="PackedScene" path="res://assets/optimized/venevitino/cabin_a.tscn" id="e1"]
 [ext_resource type="PackedScene" path="res://assets/optimized/venevitino/cabin_b.tscn" id="e2"]
 [ext_resource type="PackedScene" path="res://assets/optimized/venevitino/cabin_c.tscn" id="e3"]
 
 
 [node name="WestCabins" type="Node3D"]
+script = ExtResource("detail")
 
 
 [node name="Cabin01" parent="." instance=ExtResource("e1")]

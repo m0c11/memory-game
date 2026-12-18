@@ -115,6 +115,16 @@ func run() -> void:
 	while flow.transitioning and Time.get_ticks_msec()<until: await process_frame
 	check(current_scene.scene_file_path == flow.MAP and flow.can_reveal() and flow.map_unlocked == 4, "Movie completion unlocks LOVE and returns through actual Journey transition")
 	check(flow.novel_state.beat == "done" and current_scene.target_stop == 4, "Final checkpoint and automatic final roll are preserved")
+	# Use the actual post-dedication buttons, including another screening.
+	var saved = flow.novel_state.duplicate(true)
+	var map = current_scene
+	until = Time.get_ticks_msec()+22000
+	while not map.ui.get_node("Ending/Continue").visible and Time.get_ticks_msec()<until: await process_frame
+	map.ui.get_node("Ending/Continue").pressed.emit()
+	map.ui.get_node("Ending/Replay").pressed.emit()
+	while flow.transitioning and Time.get_ticks_msec()<until: await process_frame
+	check(current_scene.scene_file_path == flow.CHAPTERS[3] and current_scene.film_active and current_scene.completed, "Replay opens the film instead of an empty final page")
+	check(flow.novel_state == saved and not current_scene.get_node("Page/Blackout").visible, "Replay preserves the full journal and choices")
 	# Persistent migration from the previously shipped five-stop map.
 	var cfg := ConfigFile.new()
 	cfg.set_value("journey","version",1);cfg.set_value("journey","last",2);cfg.set_value("journey","hall",{"stage":6});cfg.set_value("journey","bottles",["Bottles/One"])
